@@ -1,0 +1,3274 @@
+{
+  "dependency_references": {
+    "demography:23cfb00b52028b7c59d77e675188c4e756031808eeeec9f51a850a884412738f": {
+      "analytical_fingerprint": "23cfb00b52028b7c59d77e675188c4e756031808eeeec9f51a850a884412738f",
+      "domain": "demography",
+      "embedded_in": "housing",
+      "id": "demography:23cfb00b52028b7c59d77e675188c4e756031808eeeec9f51a850a884412738f",
+      "object_type": "dependency_reference",
+      "resolution": "reconciled_by_same_date_population_overlap_not_identical_run",
+      "resolved_to": "demography:a67f516e2ed3df0d45a937c9306b0749d92bc7d6a44fe9a181a48e1836dad9f1"
+    },
+    "demography:a67f516e2ed3df0d45a937c9306b0749d92bc7d6a44fe9a181a48e1836dad9f1": {
+      "analytical_files_sha256": "8fd6effcc96959c50941037554cecfd6f9eee3c447f9342de3f209657b6324e8",
+      "analytical_fingerprint": "a67f516e2ed3df0d45a937c9306b0749d92bc7d6a44fe9a181a48e1836dad9f1",
+      "domain": "demography",
+      "id": "demography:a67f516e2ed3df0d45a937c9306b0749d92bc7d6a44fe9a181a48e1836dad9f1",
+      "object_type": "dependency_reference",
+      "referenced_by": [
+        "housing",
+        "fiscal",
+        "housing-demand"
+      ],
+      "resolution": "selected_dependency_analytical_run"
+    },
+    "finance:59818f320a106b35a003d8481ca2be43e948f46e6a89aa99f6598f15ccca660b": {
+      "analytical_files_sha256": "8e864c1962bc471d004fe62485a54053295cacffa13464ab62729d7b758d17b7",
+      "analytical_fingerprint": "59818f320a106b35a003d8481ca2be43e948f46e6a89aa99f6598f15ccca660b",
+      "domain": "finance",
+      "id": "finance:59818f320a106b35a003d8481ca2be43e948f46e6a89aa99f6598f15ccca660b",
+      "object_type": "dependency_reference",
+      "referenced_by": [
+        "fiscal"
+      ],
+      "resolution": "selected_dependency_analytical_run"
+    },
+    "housing-demand:75ddde049631cdba5799595821cd8fc2dbc2b93b58447576c6c18b429ae4ed93": {
+      "analytical_files_sha256": "b8c3a4086c2dc9791119dec8b7efe0f6b62c8b9fef0879999ea95f5f7888a5a8",
+      "analytical_fingerprint": "75ddde049631cdba5799595821cd8fc2dbc2b93b58447576c6c18b429ae4ed93",
+      "domain": "housing-demand",
+      "id": "housing-demand:75ddde049631cdba5799595821cd8fc2dbc2b93b58447576c6c18b429ae4ed93",
+      "object_type": "dependency_reference",
+      "referenced_by": [
+        "spatial-capacity"
+      ],
+      "resolution": "selected_dependency_analytical_run"
+    },
+    "housing:43e04e711a81d43e08b0838be5799b1fcf4b62bc3fd01c9b373e27c48b57d32a": {
+      "analytical_files_sha256": "83737c7500744b9a0afda3c9caea509d01aa1cad9c5a4befc119678fc73b6051",
+      "analytical_fingerprint": "43e04e711a81d43e08b0838be5799b1fcf4b62bc3fd01c9b373e27c48b57d32a",
+      "domain": "housing",
+      "id": "housing:43e04e711a81d43e08b0838be5799b1fcf4b62bc3fd01c9b373e27c48b57d32a",
+      "object_type": "dependency_reference",
+      "referenced_by": [
+        "housing-demand"
+      ],
+      "resolution": "selected_dependency_analytical_run"
+    },
+    "rud:32df114265167d0489b03feae76d4efcde46bbc71398ea48c85b24c2550cd620": {
+      "analytical_files_sha256": "c4b29cc8c7b9dd56b6e206e382a622c956553cf18cb1716e7272022088ec7e47",
+      "analytical_fingerprint": "32df114265167d0489b03feae76d4efcde46bbc71398ea48c85b24c2550cd620",
+      "domain": "rud",
+      "id": "rud:32df114265167d0489b03feae76d4efcde46bbc71398ea48c85b24c2550cd620",
+      "object_type": "dependency_reference",
+      "referenced_by": [
+        "fiscal"
+      ],
+      "resolution": "selected_dependency_analytical_run"
+    },
+    "spatial-planning:1e20bca4420c2e77b0d1f08c31614a751e652ecd7b36cbb04347b37798a55af3": {
+      "analytical_files_sha256": "1718a31410fb8c98ea9ba9f841f9224988aa260e596663fc76f60feeadfb147c",
+      "analytical_fingerprint": "1e20bca4420c2e77b0d1f08c31614a751e652ecd7b36cbb04347b37798a55af3",
+      "domain": "spatial-planning",
+      "id": "spatial-planning:1e20bca4420c2e77b0d1f08c31614a751e652ecd7b36cbb04347b37798a55af3",
+      "object_type": "dependency_reference",
+      "referenced_by": [
+        "spatial-capacity"
+      ],
+      "resolution": "selected_dependency_analytical_run"
+    },
+    "spatial:d612562b5ec3a93864c87070b954d84bfa8f033a71d4a92206efd03953f0667c": {
+      "analytical_files_sha256": "e8f279b8586ed33680e77d454272b89383684bd8939fae15eebdb64de8efab5f",
+      "analytical_fingerprint": "d612562b5ec3a93864c87070b954d84bfa8f033a71d4a92206efd03953f0667c",
+      "domain": "spatial",
+      "id": "spatial:d612562b5ec3a93864c87070b954d84bfa8f033a71d4a92206efd03953f0667c",
+      "object_type": "dependency_reference",
+      "referenced_by": [
+        "spatial-planning",
+        "spatial-capacity"
+      ],
+      "resolution": "selected_dependency_analytical_run"
+    }
+  },
+  "municipality": {
+    "code": "503444",
+    "district": "Olomouc",
+    "name": "Litovel",
+    "orp_name": "LITOVEL"
+  },
+  "sources": {
+    "OBY02B": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Single-age stocks by sex are available for the ORP, not its individual municipalities.",
+      "provider": "Czech Statistical Office",
+      "reference_period": "provider coverage",
+      "sha256": "afd0b48740885529fdbded7c047b199f58bf2c9f9203b18f829962808a34ae25",
+      "url": "https://data.csu.gov.cz/opendata/sady/OBY02B/distribuce/csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "OBY02E": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Municipal age-band stocks by sex; opening and closing stocks are distinct.",
+      "provider": "Czech Statistical Office",
+      "reference_period": "provider coverage",
+      "sha256": "a76c20d9b481ce5018fc7e3153fe88f920f8f90c0d81d53b084d1c386149247e",
+      "url": "https://data.csu.gov.cz/opendata/sady/OBY02E/distribuce/csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "OBY03": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "National live births by sex are used to allocate newborns.",
+      "provider": "Czech Statistical Office",
+      "reference_period": "provider coverage",
+      "sha256": "82f7fb14d3f7d195f4b0baeabcc4c70acce17cd7860f5993abb6551f75875d9f",
+      "url": "https://data.csu.gov.cz/opendata/sady/OBY03/distribuce/csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "OBY03DHVD": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "National single-age fertility rates are per 1,000 women.",
+      "provider": "Czech Statistical Office",
+      "reference_period": "provider coverage",
+      "sha256": "6798d006c4d54c8e834ab9d78528255f4d31f48e53e65ee2d97c742f9e8faa47",
+      "url": "https://data.csu.gov.cz/opendata/sady/OBY03DHVD/distribuce/csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "OBY04BCR": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "National life tables; use as a documented fallback.",
+      "provider": "Czech Statistical Office",
+      "reference_period": "provider coverage",
+      "sha256": "b9534272718a1b0292b9ac1ce2d2c6e53913624a78bfc5b5e82fd2424ab20dbf",
+      "url": "https://data.csu.gov.cz/opendata/sady/OBY04BCR/distribuce/csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "OBY04BOR": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Five-year ORP life tables; not municipal life tables.",
+      "provider": "Czech Statistical Office",
+      "reference_period": "provider coverage",
+      "sha256": "e1e0c03c4fe0511c5464581c05e699ae3448bf2b2b737d53f42489c15aa7eb31",
+      "url": "https://data.csu.gov.cz/opendata/sady/OBY04BOR/distribuce/csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "OBY06A": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Combined municipal migration by age; no domestic/international split.",
+      "provider": "Czech Statistical Office",
+      "reference_period": "provider coverage",
+      "sha256": "ec5150e9e4470a0b9199ec455d623ea911935468cdb486533e5385efd68a49c0",
+      "url": "https://data.csu.gov.cz/opendata/sady/OBY06A/distribuce/csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "act_243_2000_2021": {
+      "direct_domains": [
+        "rud"
+      ],
+      "limitations": "Public consolidated legal text portal used for extraction and comparison with curated parameters; official e-Sbírka reference is recorded separately.",
+      "provider": "Zákony pro lidi (AION CS) - public consolidated legal text",
+      "reference_period": [
+        2021,
+        2023
+      ],
+      "sha256": "bd30c757d513f550933912f858bde7e9e35484aea8b0d51f73f12221ea42ed47",
+      "url": "https://www.zakonyprolidi.cz/print/cs/2000-243/zneni-20210101.htm?sil=1",
+      "used_by": [
+        "fiscal",
+        "rud"
+      ]
+    },
+    "act_243_2000_2024": {
+      "direct_domains": [
+        "rud"
+      ],
+      "limitations": "Public consolidated legal text portal used for extraction and comparison with curated parameters; official e-Sbírka reference is recorded separately.",
+      "provider": "Zákony pro lidi (AION CS) - public consolidated legal text",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "0505ac22b59f91b661e2e13a834206dfe0b48213fe38b0dfc9a127d0e57bb3d7",
+      "url": "https://www.zakonyprolidi.cz/print/cs/2000-243/zneni-20240101.htm?sil=1",
+      "used_by": [
+        "fiscal",
+        "rud"
+      ]
+    },
+    "act_243_2000_2025": {
+      "direct_domains": [
+        "fiscal",
+        "rud"
+      ],
+      "limitations": "Public consolidated legal text portal used for extraction and comparison with curated parameters; official e-Sbírka reference is recorded separately.",
+      "provider": "Zákony pro lidi (AION CS) - public consolidated legal text",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "866efc7cb976ebc82cc184f33ae743b6bf99b5d0fbf94fe4e7e698bad955f16e",
+      "url": "https://www.zakonyprolidi.cz/print/cs/2000-243/zneni-20250101.htm?sil=1",
+      "used_by": [
+        "fiscal",
+        "rud"
+      ]
+    },
+    "act_243_2000_2026_01": {
+      "direct_domains": [
+        "rud"
+      ],
+      "limitations": "Public consolidated legal text portal used for extraction and comparison with curated parameters; official e-Sbírka reference is recorded separately.",
+      "provider": "Zákony pro lidi (AION CS) - public consolidated legal text",
+      "reference_period": [
+        2026,
+        2026
+      ],
+      "sha256": "8c68b2a0501197feddb3b4cdd3db9b880f1ad8f8d1e11319cec3f7a96e972e84",
+      "url": "https://www.zakonyprolidi.cz/print/cs/2000-243/zneni-20260101.htm?sil=1",
+      "used_by": [
+        "fiscal",
+        "rud"
+      ]
+    },
+    "act_243_2000_2026_09": {
+      "direct_domains": [
+        "fiscal",
+        "rud"
+      ],
+      "limitations": "Public consolidated legal text portal used for extraction and comparison with curated parameters; official e-Sbírka reference is recorded separately.",
+      "provider": "Zákony pro lidi (AION CS) - public consolidated legal text",
+      "reference_period": [
+        2026,
+        2026
+      ],
+      "sha256": "2c741833c1dc0e2fa0725494e40e4874ae2e5cd4ce5f2f6969c49deab8471cf9",
+      "url": "https://www.zakonyprolidi.cz/print/cs/2000-243/zneni-20260829.htm?sil=1",
+      "used_by": [
+        "fiscal",
+        "rud"
+      ]
+    },
+    "bpej": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "soil",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální; classification decree public law",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "BPEJ polygons cover agricultural soil units; absence of a BPEJ polygon does not establish land-use permission or absence of soil value. Protection class is derived from the official 5-digit BPEJ code using vyhláška č. 48/2011 Sb., ve znění vyhlášky č. 364/2023 Sb.; classes I–II are highly protected, not automatically undevelopable.",
+      "provider": "Český úřad zeměměřický a katastrální – RÚIAN účelové územní prvky (editor Státní pozemkový úřad)",
+      "reference_date_status": "service_metadata_undated",
+      "sha256": "72b18b6881f03bd43f069b926f5461a7396101987bc3157ad964a8a422bb27ef",
+      "source_id": "bpej",
+      "status": "available",
+      "url": "https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/MapServer/28/query",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "ArcGIS REST 11.5 layer 28 BonitovanaPudneEkologickaJednotka"
+    },
+    "cadastre_621056": {
+      "dataset_reference_date": "2026-12-10",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Current cadastral registry geometry and declared land attributes. Does not verify ownership, title, easements or planning permissions; no owner attributes are read.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Tři Dvory u Litovle [621056]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot; actual Atom release date recorded per cadastral district",
+      "sha256": "83c7d010b43ff6855f17aca0f3658133532c4f5365a799f97f3a1d020e3db45c",
+      "source_id": "cadastre_621056",
+      "status": "available",
+      "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/621056.zip",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_637157": {
+      "dataset_reference_date": "2026-11-23",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Current cadastral registry geometry and declared land attributes. Does not verify ownership, title, easements or planning permissions; no owner attributes are read.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Chudobín [637157]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot; actual Atom release date recorded per cadastral district",
+      "sha256": "6ab08b1f0ef64226e3836a72dc28baaf24d3537da45952ee9c61c72d35550eac",
+      "source_id": "cadastre_637157",
+      "status": "available",
+      "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/637157.zip",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_637165": {
+      "dataset_reference_date": "2026-12-10",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Current cadastral registry geometry and declared land attributes. Does not verify ownership, title, easements or planning permissions; no owner attributes are read.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Myslechovice [637165]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot; actual Atom release date recorded per cadastral district",
+      "sha256": "e59eed49bc5f6235addf297472cab3a61d10a44575df25da651f37838add0733",
+      "source_id": "cadastre_637165",
+      "status": "available",
+      "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/637165.zip",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_637173": {
+      "dataset_reference_date": "2026-12-10",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Current cadastral registry geometry and declared land attributes. Does not verify ownership, title, easements or planning permissions; no owner attributes are read.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Nasobůrky [637173]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot; actual Atom release date recorded per cadastral district",
+      "sha256": "a33729555b32887dd8adebaf3da97616b17e3274d64df68eb7cf892301ccf983",
+      "source_id": "cadastre_637173",
+      "status": "available",
+      "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/637173.zip",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_637181": {
+      "dataset_reference_date": "2026-11-16",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Current cadastral registry geometry and declared land attributes. Does not verify ownership, title, easements or planning permissions; no owner attributes are read.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Nová Ves u Litovle [637181]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot; actual Atom release date recorded per cadastral district",
+      "sha256": "34ccb40ec205a5e751df99fbfcbc73e94d5bc1483f15ccd61e7023d0ec7d4dfe",
+      "source_id": "cadastre_637181",
+      "status": "available",
+      "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/637181.zip",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_637190": {
+      "dataset_reference_date": "2026-09-07",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Current cadastral registry geometry and declared land attributes. Does not verify ownership, title, easements or planning permissions; no owner attributes are read.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Víska u Litovle [637190]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot; actual Atom release date recorded per cadastral district",
+      "sha256": "8a9bba20468408e21f339daff96a31eb7e493532da8f4db8ca94f5d34d3f9085",
+      "source_id": "cadastre_637190",
+      "status": "available",
+      "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/637190.zip",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_652784": {
+      "dataset_reference_date": "2026-11-09",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Current cadastral registry geometry and declared land attributes. Does not verify ownership, title, easements or planning permissions; no owner attributes are read.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Chořelice [652784]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot; actual Atom release date recorded per cadastral district",
+      "sha256": "4dd1aa36c7cb43fc084a1a6a0f61a4a404bd6f7997fa0bda38f75dbb9edd16f8",
+      "source_id": "cadastre_652784",
+      "status": "available",
+      "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/652784.zip",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_685909": {
+      "dataset_reference_date": "2026-12-10",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Current cadastral registry geometry and declared land attributes. Does not verify ownership, title, easements or planning permissions; no owner attributes are read.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Litovel [685909]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot; actual Atom release date recorded per cadastral district",
+      "sha256": "c742966d253044add864afbe18f29c2c41e1b66dbd74a45b2e60b8f14deebc7a",
+      "source_id": "cadastre_685909",
+      "status": "available",
+      "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/685909.zip",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_746142": {
+      "dataset_reference_date": "2026-12-13",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Current cadastral registry geometry and declared land attributes. Does not verify ownership, title, easements or planning permissions; no owner attributes are read.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Savín [746142]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot; actual Atom release date recorded per cadastral district",
+      "sha256": "42564499af57ce83dc01c9d36aaa6cda38661ff307861f981c88f3bc91f46756",
+      "source_id": "cadastre_746142",
+      "status": "available",
+      "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/746142.zip",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_774332": {
+      "dataset_reference_date": "2026-12-10",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Current cadastral registry geometry and declared land attributes. Does not verify ownership, title, easements or planning permissions; no owner attributes are read.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Rozvadovice [774332]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot; actual Atom release date recorded per cadastral district",
+      "sha256": "6ac7187d4a099069bf636fd159641ad4b58472e72160c2e7cb5d62e99b0b455d",
+      "source_id": "cadastre_774332",
+      "status": "available",
+      "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/774332.zip",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_774341": {
+      "dataset_reference_date": "2026-11-30",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Current cadastral registry geometry and declared land attributes. Does not verify ownership, title, easements or planning permissions; no owner attributes are read.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Unčovice [774341]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot; actual Atom release date recorded per cadastral district",
+      "sha256": "a8b28dd686ca5c1750a48d62b9f6778260af20df20f9903c21b18063fc10caf4",
+      "source_id": "cadastre_774341",
+      "status": "available",
+      "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/774341.zip",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_metadata_621056": {
+      "dataset_reference_date": "2026-12-10",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre_metadata",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Metadata feed describes the current cadastral archive; actual release dates differ by cadastral district and are recorded individually.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Tři Dvory u Litovle [621056]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot metadata",
+      "sha256": "32bdc930b1ba2b8e4e27420a96c0da45782d1228cf72f19845509916f2867605",
+      "source_id": "cadastre_metadata_621056",
+      "status": "available",
+      "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_621056.xml",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_metadata_637157": {
+      "dataset_reference_date": "2026-11-23",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre_metadata",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Metadata feed describes the current cadastral archive; actual release dates differ by cadastral district and are recorded individually.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Chudobín [637157]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot metadata",
+      "sha256": "f09e729ce12543554926b7447a215668839c204a19dcbbfb10beaa11f4f4a592",
+      "source_id": "cadastre_metadata_637157",
+      "status": "available",
+      "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_637157.xml",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_metadata_637165": {
+      "dataset_reference_date": "2026-12-10",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre_metadata",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Metadata feed describes the current cadastral archive; actual release dates differ by cadastral district and are recorded individually.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Myslechovice [637165]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot metadata",
+      "sha256": "fb0c691034af2a64a4c8784eeb5677446a5a17187160c01d0846afd1deca491c",
+      "source_id": "cadastre_metadata_637165",
+      "status": "available",
+      "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_637165.xml",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_metadata_637173": {
+      "dataset_reference_date": "2026-12-10",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre_metadata",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Metadata feed describes the current cadastral archive; actual release dates differ by cadastral district and are recorded individually.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Nasobůrky [637173]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot metadata",
+      "sha256": "0465f2ac2d253c73a2c18c7d376ec8feacdbb1bfc3134a32e8d4c0ff12a962dd",
+      "source_id": "cadastre_metadata_637173",
+      "status": "available",
+      "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_637173.xml",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_metadata_637181": {
+      "dataset_reference_date": "2026-11-16",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre_metadata",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Metadata feed describes the current cadastral archive; actual release dates differ by cadastral district and are recorded individually.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Nová Ves u Litovle [637181]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot metadata",
+      "sha256": "356c797a1681110e3112f682686c44b22039c4e692c36c5470cb6fff910c4dbc",
+      "source_id": "cadastre_metadata_637181",
+      "status": "available",
+      "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_637181.xml",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_metadata_637190": {
+      "dataset_reference_date": "2026-09-07",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre_metadata",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Metadata feed describes the current cadastral archive; actual release dates differ by cadastral district and are recorded individually.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Víska u Litovle [637190]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot metadata",
+      "sha256": "f9346bd89c66f05f70c98224a17b97f9b9810497c05d7fb0e2b0d4196f04bdd4",
+      "source_id": "cadastre_metadata_637190",
+      "status": "available",
+      "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_637190.xml",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_metadata_652784": {
+      "dataset_reference_date": "2026-11-09",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre_metadata",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Metadata feed describes the current cadastral archive; actual release dates differ by cadastral district and are recorded individually.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Chořelice [652784]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot metadata",
+      "sha256": "f60d96c09752e736f3252dcfef7a1acacefe45978e27cb38ce2376432373abe2",
+      "source_id": "cadastre_metadata_652784",
+      "status": "available",
+      "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_652784.xml",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_metadata_685909": {
+      "dataset_reference_date": "2026-12-10",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre_metadata",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Metadata feed describes the current cadastral archive; actual release dates differ by cadastral district and are recorded individually.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Litovel [685909]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot metadata",
+      "sha256": "9d5465373ff7bdc1ee441098a6ff3c4013e2e654034f3fb01ecb6f90073bc3cd",
+      "source_id": "cadastre_metadata_685909",
+      "status": "available",
+      "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_685909.xml",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_metadata_746142": {
+      "dataset_reference_date": "2026-12-13",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre_metadata",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Metadata feed describes the current cadastral archive; actual release dates differ by cadastral district and are recorded individually.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Savín [746142]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot metadata",
+      "sha256": "6acf9cb26b87311236678f889b6f3ce4c3b96bfd068a9ce832edbbf5741059e3",
+      "source_id": "cadastre_metadata_746142",
+      "status": "available",
+      "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_746142.xml",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_metadata_774332": {
+      "dataset_reference_date": "2026-12-10",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre_metadata",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Metadata feed describes the current cadastral archive; actual release dates differ by cadastral district and are recorded individually.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Rozvadovice [774332]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot metadata",
+      "sha256": "d1a1e27b84d7f130aa38aaee537733fec225c7a30bfdadb868ed96bc6ba4c9a2",
+      "source_id": "cadastre_metadata_774332",
+      "status": "available",
+      "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_774332.xml",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "cadastre_metadata_774341": {
+      "dataset_reference_date": "2026-11-30",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "cadastre_metadata",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Metadata feed describes the current cadastral archive; actual release dates differ by cadastral district and are recorded individually.",
+      "metadata_title": "Katastrální mapa pro katastrální území: Unčovice [774341]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot metadata",
+      "sha256": "44e42712fd011c2c9026701b33bd828b179aa20d65f4720669f40c0de1c0e39a",
+      "source_id": "cadastre_metadata_774341",
+      "status": "available",
+      "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_774341.xml",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "cadastral SHP / Atom feed"
+    },
+    "csu_bvz_completions_2025": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Annual municipal completed dwellings 1997-2025 (total only, no family/apartment breakdown); 2025 follows the revised RÚIAN-based methodology and is kept separate from MOS. Dash means no completed dwelling reported in the table.",
+      "reference_period": [
+        "1997",
+        "2025"
+      ],
+      "sha256": "63ad5de31e4e7c6298d13b328e6b74f84f9247f4383907b3d1f41d762d251386",
+      "url": "https://csu.gov.cz/docs/107508/55662731-02ca-a8f4-43bc-0b517c5bd00c/bvzcr090726_14.xlsx?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "csu_cadastral_area": {
+      "direct_domains": [
+        "rud"
+      ],
+      "limitations": "RSO03A municipal arable/land structure dataset in long CSV form, indicator 4582 Výměra území (ha), type 0 Celková výměra. Used for raw cadastral-area baseline validation and cap-binding counterfactuals; depends on ČÚZK/ISKN data and can reflect later revisions than a decree's publication vintage.",
+      "provider": "Czech Statistical Office / Czech Office for Surveying, Mapping and Cadastre",
+      "reference_period": "annual closing state; year Y is state to 31 December Y",
+      "sha256": "e6e9dd63dbdd7d0f9c8da164b5fafbf03da5ccfcd75cb77337a2fe3938a6dc3f",
+      "url": "https://data.csu.gov.cz/opendata/sady/RSO03A/distribuce/csv",
+      "used_by": [
+        "fiscal",
+        "rud"
+      ]
+    },
+    "csu_census_history_rso06": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Municipal census counts of population and houses; historical census definitions and territorial boundaries differ. Population 2001 uses registered residence; 2011 and 2021 use usual residence. House counts do not separate occupied and unoccupied units.",
+      "reference_period": "Census years 1869-2021",
+      "sha256": "6ec81447bfde4eaa132dc9435232e2ff16c6bbd34defdecfdf6004db7fb39631",
+      "url": "https://data.csu.gov.cz/opendata/sady/RSO06/distribuce/csv",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "csu_cpi": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual average consumer price inflation (indicator 6134J06). Used only to express nominal financial values in the prices of the latest requested year.",
+      "provider": "Czech Statistical Office",
+      "reference_period": "provider coverage",
+      "sha256": "292ba198d518ef5d92ed98743e8b2c97bdd62f96a945e3691c5002eff47f5df3",
+      "url": "https://data.csu.gov.cz/opendata/sady/CEN0101H/distribuce/csv",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "csu_municipality_orp": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Current municipality-to-ORP relationship.",
+      "provider": "Czech Statistical Office",
+      "reference_period": "provider coverage",
+      "sha256": "3c16394175f34a3de50496554502dc6ce0050b840a2689c6c24cb3b85edc0fd3",
+      "url": "https://apl.czso.cz/iSMS/do_cis_export?kodcis=65&typdat=1&cisvaz=43_1182&cisjaz=203&format=2",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "csu_population": {
+      "direct_domains": [
+        "finance",
+        "rud"
+      ],
+      "limitations": "Municipal population by sex at 1 January, 1 July and 31 December. The workflow uses the total-sex closing stock at 31 December (indicator 2406K2) as the explicit year-end exposure denominator; it does not use the UCJED pocob registry field as a historical series.",
+      "provider": "Czech Statistical Office",
+      "reference_period": "provider coverage",
+      "sha256": "9bdbb8df3bbfc0d45e3706cc15b0ed8c032c19a457d427bd1ce3d18f0016b243",
+      "url": "https://data.csu.gov.cz/opendata/sady/OBY02A/distribuce/csv",
+      "used_by": [
+        "finance",
+        "fiscal",
+        "rud"
+      ]
+    },
+    "csu_sldb_2011_domacnosti": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2011 households at 2011-03-26, CP1250 CSV in ZIP, original 2011 territorial structure; only documented vse10131 category parsed.",
+      "reference_period": [
+        "2011-03-26",
+        "2011-03-26"
+      ],
+      "sha256": "dfbb203adea47a925432614e00a97930d225ed196e7ebdf46dc31ecad0a8b638",
+      "url": "https://csu.gov.cz/docs/107516/c922bcab-a1f1-e3c3-89e9-8d885ca24838/sldb_domacnosti.zip",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "csu_sldb_2011_domybyty": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2011 houses and dwellings at 2011-03-26, CP1250 CSV in ZIP, original 2011 territorial structure; residence basis usual residence, 2011 building/age/tenure categories differ from 2021.",
+      "reference_period": [
+        "2011-03-26",
+        "2011-03-26"
+      ],
+      "sha256": "04b8fc2a46979ff59bd3ff8f5e9eab2f714f8e4b6dfe1e61300a2026e1bbc539",
+      "url": "https://csu.gov.cz/docs/107516/77817015-f657-9683-5a03-f2d9d64892fa/sldb_domybyty.zip",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "fa_statutory_gross_revenue": {
+      "direct_domains": [
+        "fiscal",
+        "rud"
+      ],
+      "limitations": "National monthly cumulative statutory gross revenues of income taxes, VAT and hazard taxes by transfer deadline, in CZK. Used as authoritative category-resolved base for RUD scenario modelling; 2026 is incomplete until year-end and is not treated as a complete annual base.",
+      "provider": "Financial Administration of the Czech Republic",
+      "reference_period": "2022-2026 monthly cumulative statutory gross revenues, national totals",
+      "sha256": "49bbfd2739e69a4f0757ed9191c76433fd3d83f656ae255d38455de3e09a2fb8",
+      "url": "https://financnisprava.gov.cz/assets/cs/prilohy/d-kraje-a-obce/GRAFY-INKASA_2022-2026.xlsx",
+      "used_by": [
+        "fiscal",
+        "rud"
+      ]
+    },
+    "fa_tax_collections": {
+      "direct_domains": [
+        "fiscal",
+        "rud"
+      ],
+      "limitations": "National gross tax and levy collection totals in million CZK by revenue category, not municipality-level and not monthly. Used to construct statutory main and employment RUD tax bases by applying Act 243/2000 rates; service data ends with 2025.",
+      "provider": "Financial Administration of the Czech Republic",
+      "reference_period": "1993-2025 calendar years, national totals",
+      "sha256": "88caf9cffeb20e37ffe07ed2dcb6746865ab2235aacc553a6b386013c7c022b4",
+      "url": "https://financnisprava.gov.cz/assets/cs/prilohy/d-danova-statistika/Inkasa_dani_1993-2025_grafy.xls",
+      "used_by": [
+        "fiscal",
+        "rud"
+      ]
+    },
+    "flood_active_zone": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "flood",
+      "license": "CC BY 4.0, VÚV TGM / HEIS; attribution required",
+      "license_url": "https://heis.vuv.cz/",
+      "limitations": "Official declared active flood-zone geometry. Intersection is a screening overlay, not a standalone construction prohibition or permit decision; verify the specific water-authority decision.",
+      "provider": "Výzkumný ústav vodohospodářský T. G. Masaryka, v.v.i. (VÚV TGM) – ISVS/HEIS",
+      "reference_date_status": "service_metadata_undated",
+      "sha256": "53797f8cde992fcac4cd65b46462b2d89bde3d1c204aa0809e4b803f8a81b14c",
+      "source_id": "flood_active_zone",
+      "status": "available",
+      "url": "https://ags.vuv.cz/arcgis/rest/services/isvs_voda/isvs_voda/MapServer/11/query",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "ArcGIS REST 10.91 layer 11 ZaplavUzemi_AktivniZony"
+    },
+    "flood_q100": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "flood",
+      "license": "CC BY 4.0, VÚV TGM / HEIS; attribution required",
+      "license_url": "https://heis.vuv.cz/",
+      "limitations": "Descriptive official flood-return-period extent layer; not independently verified as an individual legal designation or standalone construction prohibition. Watercourses without mapped zone are not represented.",
+      "provider": "Výzkumný ústav vodohospodářský T. G. Masaryka, v.v.i. (VÚV TGM) – ISVS/HEIS",
+      "reference_date_status": "service_metadata_undated",
+      "sha256": "761002dc579eecc3b97d02380f26d8d6c19cd1bc12a0a8ff48285248a891a673",
+      "source_id": "flood_q100",
+      "status": "available",
+      "url": "https://ags.vuv.cz/arcgis/rest/services/isvs_voda/isvs_voda/MapServer/13/query",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "ArcGIS REST 10.91 layer 13 ZaplavUzemi_Q100"
+    },
+    "flood_q20": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "flood",
+      "license": "CC BY 4.0, VÚV TGM / HEIS; attribution required",
+      "license_url": "https://heis.vuv.cz/",
+      "limitations": "Descriptive official flood-return-period extent layer; not independently verified as an individual legal designation or standalone construction prohibition. Watercourses without mapped zone are not represented.",
+      "provider": "Výzkumný ústav vodohospodářský T. G. Masaryka, v.v.i. (VÚV TGM) – ISVS/HEIS",
+      "reference_date_status": "service_metadata_undated",
+      "sha256": "052460242643cfafee813ad72c74b6bd0878c7363c8c12e820eb557a19f17623",
+      "source_id": "flood_q20",
+      "status": "available",
+      "url": "https://ags.vuv.cz/arcgis/rest/services/isvs_voda/isvs_voda/MapServer/14/query",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "ArcGIS REST 10.91 layer 14 ZaplavUzemi_Q20"
+    },
+    "flood_q5": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "flood",
+      "license": "CC BY 4.0, VÚV TGM / HEIS; attribution required",
+      "license_url": "https://heis.vuv.cz/",
+      "limitations": "Descriptive official flood-return-period extent layer; not independently verified as an individual legal designation or standalone construction prohibition. Watercourses without mapped zone are not represented.",
+      "provider": "Výzkumný ústav vodohospodářský T. G. Masaryka, v.v.i. (VÚV TGM) – ISVS/HEIS",
+      "reference_date_status": "service_metadata_undated",
+      "sha256": "c2f73c2abff288c8df1b53649b3293bc7111ee4f5db0618f65890ae883f6d14c",
+      "source_id": "flood_q5",
+      "status": "available",
+      "url": "https://ags.vuv.cz/arcgis/rest/services/isvs_voda/isvs_voda/MapServer/15/query",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "ArcGIS REST 10.91 layer 15 ZaplavUzemi_Q5"
+    },
+    "flood_q500": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "flood",
+      "license": "CC BY 4.0, VÚV TGM / HEIS; attribution required",
+      "license_url": "https://heis.vuv.cz/",
+      "limitations": "Descriptive official flood-return-period extent layer; not independently verified as an individual legal designation or standalone construction prohibition. Watercourses without mapped zone are not represented.",
+      "provider": "Výzkumný ústav vodohospodářský T. G. Masaryka, v.v.i. (VÚV TGM) – ISVS/HEIS",
+      "reference_date_status": "service_metadata_undated",
+      "sha256": "6fa1fe1cd6debd64f7a9f93660a341684169fea401e63a3a11464b66d9de611a",
+      "source_id": "flood_q500",
+      "status": "available",
+      "url": "https://ags.vuv.cz/arcgis/rest/services/isvs_voda/isvs_voda/MapServer/12/query",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "ArcGIS REST 10.91 layer 12 ZaplavUzemi_Q500"
+    },
+    "forest_land_8a": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "forest",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Registered forest-land parcels from the cadastre; not ownership, not forest management plan, not the 30 m forest protection zone; unbuilt/forest land is not available development land.",
+      "provider": "Český úřad zeměměřický a katastrální (cadastral parcels via validated phase 8A run)",
+      "reference_date_status": "phase8a_field_level_reference_dates",
+      "sha256": "da525af6466f29f0b36066f1575345a0bb6899fb6c2a68e8c5f10b5c3a29ffd1",
+      "source_id": "forest_land_8a",
+      "status": "available",
+      "url": "phase8a://parcels.parquet?category_code=10",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "phase8a:d612562b5ec3"
+    },
+    "forest_protection_zone": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "forest",
+      "license": "restricted public-access ÚAP dataset; verify local licence",
+      "license_url": "https://www.nli.gov.cz/",
+      "limitations": "No public machine-readable download discovered; local documented adapter may supply a verified dataset. Missing coverage is not verified absence.",
+      "provider": "Národní lesnický institut / ÚAP (NLI)",
+      "reference_date_status": "not_available",
+      "source_id": "forest_protection_zone",
+      "status": "unavailable",
+      "url": "https://www.nli.gov.cz/data/OP_30m",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "unavailable_public_source"
+    },
+    "infrastructure_national": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "infrastructure",
+      "license": "varies by operator",
+      "limitations": "No unified verified national machine-readable infrastructure constraint layer discovered; local documented adapters may supply verified operator or planning layers. Missing coverage is not verified absence.",
+      "provider": "no single public national open dataset discovered",
+      "reference_date_status": "not_available",
+      "source_id": "infrastructure_national",
+      "status": "unavailable",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "unavailable_public_source"
+    },
+    "land_type_codelist": {
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "codelist",
+      "license": "ČÚZK open data, CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Cadastral land-type code list (DRUPOZ_KOD). Registered legal cadastral category, not physical land cover or planning land use.",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current registry codelist",
+      "sha256": "04e60377930d2c0e7d22bb31b537e7e6100033741a45841b77f3fc89a4db833f",
+      "source_id": "land_type_codelist",
+      "status": "available",
+      "url": "https://services.cuzk.cz/sestavy/cis/SC_D_POZEMKU.zip",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "SC_D_POZEMKU status=VALID"
+    },
+    "local_plan_8531b352f81f": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "plan_geometry_local_adapter",
+      "license": "local workspace adapter; retain original source rights",
+      "limitations": "Documented local GeoJSON/GeoPackage plan adapter; only explicit polygon geometry and attributes are accepted; no geometry is fabricated from PDFs or raster plans. Raw inventory features: 1497; accepted after validation, identifier checks and municipal boundary clipping: 1497; rejected: 0.",
+      "provider": "local documented planning adapter",
+      "reference_date_status": "local_adapter_document_dates_preserved_per_feature",
+      "sha256": "8531b352f81fca25bbf11918bcc052f758582ef1c0afc4269f51d13e8c0e65f6",
+      "source_id": "local_plan_8531b352f81f",
+      "status": "available",
+      "url": "local-adapter+sha256:8531b352f81fca25bbf11918bcc052f758582ef1c0afc4269f51d13e8c0e65f6",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "local-adapter:.gpkg"
+    },
+    "local_regulations_52669f88bc08": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "plan_regulations_local_adapter",
+      "license": "local workspace adapter; retain original source rights",
+      "limitations": "Documented local regulations adapter; missing regulations are reported, never fabricated from ambiguous documents.",
+      "provider": "local documented regulations adapter",
+      "reference_date_status": "local_adapter_per_regulation_date",
+      "sha256": "52669f88bc08b5e726a3b14b71ded51a2c20aa0c0a18c403cc9c1f52a0619536",
+      "source_id": "local_regulations_52669f88bc08",
+      "status": "available",
+      "url": "local-adapter+sha256:52669f88bc08b5e726a3b14b71ded51a2c20aa0c0a18c403cc9c1f52a0619536",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "local-adapter:.json"
+    },
+    "monitor_finm_2011": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2011,
+        2011
+      ],
+      "sha256": "32f4215ce2b7fc88b0a94f76e82d5ee2d8fb0c73b544c32ecbdd0099b6fa64f9",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2011_12_Data_CSUIS_FINM.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_finm_2012": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2012,
+        2012
+      ],
+      "sha256": "f3b5affc1ec6b83fec0e7a306d431cf5aa1d34541e94005804a0eb4fc3d1b929",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2012_12_Data_CSUIS_FINM.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_finm_2013": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2013,
+        2013
+      ],
+      "sha256": "47af03028bd5f8de5ef65521ff98b550d45ef4407c51fd619e6927e7ee0798f8",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2013_12_Data_CSUIS_FINM.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_finm_2014": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2014,
+        2014
+      ],
+      "sha256": "71ca7860e95f5aa50fd6ab4933e0d7afe17f8cc3fdc777f3387dea491761e737",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2014_12_Data_CSUIS_FINM.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_finm_2015": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2015,
+        2015
+      ],
+      "sha256": "f73fece6c8a0b0d7f55dec2032cd92021ffcb3c8c165da4a1ce31668db876d7d",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2015_12_Data_CSUIS_FINM.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_finm_2016": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2016,
+        2016
+      ],
+      "sha256": "08566111139a11d4a99a0fe6d6314abefedff73cd90646b90726b3f7574b6e65",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2016_12_Data_CSUIS_FINM.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_finm_2017": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2017,
+        2017
+      ],
+      "sha256": "86209a35fd64028330b0b87b29f0d01b333b380d8be6a2c8a8ffd1721c8c2b47",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2017_12_Data_CSUIS_FINM.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_finm_2018": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2018,
+        2018
+      ],
+      "sha256": "f55d4db052a8975c6bd4587d37fa7d6d77d4c0a05f3e33e64562fe832fdf5ee7",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2018_12_Data_CSUIS_FINM.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_finm_2019": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2019,
+        2019
+      ],
+      "sha256": "d3d9cb9e206f4a68d7baf61a1f5762214158c93086e1bc458f88038e14131943",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2019_12_Data_CSUIS_FINM.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_finm_2020": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2020,
+        2020
+      ],
+      "sha256": "d702c85b8931a3816757f313b03ffcb01653a1f218a29f66a2b953c0a3c168f1",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2020_12_Data_CSUIS_FINM.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_finm_2021": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "2eff86e28d0fd67363f8dadf3ed6147ecfefdcd09d84cfb007f7b1a00f47ac6e",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2021_12_Data_CSUIS_FINM.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_finm_2022": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "d8b966328c7e7862ef8c2a815214a73f75e3a3aaca6467c48ee9d68f3e2c7d40",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2022_12_Data_CSUIS_FINM.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_finm_2023": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "546ff3ec9e3f4d417df6267c6c49f04b9b0810dbef3b637045e0c2282859b389",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2023_12_Data_CSUIS_FINM.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_finm_2024": {
+      "direct_domains": [
+        "finance",
+        "rud"
+      ],
+      "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "634be377587abb45e61d2b2a7e2a12fad4a80cf531a5effa2815fe18c06a3ae6",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2024_12_Data_CSUIS_FINM.zip",
+      "used_by": [
+        "finance",
+        "fiscal",
+        "rud"
+      ]
+    },
+    "monitor_finm_2025": {
+      "direct_domains": [
+        "finance",
+        "rud"
+      ],
+      "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "3d48d2ea5e273273301b4c28888c03c4c3ae694c0620480d51ac8524a4f9b123",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2025_12_Data_CSUIS_FINM.zip",
+      "used_by": [
+        "finance",
+        "fiscal",
+        "rud"
+      ]
+    },
+    "monitor_paragraf": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Paragraph codelist with validity dates for the budget classification; some labels are blank in the official source.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": "provider coverage",
+      "sha256": "804bb2e01c8547ac8ed092e6b2695c683be9d88669e1bc4ae6f8b07015c82992",
+      "url": "https://monitor.statnipokladna.gov.cz/data/xml/paragraf.xml",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_rozv_2011": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual balance-sheet extract for accounting units. Debt and cash indicators are available for the actual stage only.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2011,
+        2011
+      ],
+      "sha256": "94db9b3de7165ca0212f11623d0ea90b272b87dd59f31510cc43adef70645769",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/Rozvaha/2011_12_Data_CSUIS_ROZV.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_rozv_2012": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual balance-sheet extract for accounting units. Debt and cash indicators are available for the actual stage only.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2012,
+        2012
+      ],
+      "sha256": "475aee4f073553cdd65122e905af56808111afd660398673666882bf66be48d8",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/Rozvaha/2012_12_Data_CSUIS_ROZV.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_rozv_2013": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual balance-sheet extract for accounting units. Debt and cash indicators are available for the actual stage only.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2013,
+        2013
+      ],
+      "sha256": "ac50b02c52aa89e066d69c75008896c04ed6d82dddf7ae183e64207787b55861",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/Rozvaha/2013_12_Data_CSUIS_ROZV.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_rozv_2014": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual balance-sheet extract for accounting units. Debt and cash indicators are available for the actual stage only.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2014,
+        2014
+      ],
+      "sha256": "3c497fb8b8779658a43631a073491389b1e7f974b02497ec5d36afaf5dfcc593",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/Rozvaha/2014_12_Data_CSUIS_ROZV.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_rozv_2015": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual balance-sheet extract for accounting units. Debt and cash indicators are available for the actual stage only.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2015,
+        2015
+      ],
+      "sha256": "1dfd599f65642a1c4f918615d192bbab979ea93ad5ae20202cba08c5e79d870b",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/Rozvaha/2015_12_Data_CSUIS_ROZV.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_rozv_2016": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual balance-sheet extract for accounting units. Debt and cash indicators are available for the actual stage only.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2016,
+        2016
+      ],
+      "sha256": "573b5cf1be44d88bcd793f98587a277d1ff11a891ad38e6c8979054bf61deb0f",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/Rozvaha/2016_12_Data_CSUIS_ROZV.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_rozv_2017": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual balance-sheet extract for accounting units. Debt and cash indicators are available for the actual stage only.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2017,
+        2017
+      ],
+      "sha256": "a731ddf15322667ee31b3d0817238da9375d5039c8ddad927c4f48d30b1a84c7",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/Rozvaha/2017_12_Data_CSUIS_ROZV.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_rozv_2018": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual balance-sheet extract for accounting units. Debt and cash indicators are available for the actual stage only.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2018,
+        2018
+      ],
+      "sha256": "496c20538a5c4d2a6405f93637e5d4c8b5c2468ae097d42620909ff52aa5cb08",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/Rozvaha/2018_12_Data_CSUIS_ROZV.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_rozv_2019": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual balance-sheet extract for accounting units. Debt and cash indicators are available for the actual stage only.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2019,
+        2019
+      ],
+      "sha256": "54152150f7960e7a4fb129eb435b378364cbfbbc3a2ea9cea06988a144a5ea21",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/Rozvaha/2019_12_Data_CSUIS_ROZV.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_rozv_2020": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual balance-sheet extract for accounting units. Debt and cash indicators are available for the actual stage only.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2020,
+        2020
+      ],
+      "sha256": "7223236e379d5f3567afe95bef0d2e96ef4c5829261eb0cb8cebc3f1b067f250",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/Rozvaha/2020_12_Data_CSUIS_ROZV.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_rozv_2021": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual balance-sheet extract for accounting units. Debt and cash indicators are available for the actual stage only.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "0b44da9ec30ff43c2dcd6385b140fbbfe6045b04d96de80e6ee66c7b70e55243",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/Rozvaha/2021_12_Data_CSUIS_ROZV.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_rozv_2022": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual balance-sheet extract for accounting units. Debt and cash indicators are available for the actual stage only.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "6689c5efc4aa04023ee6d253e239e41c6a011bc8e59c491b5f079874f422e7cc",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/Rozvaha/2022_12_Data_CSUIS_ROZV.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_rozv_2023": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual balance-sheet extract for accounting units. Debt and cash indicators are available for the actual stage only.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "4556ab04f01e33f0540f90ea5d0498f058240e95e9090aaf04a75cfa9f6f5c40",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/Rozvaha/2023_12_Data_CSUIS_ROZV.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_rozv_2024": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual balance-sheet extract for accounting units. Debt and cash indicators are available for the actual stage only.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "63bbf2b0fcd400dbf5c0e9d8efab668fa01da8306ab6bdc7595a312cb76ff56a",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/Rozvaha/2024_12_Data_CSUIS_ROZV.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_rozv_2025": {
+      "direct_domains": [
+        "finance"
+      ],
+      "limitations": "Annual balance-sheet extract for accounting units. Debt and cash indicators are available for the actual stage only.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "80658386aff7e4254b5c5c3ba993a3fb409e29b1258f00a592e7aac94f3aa844",
+      "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/Rozvaha/2025_12_Data_CSUIS_ROZV.zip",
+      "used_by": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    "monitor_ucjed": {
+      "direct_domains": [
+        "finance",
+        "rud"
+      ],
+      "limitations": "Accounting-unit codelist. Municipality records use druhuj_id=4 and zuj_id equal to the six-digit municipality code. Population in the pocob field is recorded in the registry and used as the exposure denominator.",
+      "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
+      "reference_period": "provider coverage",
+      "sha256": "3d18d0f8323393cddeada8235b525187d13aaa344fc3af155f3144a233391bc3",
+      "url": "https://monitor.statnipokladna.gov.cz/data/xml/ucjed.xml",
+      "used_by": [
+        "finance",
+        "fiscal",
+        "rud"
+      ]
+    },
+    "mos_2000": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2000,
+        2000
+      ],
+      "sha256": "567ccc98b85885172601b5a250257e625b380022a169e7132e6122f86431aa89",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2000.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2001": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2001,
+        2001
+      ],
+      "sha256": "69dc549bc9c3d387fba315e5f511af9b64a861cce9208779f46cba67e82dae19",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2001.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2002": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2002,
+        2002
+      ],
+      "sha256": "c2a55741419fa464878d1b3558bbc926dcf986a5942afeaacf58e27112a0a19d",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2002.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2003": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2003,
+        2003
+      ],
+      "sha256": "4b27c0e6f0cf91f30354f3a11004f71ebcd89466d477741285096d01c39e0f18",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2003.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2004": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2004,
+        2004
+      ],
+      "sha256": "43f457606b5a6a4c3b5a345a1ed69f20985da3e90f496e7fd98526dcb5510ab2",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2004.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2005": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2005,
+        2005
+      ],
+      "sha256": "38d737489f75af59cf347bdf643e31bc6b5cf4349a2c4a48858dc74edfd8d47f",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2005.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2006": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2006,
+        2006
+      ],
+      "sha256": "6b5fbad718beec35b723946c8b93270c1b3ee3cca68c76cfe00e8f1c94bc5888",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2006.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2007": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2007,
+        2007
+      ],
+      "sha256": "e089b1573eac73474b29bde0bfc72224f4c7d7e812d9262c230f15bd2d4180a7",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2007.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2008": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2008,
+        2008
+      ],
+      "sha256": "07b4c8f8f56f0451d1c52344bb65cdbf6a1d54e2835f2f8a96e7f9f59ca42437",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2008.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2009": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2009,
+        2009
+      ],
+      "sha256": "148c1132670a5d144e83d743642b1228bf791fb0add2e46b65a12dbe0909eaa8",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2009.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2010": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2010,
+        2010
+      ],
+      "sha256": "6a126977827c313b4e55e7112ef333a7030a0b2f2fb62928c4eea3e3fe66db25",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2010.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2011": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2011,
+        2011
+      ],
+      "sha256": "aa8d295e2858d7e215abec1e05dbc4337e631c5ec8365fde5b3f3f23e9e5d665",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2011.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2012": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2012,
+        2012
+      ],
+      "sha256": "033c0855d0e698d11283723d09eaba16969ae38dac12c8a6b5bafbd75eb63693",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2012.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2013": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2013,
+        2013
+      ],
+      "sha256": "2b54db7a15918fb2652a0fcc717b8422dc01726552da238a65b10a105c661319",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2013.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2014": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2014,
+        2014
+      ],
+      "sha256": "e40f955889b4b295b0cad819677b79036c79488ff04e4557a90e05bebf9fbe41",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2014.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2015": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2015,
+        2015
+      ],
+      "sha256": "5bd185416284098689c29fa26c9d31864a93125b8f214dd677acd7032193c781",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2015.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2016": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2016,
+        2016
+      ],
+      "sha256": "8ecef3046644f90adc80f8a9a628b1844632179c0f421ee2c79b8e76dbe0d0bd",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2016.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2017": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2017,
+        2017
+      ],
+      "sha256": "1fe76ceacd907a3c052299b1fbf33275aa24d3a0ef0a9d44450beb2c95217bbc",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2017.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2018": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2018,
+        2018
+      ],
+      "sha256": "50ba659423bcae24827f638f7b0d8c2fc10018094dbb9a7fba81eba8fc3d0d76",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2018.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2019": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2019,
+        2019
+      ],
+      "sha256": "1a445008c832996e305cd7181cf53d7977e4d5af8235133870a969484695b735",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2019.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2020": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2020,
+        2020
+      ],
+      "sha256": "7a90c8507917ae7ebb0c507c5ffd65b5ea91b1a398d25b77546b0fbafea2ce46",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2020.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "abcacf7af5fab07415b3921c7c454519a5e0fd293fd94d856de49052a8b74888",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2021.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "cded9dac2ec499657c4c6a9e2cddf909abddaba193908f3d20b3e99461ad37f1",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2022.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "4d3ce4cf41781b9a4de74aaa5f2be9e0a6668373165b474a662c12af30d6a531",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2023.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "ac6cb67f22c45606675424c6dd6ee8dd61bad5d0d3b595593267184aad36f54e",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2024.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Calendar-year stocks and gross flows; geography as published.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "7a3affa34717b7e19f6408b21a5c766070b9d4530778c1d6e1c9b2ae5da86258",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2025.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_indicators": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Verify units, validity and official labels.",
+      "provider": "Czech Statistical Office",
+      "reference_period": "provider coverage",
+      "sha256": "af13a862f48aeb419a131ae2235675df2c892167f7730aa816817528c99a3274",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_ukaz.csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mos_territories": {
+      "direct_domains": [
+        "demography",
+        "finance",
+        "rud",
+        "spatial"
+      ],
+      "family": "reference",
+      "license": "Czech Statistical Office open data; public administrative register",
+      "license_url": "https://data.csu.gov.cz/",
+      "limitations": "Current and past municipal names and administrative assignments; may miss boundary adjustments.",
+      "provider": "Czech Statistical Office",
+      "reference_period": "provider coverage",
+      "sha256": "75d6faf4e8b92a9c2c3e356a29b0d73078fc7a3c114e84912bb1a8fabcfcd440",
+      "source_id": "territories",
+      "status": "available",
+      "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_uzemi.csv",
+      "used_by": [
+        "demography",
+        "finance",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "rud",
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ]
+    },
+    "nature_mzchu": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "nature",
+      "license": "CC BY 4.0, AOPK ČR; attribution required",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Official registered protection geometry; overlay does not replace case-specific nature-protection assessment.",
+      "provider": "Agentura ochrany přírody a krajiny České republiky (AOPK ČR)",
+      "reference_date_status": "service_metadata_undated",
+      "sha256": "bfa1cde49a7dc9efbc5abeb0a8547630c1215c11aee69e524da40799b846f51c",
+      "source_id": "nature_mzchu",
+      "status": "available",
+      "url": "https://gis.nature.cz/ArcGIS/rest/services/UzemniOchrana/ChranUzemi/MapServer/0/query",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "ArcGIS REST 11.5 layer 0 Maloplošné zvláště chráněné území (MZCHÚ)"
+    },
+    "nature_mzchu_protection_zone": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "nature",
+      "license": "CC BY 4.0, AOPK ČR; attribution required",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Official registered protection geometry; overlay does not replace case-specific nature-protection assessment.",
+      "provider": "Agentura ochrany přírody a krajiny České republiky (AOPK ČR)",
+      "reference_date_status": "service_metadata_undated",
+      "sha256": "c4f7f99da1ff772762c3aa96f43e5befef3ccd1d6155216688076476b6d43a70",
+      "source_id": "nature_mzchu_protection_zone",
+      "status": "available",
+      "url": "https://gis.nature.cz/ArcGIS/rest/services/UzemniOchrana/ChranUzemi/MapServer/1/query",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "ArcGIS REST 11.5 layer 1 Ochranné pásmo MZCHÚ"
+    },
+    "nature_natura_evl": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "nature",
+      "license": "CC BY 4.0, AOPK ČR; attribution required",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Official registered protection geometry; overlay does not replace case-specific nature-protection assessment.",
+      "provider": "Agentura ochrany přírody a krajiny České republiky (AOPK ČR)",
+      "reference_date_status": "service_metadata_undated",
+      "sha256": "73c97b61d08dc7aa41294427f4059f3412ec981c7591890070e48298f9e591fc",
+      "source_id": "nature_natura_evl",
+      "status": "available",
+      "url": "https://gis.nature.cz/ArcGIS/rest/services/UzemniOchrana/Natura2000/MapServer/1/query",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "ArcGIS REST 11.5 layer 1 Evropsky významná lokalita (EVL)"
+    },
+    "nature_natura_po": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "nature",
+      "license": "CC BY 4.0, AOPK ČR; attribution required",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Official registered protection geometry; overlay does not replace case-specific nature-protection assessment.",
+      "provider": "Agentura ochrany přírody a krajiny České republiky (AOPK ČR)",
+      "reference_date_status": "service_metadata_undated",
+      "sha256": "9aa05c8665facdab7c41f2989c52ccee166da5cc30f898b1e67a17a8f16d3227",
+      "source_id": "nature_natura_po",
+      "status": "available",
+      "url": "https://gis.nature.cz/ArcGIS/rest/services/UzemniOchrana/Natura2000/MapServer/0/query",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "ArcGIS REST 11.5 layer 0 Ptačí oblast (PO)"
+    },
+    "nature_uses": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "nature",
+      "license": "CC BY 4.0, AOPK ČR; attribution required",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Advisory methodically unified ÚSES overlay; legal force depends on incorporation into planning documentation or a decision. Not a standalone prohibition.",
+      "provider": "Agentura ochrany přírody a krajiny České republiky (AOPK ČR)",
+      "reference_date_status": "service_metadata_undated",
+      "sha256": "4cf52cb654414b33e405d2712e4d0a385959027df53b6b21154590868b9e888e",
+      "source_id": "nature_uses",
+      "status": "available",
+      "url": "https://gis.nature.cz/ArcGIS/rest/services/Aplikace/Opendata/MapServer/20/query",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "ArcGIS REST 11.5 layer 20 USES - metodicky sjednocene vymezeni uzemniho systemu ekologicke stability"
+    },
+    "nature_vzchu": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "nature",
+      "license": "CC BY 4.0, AOPK ČR; attribution required",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Official registered protection geometry; overlay does not replace case-specific nature-protection assessment.",
+      "provider": "Agentura ochrany přírody a krajiny České republiky (AOPK ČR)",
+      "reference_date_status": "service_metadata_undated",
+      "sha256": "ca9f9efeaa8734d94d62934a27dd9226d89a1004764424ad6017951bea7d75e0",
+      "source_id": "nature_vzchu",
+      "status": "available",
+      "url": "https://gis.nature.cz/ArcGIS/rest/services/UzemniOchrana/ChranUzemi/MapServer/3/query",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "ArcGIS REST 11.5 layer 3 Velkoplošné zvláště chráněné území"
+    },
+    "nature_vzchu_zonation": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "nature",
+      "license": "CC BY 4.0, AOPK ČR; attribution required",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Official registered protection geometry; overlay does not replace case-specific nature-protection assessment.",
+      "provider": "Agentura ochrany přírody a krajiny České republiky (AOPK ČR)",
+      "reference_date_status": "service_metadata_undated",
+      "sha256": "e11471d83e8e96d0b117f1529a7451e0a84b54401914d89463a48b1cb6bd281d",
+      "source_id": "nature_vzchu_zonation",
+      "status": "available",
+      "url": "https://gis.nature.cz/ArcGIS/rest/services/UzemniOchrana/ChranUzemi/MapServer/2/query",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "ArcGIS REST 11.5 layer 2 Zonace velkoplošného zvláště chráněného území"
+    },
+    "ngup_document_search": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "plan_metadata",
+      "license": "Public administrative information; portal terms at https://uzemniplanovani.gov.cz/",
+      "license_url": "https://uzemniplanovani.gov.cz/",
+      "limitations": "Public metadata listing of planning documents; machine-readable spatial plan geometry and regulations are not uniformly published through the public portal. Proposed documents are drafts; issued documents are effective from the recorded date unless superseded.",
+      "provider": "Ministerstvo pro místní rozvoj – Národní geoportál územního plánování (NGÚP)",
+      "reference_date_status": "registry_listing_retrieved_date_not_document_date",
+      "sha256": "170d6e169c1ffaec16ba39426cff60def464dce0cc16ce2d67909c912b54cecd",
+      "source_id": "ngup_document_search",
+      "status": "available",
+      "url": "https://uzemniplanovani.gov.cz/dokumenty-obci",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "NGÚP public document registry listing v2"
+    },
+    "ql_csu_population_age": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Usual residence at the census date; municipal detail subject to population coverage. Not the annual balance.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "b364f4eeba730a2bf35fa7958ac93ae146e65395ac62e06e32bf820f3f008409",
+      "url": "https://csu.gov.cz/docs/107508/2a435746-ada6-36ff-88ab-0773089ddd27/sldb2021_vek1_pohlavi.csv?version=1.0",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "rud_decree_145_2026": {
+      "direct_domains": [
+        "fiscal",
+        "rud"
+      ],
+      "limitations": "The official informative JSON is an official reproduction of the decree and its annex. Earlier annual decrees may not be exposed through the public e-Sbírka API; absent official documents are not reconstructed.",
+      "provider": "Office of the Government of the Czech Republic - e-Sbírka",
+      "reference_period": [
+        2026,
+        2026
+      ],
+      "sha256": "4b532775d0051532da7e8b81ace67554f35cf4c7fba9214c8d3ab76b5478e4d5",
+      "url": "https://e-sbirka.gov.cz/sbr-externi/castky/sb/2026/145",
+      "used_by": [
+        "fiscal",
+        "rud"
+      ]
+    },
+    "rud_decree_250_2024": {
+      "direct_domains": [
+        "rud"
+      ],
+      "limitations": "The official informative JSON is an official reproduction of the decree and its annex. Earlier annual decrees may not be exposed through the public e-Sbírka API; absent official documents are not reconstructed.",
+      "provider": "Office of the Government of the Czech Republic - e-Sbírka",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "39dd11f5cbbacaac58bd8890ec9e43fc3d06177f0169f4974bbf17118dc95cc2",
+      "url": "https://e-sbirka.gov.cz/sbr-externi/castky/sb/2024/250",
+      "used_by": [
+        "fiscal",
+        "rud"
+      ]
+    },
+    "rud_decree_301_2025": {
+      "direct_domains": [
+        "rud"
+      ],
+      "limitations": "The official informative JSON is an official reproduction of the decree and its annex. Earlier annual decrees may not be exposed through the public e-Sbírka API; absent official documents are not reconstructed.",
+      "provider": "Office of the Government of the Czech Republic - e-Sbírka",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "0091f4005482b15134d547e4a9adf40ee2f328fa071910cbd34c922be9f20cf3",
+      "url": "https://e-sbirka.gov.cz/sbr-externi/castky/sb/2025/301",
+      "used_by": [
+        "fiscal",
+        "rud"
+      ]
+    },
+    "rud_decree_511_2025": {
+      "direct_domains": [
+        "rud"
+      ],
+      "limitations": "The official informative JSON is an official reproduction of the decree and its annex. Earlier annual decrees may not be exposed through the public e-Sbírka API; absent official documents are not reconstructed.",
+      "provider": "Office of the Government of the Czech Republic - e-Sbírka",
+      "reference_period": [
+        2026,
+        2026
+      ],
+      "sha256": "980455c4bfa46c4fbdff4bb8a17d2731854d5d4cc7781c815d1c26b36aa41829",
+      "url": "https://e-sbirka.gov.cz/sbr-externi/castky/sb/2025/511",
+      "used_by": [
+        "fiscal",
+        "rud"
+      ]
+    },
+    "rud_mf_annex_264_2023": {
+      "direct_domains": [
+        "rud"
+      ],
+      "limitations": "Official annex workbook containing counted areas, pupils, employees and published shares; parsed with a standard-library XLSX reader.",
+      "provider": "Ministry of Finance of the Czech Republic",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "c5f511f0917eaa6dbf07943cbbfe68347226d11e4431f1c4ccc645366e9a5d78",
+      "url": "https://mf.gov.cz/assets/attachments/2023-09-01_Priloha-k-vyhlasce-c-264-2023-Sb.xlsx",
+      "used_by": [
+        "fiscal",
+        "rud"
+      ]
+    },
+    "rud_mf_decree_264_2023": {
+      "direct_domains": [
+        "rud"
+      ],
+      "limitations": "Fallback official source used where the e-Sbírka API did not expose the historical annual decree. Decree PDF/HTML text and annex XLSX are parsed and validated.",
+      "provider": "Ministry of Finance of the Czech Republic",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "4eac9f2b8bce8dc937b9e31a396bc0542d0d16bc4dc347b6be5a312e568b8d86",
+      "url": "https://mf.gov.cz/assets/attachments/2023-09-01_Vyhlaska-c-264-2023-Sb.pdf",
+      "used_by": [
+        "fiscal",
+        "rud"
+      ]
+    },
+    "ruian_503444": {
+      "dataset_reference_date": "2026-12-10",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "registry",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Current registry snapshot only. Municipality parts are represented by points. Settlement parts, cadastral districts and basic settlement units do not establish a legal land-use plan.",
+      "metadata_title": "RUIAN obce - SHP: Litovel [503444]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot; actual Atom release date recorded",
+      "sha256": "f6d28ff3f3159025a9278705b73199e730d10a19167f4b7cba3c604f6f38018b",
+      "source_id": "ruian_503444",
+      "status": "available",
+      "url": "https://services.cuzk.gov.cz/shp/obec/epsg-5514/503444.zip",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "RÚIAN municipal SHP / Atom feed"
+    },
+    "ruian_metadata_503444": {
+      "dataset_reference_date": "2026-12-10",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "registry_metadata",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Metadata feed describes the current archive; historical RÚIAN SHP snapshots are not selected by this workflow.",
+      "metadata_title": "RUIAN obce - SHP: Litovel [503444]",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "current snapshot metadata",
+      "sha256": "2204477d65d8b7dd1283f42805ab173f351e5d6f4586a7e57271f0c1a083e2eb",
+      "source_id": "ruian_metadata_503444",
+      "status": "available",
+      "url": "https://atom.cuzk.cz/RUIAN-OBCE-SHP/datasetFeeds/CZ-00025712-CUZK_RUIAN-OBCE-SHP_503444.xml",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "RÚIAN municipal SHP / Atom feed"
+    },
+    "sldb21_byty_energie": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied dwellings by primary energy source for heating. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "e25d20614ee3a19f80b9d8dc16d5ef6b3f87b45591ba475b8555b4134b136b51",
+      "url": "https://csu.gov.cz/docs/107508/cf59a324-f403-7444-58c3-7b26bdbf01ec/sldb2021_byty_energie.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_byty_mistnosti": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied dwellings by number of habitable rooms and mean habitable rooms per dwelling. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "6fc5edfa1c9ada77e6fbffe5816c508fadf9371d727ab73d4bcba97984b4d79e",
+      "url": "https://csu.gov.cz/docs/107508/e560cc3e-2ea3-5ec3-c5bb-a5ffec189a07/sldb2021_byty_mistnosti.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_byty_obydlenost": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 total, usually occupied and usually unoccupied dwellings, municipal detail. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "247075ad6a1287e0104068f36f175686ba05edabaa23b28a0276386c30190606",
+      "url": "https://csu.gov.cz/docs/107508/2a0f57cc-df70-e0c9-c4d8-837ed04c7e69/sldb2021_byty_obydlenost.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_byty_obydlenost_druhdomu": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 dwellings by occupancy and building type (occupied dwellings by family houses, apartment buildings and other buildings). Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "3269c26344a98b20f4059b90f1db26ba342cd77ef86acdc727c73d91b51096fa",
+      "url": "https://csu.gov.cz/docs/107508/4569af72-7a85-5fcc-edc2-813ccdb71c79/sldb2021_byty_obydlenost_druhdomu.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_byty_osoby": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied dwellings by number of residents, mean residents per dwelling and residents living in dwellings. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "6e069a78327e4bc919b4c0f3c973d1caa37411abb36c628ddf634e6f9131dbc6",
+      "url": "https://csu.gov.cz/docs/107508/cd4228aa-2957-1e6a-3e30-7b03c3c8deb7/sldb2021_byty_osoby.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_byty_plocha": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied dwellings by total floor area category. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "a6c56c986b81deb952d867ed77117c6d3f6330367dca6e983f48586999fb6510",
+      "url": "https://csu.gov.cz/docs/107508/9c6f108a-bdd3-0b09-4358-84238c8f9222/sldb2021_byty_plocha.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_byty_plyn": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied dwellings by gas supply. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "b37ec706ee4949724d62e00d893644dd80052b66d10da06e4832ce6ec5502895",
+      "url": "https://csu.gov.cz/docs/107508/dee0e096-8a32-91c0-4164-d4678c95819e/sldb2021_byty_plyn.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_byty_uzivani": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied dwellings by legal reason of use. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "d758c34116e40afe38bbb2ae49febf503691e6e935f6ff8224525ca2a365e117",
+      "url": "https://csu.gov.cz/docs/107508/32d06989-a151-aa00-aa99-30e7f3928d26/sldb2021_byty_uzivani.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_byty_vodovod": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied dwellings by water supply connection. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "56365154d33a1972547b31da570b2c5e48d8059cd652098f67dd87b7b1eb010e",
+      "url": "https://csu.gov.cz/docs/107508/9a341062-c6a2-4c8b-dd84-3717dbb85a5b/sldb2021_byty_vodovod.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_byty_vytapeni": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied dwellings by heating method. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "09fa2a0be0754bac217ca2f25dbfe698a02d9ec35e39764d8da20f94c3c2ee6d",
+      "url": "https://csu.gov.cz/docs/107508/d0e84fb3-8e98-0d05-0254-db4465ff8f65/sldb2021_byty_vytapeni.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_domacnosti_clenu_typ": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 housekeeping households by type and number of members. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "c813712e6015a15649db83a7bdd9b163e6176d9024eed41219011bfd05da0d14",
+      "url": "https://csu.gov.cz/docs/107508/05638b19-13ea-2ecf-f097-608a80e053eb/sldb2021_domacnosti_clenu_typ.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_domacnosti_typ_deti": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 housekeeping households by household type and dependent children. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "b9aa2ff6e5ef130deec08adbb13f52b9e460abede70bf9cbb6e1c69c5f05fb95",
+      "url": "https://csu.gov.cz/docs/107508/a6cc0c16-4c4c-6af3-8cb9-5d9d298dc74a/sldb2021_domacnosti_typ_deti.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_domy_obydlen_druh": {
+      "direct_domains": [
+        "housing"
+      ],
+      "status": "unavailable",
+      "url": "https://csu.gov.cz/docs/107508/4f3ca3a1-86ab-aaaa-424e-be47bc03729e/sldb2021_domy_obydlen_druh.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_obybyty_obdobi_druhdomu": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied dwellings by construction or reconstruction period and building type. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "d834738872cc2ee1e9c9f6b78735609834e172b6e2299648a0fa3477d41c3835",
+      "url": "https://csu.gov.cz/docs/107508/0d8383df-85a6-7186-4697-7434bdb7f95b/sldb2021_obybyty_obdobi_druhdomu.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_obybyty_odpad_druhdomu": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied dwellings by sewerage connection and building type. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "8efddceef8081721af060c3fa8c3b5858080b44761ddefdcdcc5f2dd12874784",
+      "url": "https://csu.gov.cz/docs/107508/c50bfdab-ceda-ac8f-ad2b-ccc5383bff2e/sldb2021_obybyty_odpad_druhdomu.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_obydomy_druh_byty": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied residential buildings by building type and number of dwellings in the building. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "2b56526da3cb60608424e76c57089dc247400cc3d0e045babad7cc8e0fe0600e",
+      "url": "https://csu.gov.cz/docs/107508/e8772437-3431-afa5-8259-dbf0629d9ac0/sldb2021_obydomy_druh_byty.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_obydomy_druh_obdobi": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied residential buildings by building type and construction or reconstruction period. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "bb3a2308c3081d4dbb255252e3fef2197e8baedb2b8871711a968996cc89c8e4",
+      "url": "https://csu.gov.cz/docs/107508/0e8aaad9-ad6f-cbbc-101a-5ec4d7f8b242/sldb2021_obydomy_druh_obdobi.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_obydomy_druh_odpad": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied residential buildings by building type and sewerage/wastewater connection. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "3066dd534aef2d086ff1fa49947e907abb58bde98d0c0a5f94bdadd259be77fb",
+      "url": "https://csu.gov.cz/docs/107508/29cf26ef-509c-c8c1-4838-158e9bb89408/sldb2021_obydomy_druh_odpad.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_obydomy_druh_plyn": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied residential buildings by building type and gas supply. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "8b4c5a2dfa4e90e7f6a0192c78c9fa09e8a89998c232c6bcf58e1959eb140236",
+      "url": "https://csu.gov.cz/docs/107508/d49daf4e-ef99-26ca-83a8-e92ee4931fe3/sldb2021_obydomy_druh_plyn.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_obydomy_druh_vlastnik": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied residential buildings by building type and ownership. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "d5e26dc411326896acff0030ab0732cceaf49f0a8de8f72bbab8ae0cb21fbfae",
+      "url": "https://csu.gov.cz/docs/107508/b8d929ae-7717-574d-452a-a7da7c22ef45/sldb2021_obydomy_druh_vlastnik.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_obydomy_druh_vodovod": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied residential buildings by building type and water supply. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "19fedf95f5baf37bb185c7348e41b9594389ac905b5b549822948ddb4c93daae",
+      "url": "https://csu.gov.cz/docs/107508/1487525f-bf20-1b13-54ab-0b2667c7e45e/sldb2021_obydomy_druh_vodovod.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_obydomy_druh_vytah": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied residential buildings by building type and elevator availability. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "2892f2809d9a033f1cd778cfc17edbc0ac20bfce5db43edb4b6056e133acc0d5",
+      "url": "https://csu.gov.cz/docs/107508/8243747b-f918-d172-0c7f-ffa578b6043b/sldb2021_obydomy_druh_vytah.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_obydomy_druh_vytapeni": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied residential buildings by building type and heating system. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "3436d4f84e754e43be2c44b2c43312d6563e8a8bdd328c80077be3f24db133c0",
+      "url": "https://csu.gov.cz/docs/107508/9936d577-1cb8-d45f-6bf3-d6f591a2aef8/sldb2021_obydomy_druh_vytapeni.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_obydomy_druh_zdi": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied residential buildings by building type and structural wall material. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "0c2092bb91edc732ec8d3ebefe3c9639d3dda1dd3ae562f5b00c528b8934fcec",
+      "url": "https://csu.gov.cz/docs/107508/bfa62e23-2995-589e-7f2d-95f0d4cdc3cb/sldb2021_obydomy_druh_zdi.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_obydomy_podlazi_druh": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 occupied residential buildings by number of floors and building type. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "bc2abfdb71acca59538533bfa7f6fbf0df727bd89d714879ed26a13772f8ad63",
+      "url": "https://csu.gov.cz/docs/107508/f02095dc-74b2-a25b-e246-26951ed35bda/sldb2021_obydomy_podlazi_druh.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_obydomy_stari": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 mean age of occupied houses. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "b6da1ebe1577d40be5687b9c2b2587901676cc9bbbc68fe46e177b89a76958b7",
+      "url": "https://csu.gov.cz/docs/107508/09a4eb57-246e-5739-17e9-86fddb4d0a9a/sldb2021_obydomy_stari.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "sldb21_pocty_clenu_typ": {
+      "direct_domains": [
+        "housing"
+      ],
+      "limitations": "Census 2021 household members by household type and size. Census reference date 2021-03-26; municipal detail; source rounding and suppression semantics preserved.",
+      "reference_period": [
+        "2021-03-26",
+        "2021-03-26"
+      ],
+      "sha256": "1a05da94cb4f6bde804f643e245c43bf1dde9055467d6078ea146d0b60a34fe3",
+      "url": "https://csu.gov.cz/docs/107508/c73bf1a8-cb24-43b1-2be8-c10b35f48b96/sldb2021_pocty_clenu_typ.csv?version=1.0",
+      "used_by": [
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "uhdp_20261001": {
+      "dataset_reference_date": "2026-10-01",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "aggregate_land",
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "limitations": "Official declared cadastral parcel counts and land-category areas by cadastral district. Comparable only at the same cadastral reference date and definition; not physical land cover or available development land.",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": [
+        "2026-10-01",
+        "2026-10-01"
+      ],
+      "sha256": "ad9c0712c1bf9104219f11be88f9cf89391c4a6258972ba8699537455a13317f",
+      "source_id": "uhdp_20261001",
+      "status": "available",
+      "url": "https://services.cuzk.cz/sestavy/UHDP/UHDP-20261001.zip",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "UHDP-20261001"
+    },
+    "upstream_spatial_run": {
+      "direct_domains": [
+        "spatial-planning"
+      ],
+      "family": "spatial_8a_upstream",
+      "license": "derived from phase 8A pinned public sources",
+      "limitations": "Validated phase 8A output reused as upstream dependency; its source dates and limitations remain applicable.",
+      "provider": "municipal_framework spatial (phase 8A)",
+      "reference_date_status": "field_level_in_phase8a_outputs",
+      "sha256": "d612562b5ec3a93864c87070b954d84bfa8f033a71d4a92206efd03953f0667c",
+      "source_id": "upstream_spatial_run",
+      "status": "available",
+      "url": "phase8a://validated-spatial-run",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "spatial_contract:1.2.0"
+    },
+    "vfr_buildings_503444_20261031": {
+      "dataset_reference_date": "2026-10-31",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "building_register",
+      "license": "ČÚZK free VFR download; attribution and conditions at https://cuzk.gov.cz/vfr",
+      "license_url": "https://cuzk.gov.cz/vfr",
+      "limitations": "Administrative building register with optional footprint geometry. Missing attributes and excluded curved or unsupported footprints remain missing; registered dwellings are not occupied dwellings or population.",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": [
+        "2026-10-31",
+        "2026-10-31"
+      ],
+      "sha256": "e58a0b9164255feb681a4d55cfd3698444dccf5f03c408f801706a1a6ca6daf5",
+      "source_id": "vfr_buildings_503444_20261031",
+      "status": "available",
+      "url": "https://services.cuzk.gov.cz/vfr/202610/20261031_OB_503444_UKSH.xml.zip",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "VFR 3.1 Platne/Plna/OB_UKSH"
+    },
+    "vfr_codelists_20261003": {
+      "dataset_reference_date": "2026-10-03",
+      "direct_domains": [
+        "spatial"
+      ],
+      "family": "codelist",
+      "license": "ČÚZK free VFR download; attribution and conditions at https://cuzk.gov.cz/vfr",
+      "license_url": "https://cuzk.gov.cz/vfr",
+      "limitations": "Code lists define allowed VFR attribute values; unknown or missing values are never converted to zero.",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": [
+        "2026-10-03",
+        "2026-10-03"
+      ],
+      "sha256": "298c6888bb184fb6cdb4b4bb2bb8e6a2aa6b87761192afaf33092784999099c5",
+      "source_id": "vfr_codelists_20261003",
+      "status": "available",
+      "url": "https://services.cuzk.gov.cz/vfr/202610/20261003_ST_UCIS.xml.zip",
+      "used_by": [
+        "spatial",
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "VFR codelists 3.1 Platne/Plna/ST_UCIS"
+    },
+    "water_chopav": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "water_protection",
+      "license": "CC BY 4.0, VÚV TGM / HEIS; attribution required",
+      "license_url": "https://heis.vuv.cz/",
+      "limitations": "Official designated water-protection areas; overlay is screening information and not a standalone permit decision.",
+      "provider": "Výzkumný ústav vodohospodářský T. G. Masaryka, v.v.i. (VÚV TGM) – ISVS",
+      "reference_date_status": "service_metadata_undated",
+      "sha256": "fbf28687045ed3512cea175330eb23e94bdffb3d77e486db322561fc3b8c945b",
+      "source_id": "water_chopav",
+      "status": "available",
+      "url": "https://ags.vuv.cz/arcgis/rest/services/isvs_voda/isvs_voda/MapServer/0/query",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "ArcGIS REST 10.91 layer 0 CHOPAV"
+    },
+    "water_nitrate_vulnerable": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "water_protection",
+      "license": "CC BY 4.0, VÚV TGM / HEIS; attribution required",
+      "license_url": "https://heis.vuv.cz/",
+      "limitations": "Official designated water-protection areas; overlay is screening information and not a standalone permit decision.",
+      "provider": "Výzkumný ústav vodohospodářský T. G. Masaryka, v.v.i. (VÚV TGM) – ISVS",
+      "reference_date_status": "service_metadata_undated",
+      "sha256": "634204e49debc8a280950aeb0d87e5809b51441feb555e1803f7e2cabf31c5b1",
+      "source_id": "water_nitrate_vulnerable",
+      "status": "available",
+      "url": "https://ags.vuv.cz/arcgis/rest/services/isvs_voda/isvs_voda/MapServer/17/query",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "ArcGIS REST 10.91 layer 17 ZranitOblasti"
+    },
+    "water_source_protection_sources": {
+      "direct_domains": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "family": "water_protection",
+      "license": "CC BY 4.0, VÚV TGM / HEIS; attribution required",
+      "license_url": "https://heis.vuv.cz/",
+      "limitations": "Official designated water-protection areas; overlay is screening information and not a standalone permit decision.",
+      "provider": "Výzkumný ústav vodohospodářský T. G. Masaryka, v.v.i. (VÚV TGM) – ISVS",
+      "reference_date_status": "service_metadata_undated",
+      "sha256": "c896f78505adcd41fe000a88bb8c6e2f2f24c793c8dbcb4206415cd21cd6142f",
+      "source_id": "water_source_protection_sources",
+      "status": "available",
+      "url": "https://ags.vuv.cz/arcgis/rest/services/isvs_voda/isvs_voda/MapServer/3/query",
+      "used_by": [
+        "spatial-capacity",
+        "spatial-planning"
+      ],
+      "version": "ArcGIS REST 10.91 layer 3 OPVZ_VodniZdroje"
+    }
+  },
+  "status": "public_source_registry_subset"
+}

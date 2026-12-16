@@ -1,0 +1,20 @@
+name: Check Litovel 2040
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the site
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: .
+          destination: _site
+      - name: Check the published outlook
+        run: python3 scripts/check-vyhled.py _site --require-approval

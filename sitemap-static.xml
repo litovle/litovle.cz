@@ -21,4 +21,11 @@ layout: null
     <loc>{{ entry_canonical | xml_escape }}</loc>
   </url>
 {%- endfor %}
+{%- assign outlook = site.static_files | where: 'path', '/vyhled-2040/index.html' | first -%}
+{%- if outlook -%}
+  {%- capture outlook_canonical -%}{%- include canonical-url.html url='/vyhled-2040/' -%}{%- endcapture %}
+  <url>
+    <loc>{{ outlook_canonical | xml_escape }}</loc>
+  </url>
+{%- endif %}
 </urlset>

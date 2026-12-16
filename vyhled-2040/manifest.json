@@ -1,0 +1,1264 @@
+{
+  "publication_contract_version": "1.0.0",
+  "composition_contract_version": "2.1.0",
+  "publication_contract": {
+    "version": "1.0.0",
+    "composition_boundary_contract_version": "2.1.0"
+  },
+  "municipality": {
+    "code": "503444",
+    "district": "Olomouc",
+    "name": "Litovel",
+    "orp_name": "LITOVEL"
+  },
+  "published_scope": {
+    "domains": [
+      "demography",
+      "finance",
+      "rud",
+      "fiscal",
+      "housing",
+      "housing-demand",
+      "spatial",
+      "spatial-planning",
+      "spatial-capacity"
+    ],
+    "included_domains": [
+      "demography",
+      "finance",
+      "rud",
+      "fiscal",
+      "housing",
+      "housing-demand",
+      "spatial",
+      "spatial-planning",
+      "spatial-capacity"
+    ],
+    "requested_domains": [
+      "demography",
+      "finance",
+      "rud",
+      "housing",
+      "fiscal",
+      "housing-demand",
+      "spatial",
+      "spatial-planning",
+      "spatial-capacity"
+    ],
+    "required_domains": [
+      "demography",
+      "finance",
+      "rud",
+      "housing",
+      "fiscal",
+      "housing-demand",
+      "spatial",
+      "spatial-planning",
+      "spatial-capacity"
+    ],
+    "excluded_requested_domains": [],
+    "not_requested_domains": [],
+    "effective_horizon": 2040,
+    "first_year": 2011,
+    "through_year": null,
+    "pages": [
+      "index.html",
+      "obyvatelstvo.html",
+      "finance.html",
+      "rud.html",
+      "fiskalni-scenare.html",
+      "bydleni.html",
+      "potreba-bydleni.html",
+      "uzemi.html",
+      "uzemni-plany.html",
+      "kapacita.html",
+      "souvislosti.html",
+      "mapy.html",
+      "zdroje-metodika-a-omezeni.html"
+    ],
+    "upstream_verified_domains": [
+      "demography",
+      "finance",
+      "fiscal",
+      "housing",
+      "housing-demand",
+      "rud",
+      "spatial",
+      "spatial-capacity",
+      "spatial-planning"
+    ],
+    "upstream_summary_only_domains": [],
+    "map_layers": [
+      {
+        "id": "municipality_boundary",
+        "domain": "spatial",
+        "feature_count": 1
+      },
+      {
+        "id": "cadastral_districts",
+        "domain": "spatial",
+        "feature_count": 11
+      },
+      {
+        "id": "settlement_units",
+        "domain": "spatial",
+        "feature_count": 28
+      },
+      {
+        "id": "parcels",
+        "domain": "spatial",
+        "feature_count": 15264
+      },
+      {
+        "id": "building_points",
+        "domain": "spatial",
+        "feature_count": 3803
+      },
+      {
+        "id": "development_areas",
+        "domain": "spatial-planning",
+        "feature_count": 1497
+      },
+      {
+        "id": "combined_constraints",
+        "domain": "spatial-planning",
+        "feature_count": 3
+      },
+      {
+        "id": "capacity_areas",
+        "domain": "spatial-capacity",
+        "feature_count": 86
+      },
+      {
+        "id": "residential_permitted",
+        "domain": "spatial-capacity",
+        "feature_count": 396
+      },
+      {
+        "id": "residential_conditional",
+        "domain": "spatial-capacity",
+        "feature_count": 412
+      },
+      {
+        "id": "constraint_soil_protection",
+        "domain": "spatial-planning",
+        "feature_count": 122
+      },
+      {
+        "id": "flood_active_zone",
+        "domain": "spatial-planning",
+        "feature_count": 3
+      },
+      {
+        "id": "flood_q100",
+        "domain": "spatial-planning",
+        "feature_count": 4
+      },
+      {
+        "id": "flood_q20",
+        "domain": "spatial-planning",
+        "feature_count": 4
+      },
+      {
+        "id": "flood_q5",
+        "domain": "spatial-planning",
+        "feature_count": 4
+      },
+      {
+        "id": "constraint_nature_natura_evl",
+        "domain": "spatial-planning",
+        "feature_count": 2
+      },
+      {
+        "id": "constraint_nature_mzchu",
+        "domain": "spatial-planning",
+        "feature_count": 5
+      },
+      {
+        "id": "constraint_nature_mzchu_protection_zone",
+        "domain": "spatial-planning",
+        "feature_count": 7
+      },
+      {
+        "id": "constraint_nature_natura_po",
+        "domain": "spatial-planning",
+        "feature_count": 1
+      },
+      {
+        "id": "constraint_nature_vzchu",
+        "domain": "spatial-planning",
+        "feature_count": 1
+      },
+      {
+        "id": "constraint_nature_vzchu_zonation",
+        "domain": "spatial-planning",
+        "feature_count": 4
+      },
+      {
+        "id": "constraint_nature_uses",
+        "domain": "spatial-planning",
+        "feature_count": 2
+      },
+      {
+        "id": "constraint_water_chopav",
+        "domain": "spatial-planning",
+        "feature_count": 1
+      },
+      {
+        "id": "constraint_water_source_protection_sources",
+        "domain": "spatial-planning",
+        "feature_count": 10
+      },
+      {
+        "id": "constraint_water_nitrate_vulnerable",
+        "domain": "spatial-planning",
+        "feature_count": 12
+      },
+      {
+        "id": "constraint_forest_land",
+        "domain": "spatial-planning",
+        "feature_count": 298
+      }
+    ],
+    "maps_available": true
+  },
+  "effective_horizon": 2040,
+  "analysis_fingerprint": "f64f78a7fe782aa93c198eafc970e8ba584414484d022fa7e4df88b889df635a",
+  "input_analytical_fingerprint": "f64f78a7fe782aa93c198eafc970e8ba584414484d022fa7e4df88b889df635a",
+  "input_analytical_fingerprints": {
+    "composition": "f64f78a7fe782aa93c198eafc970e8ba584414484d022fa7e4df88b889df635a",
+    "demography": "a67f516e2ed3df0d45a937c9306b0749d92bc7d6a44fe9a181a48e1836dad9f1",
+    "finance": "59818f320a106b35a003d8481ca2be43e948f46e6a89aa99f6598f15ccca660b",
+    "fiscal": "ac343a79fc394e881268e118b0baa37376a5b280f6f4f4c82eeee55176d92949",
+    "housing": "43e04e711a81d43e08b0838be5799b1fcf4b62bc3fd01c9b373e27c48b57d32a",
+    "housing-demand": "75ddde049631cdba5799595821cd8fc2dbc2b93b58447576c6c18b429ae4ed93",
+    "rud": "32df114265167d0489b03feae76d4efcde46bbc71398ea48c85b24c2550cd620",
+    "spatial": "d612562b5ec3a93864c87070b954d84bfa8f033a71d4a92206efd03953f0667c",
+    "spatial-capacity": "64b3549104d48ae053925dbb7206aa08a307fa36837431b4cfd6b8666220bef0",
+    "spatial-planning": "1e20bca4420c2e77b0d1f08c31614a751e652ecd7b36cbb04347b37798a55af3"
+  },
+  "analysis_outputs": {
+    "cross_domain_consistency.csv": "e1b4b4bd50a6decec9acc26eeef413d8c5865d8916a924017a9f53dc8eaa62fb",
+    "domain_summary.csv": "30cfdb267f6e311aaf076866db9a1ac39b1560b125ed751db5c95e4732304051",
+    "evidence.json": "17657aadc596f580de581df786af3b96755772894f49dd33c4d4799812b8ed73",
+    "integrated_indicators.csv": "8e796cc539dd83cdf8a3a816948308058366b0d3a86fdeff4ee207c0cb0c2178",
+    "manifest.json": "963c30a375a312bf92ac6bccd2dc664d453aaae54aaf741a7d578e9a49d434ab",
+    "parameters.json": "fc8752415b3a434a3b7620c43d469a33b1390cdd36741f2553b51480cc0da05e",
+    "report.md": "9fb00d6370db55f04d805c48c7bbc82f7b1be38fc757845c753949e4b1e87fb4",
+    "run_identity.json": "fe7bc2ba6e7de679beb00b30d01ab12b54533172227063afe6d2fcbefd24e213",
+    "scenario_linkage.csv": "83f84194efd3acaa39aad42dfd5e2d5f040b19acecfb35a2deda1e1127a99e7e",
+    "sources.json": "7c70a6261fd6d6c6c3bc64c55c50fa07ef3156a575305443782e57de59ab2007",
+    "validation.json": "44b93fa13d06ae8b065760c76140b3d9014ae1c3cd8a0e6d43219c0facbadedd"
+  },
+  "input_analytical_files": {
+    "cross_domain_consistency.csv": "e1b4b4bd50a6decec9acc26eeef413d8c5865d8916a924017a9f53dc8eaa62fb",
+    "domain_summary.csv": "30cfdb267f6e311aaf076866db9a1ac39b1560b125ed751db5c95e4732304051",
+    "evidence.json": "17657aadc596f580de581df786af3b96755772894f49dd33c4d4799812b8ed73",
+    "integrated_indicators.csv": "8e796cc539dd83cdf8a3a816948308058366b0d3a86fdeff4ee207c0cb0c2178",
+    "manifest.json": "963c30a375a312bf92ac6bccd2dc664d453aaae54aaf741a7d578e9a49d434ab",
+    "parameters.json": "fc8752415b3a434a3b7620c43d469a33b1390cdd36741f2553b51480cc0da05e",
+    "report.md": "9fb00d6370db55f04d805c48c7bbc82f7b1be38fc757845c753949e4b1e87fb4",
+    "run_identity.json": "fe7bc2ba6e7de679beb00b30d01ab12b54533172227063afe6d2fcbefd24e213",
+    "scenario_linkage.csv": "83f84194efd3acaa39aad42dfd5e2d5f040b19acecfb35a2deda1e1127a99e7e",
+    "sources.json": "7c70a6261fd6d6c6c3bc64c55c50fa07ef3156a575305443782e57de59ab2007",
+    "validation.json": "44b93fa13d06ae8b065760c76140b3d9014ae1c3cd8a0e6d43219c0facbadedd"
+  },
+  "domain_fingerprints": {
+    "demography": "a67f516e2ed3df0d45a937c9306b0749d92bc7d6a44fe9a181a48e1836dad9f1",
+    "finance": "59818f320a106b35a003d8481ca2be43e948f46e6a89aa99f6598f15ccca660b",
+    "fiscal": "ac343a79fc394e881268e118b0baa37376a5b280f6f4f4c82eeee55176d92949",
+    "housing": "43e04e711a81d43e08b0838be5799b1fcf4b62bc3fd01c9b373e27c48b57d32a",
+    "housing-demand": "75ddde049631cdba5799595821cd8fc2dbc2b93b58447576c6c18b429ae4ed93",
+    "rud": "32df114265167d0489b03feae76d4efcde46bbc71398ea48c85b24c2550cd620",
+    "spatial": "d612562b5ec3a93864c87070b954d84bfa8f033a71d4a92206efd03953f0667c",
+    "spatial-capacity": "64b3549104d48ae053925dbb7206aa08a307fa36837431b4cfd6b8666220bef0",
+    "spatial-planning": "1e20bca4420c2e77b0d1f08c31614a751e652ecd7b36cbb04347b37798a55af3"
+  },
+  "upstream_analytical_fingerprints": {
+    "demography": "a67f516e2ed3df0d45a937c9306b0749d92bc7d6a44fe9a181a48e1836dad9f1",
+    "finance": "59818f320a106b35a003d8481ca2be43e948f46e6a89aa99f6598f15ccca660b",
+    "fiscal": "ac343a79fc394e881268e118b0baa37376a5b280f6f4f4c82eeee55176d92949",
+    "housing": "43e04e711a81d43e08b0838be5799b1fcf4b62bc3fd01c9b373e27c48b57d32a",
+    "housing-demand": "75ddde049631cdba5799595821cd8fc2dbc2b93b58447576c6c18b429ae4ed93",
+    "rud": "32df114265167d0489b03feae76d4efcde46bbc71398ea48c85b24c2550cd620",
+    "spatial": "d612562b5ec3a93864c87070b954d84bfa8f033a71d4a92206efd03953f0667c",
+    "spatial-capacity": "64b3549104d48ae053925dbb7206aa08a307fa36837431b4cfd6b8666220bef0",
+    "spatial-planning": "1e20bca4420c2e77b0d1f08c31614a751e652ecd7b36cbb04347b37798a55af3"
+  },
+  "upstream_dependency_identities": {
+    "demography": {
+      "verified": true,
+      "analytical_fingerprint": "a67f516e2ed3df0d45a937c9306b0749d92bc7d6a44fe9a181a48e1836dad9f1",
+      "contract_version": "1.0.0"
+    },
+    "finance": {
+      "verified": true,
+      "analytical_fingerprint": "59818f320a106b35a003d8481ca2be43e948f46e6a89aa99f6598f15ccca660b",
+      "contract_version": "1.0.0"
+    },
+    "rud": {
+      "verified": true,
+      "analytical_fingerprint": "32df114265167d0489b03feae76d4efcde46bbc71398ea48c85b24c2550cd620",
+      "contract_version": "1.0.0"
+    },
+    "fiscal": {
+      "verified": true,
+      "analytical_fingerprint": "ac343a79fc394e881268e118b0baa37376a5b280f6f4f4c82eeee55176d92949",
+      "contract_version": "1.0.0"
+    },
+    "housing": {
+      "verified": true,
+      "analytical_fingerprint": "43e04e711a81d43e08b0838be5799b1fcf4b62bc3fd01c9b373e27c48b57d32a",
+      "contract_version": "1.0.0"
+    },
+    "housing-demand": {
+      "verified": true,
+      "analytical_fingerprint": "75ddde049631cdba5799595821cd8fc2dbc2b93b58447576c6c18b429ae4ed93",
+      "contract_version": "1.0.0"
+    },
+    "spatial": {
+      "verified": true,
+      "analytical_fingerprint": "d612562b5ec3a93864c87070b954d84bfa8f033a71d4a92206efd03953f0667c",
+      "contract_version": "1.2.0"
+    },
+    "spatial-planning": {
+      "verified": true,
+      "analytical_fingerprint": "1e20bca4420c2e77b0d1f08c31614a751e652ecd7b36cbb04347b37798a55af3",
+      "contract_version": "1.1.0"
+    },
+    "spatial-capacity": {
+      "verified": true,
+      "analytical_fingerprint": "64b3549104d48ae053925dbb7206aa08a307fa36837431b4cfd6b8666220bef0",
+      "contract_version": "1.1.0"
+    }
+  },
+  "included_domains": [
+    "demography",
+    "finance",
+    "rud",
+    "fiscal",
+    "housing",
+    "housing-demand",
+    "spatial",
+    "spatial-planning",
+    "spatial-capacity"
+  ],
+  "excluded_domains": [],
+  "not_requested_domains": [],
+  "included_findings": 11874,
+  "excluded_findings": 8184,
+  "finding_dispositions": {
+    "excluded": 8184,
+    "published": 527,
+    "structured_evidence_download": 11347
+  },
+  "finding_register": "finding-register.csv",
+  "claim_register": "claim-register.csv",
+  "claim_count": 2241,
+  "interpretation_sha256": null,
+  "interpretation_hash": null,
+  "interpretation_included": false,
+  "ai_tools": [],
+  "ai_disclosure": {
+    "deterministic_calculation": true,
+    "separate_optional_interpretation": false,
+    "human_approval": "pending"
+  },
+  "rights": {
+    "status": "component_inventory_complete",
+    "distribution_inventory": "distribution-inventory.json",
+    "unresolved_components": [],
+    "excluded_components": [
+      "raw_national_source_archives_and_caches",
+      "raw_upstream_geojson_and_parquet_layers",
+      "raw_upstream_domain_csv_outputs",
+      "other_municipalities_raw_records",
+      "private_execution_metadata_and_filesystem_paths",
+      "private_review_records_and_internal_diagnostics",
+      "personal_or_ownership_information",
+      "restricted_or_unavailable_spatial_sources"
+    ],
+    "basis": "component-level public-sector information rights assessment; statutory open licences retained with attribution; raw sources excluded"
+  },
+  "rights_status": "component_inventory_complete",
+  "validation": {
+    "status": "passed",
+    "report": "publication-validation.json",
+    "sha256": "0af9cf6b28dfcc569caab5326aa81f050a6eceabeaf8ccb1cee699f6c5b5070b",
+    "checks": [
+      "composition_input_verified",
+      "upstream_dependency_verification",
+      "numerical_claims_consistent",
+      "unavailable_value_leakage",
+      "effective_horizon_scope",
+      "peer_migration_comparison_consistent",
+      "geospatial_assets_valid",
+      "links_and_assets",
+      "private_metadata_isolation",
+      "analytical_inputs_unchanged"
+    ]
+  },
+  "validation_status": "passed",
+  "distribution_inventory": "distribution-inventory.json",
+  "distribution_inventory_sha256": "987b3e8f7ef0eb33f7e9a80974afdd757f16178fb9eeaf68f7d9bc704c296cba",
+  "validation_report": "publication-validation.json",
+  "geospatial_contracts": {
+    "spatial": {
+      "contract_version": "1.2.0",
+      "analytical_contract_version": "1.2.0",
+      "crs": {
+        "analysis": "EPSG:5514",
+        "transformation": "pyproj via GeoPandas to_crs; GeoJSON serialized canonically with normalized geometry",
+        "web_geojson": "OGC:CRS84 (EPSG:4326 longitude, latitude)"
+      },
+      "layers": {
+        "building_footprints": {
+          "metric": {
+            "file": "building_footprints.parquet",
+            "sha256": "54c3fc3f9e08f37a184486df0493e3e2a24d8ff51c3490c125b0b4de6aaece03"
+          },
+          "web": {
+            "file": "building_footprints.geojson",
+            "sha256": "0a32e5d15c4b0683254b04418bd9507540ab0ff8c907520e0877701029c72ced"
+          }
+        },
+        "building_points": {
+          "metric": {
+            "file": "building_points.parquet",
+            "sha256": "5263c12da05c0e43bc48eda7040044305bf1f569e50763d321bfa6d3813174bd"
+          },
+          "web": {
+            "file": "building_points.geojson",
+            "sha256": "5c0aebbee4a3db26303a45225cdb6a0ed3b2d1464fcc6d86f6a90fe775792cfc"
+          }
+        },
+        "cadastral_districts": {
+          "metric": {
+            "file": "cadastral_districts.parquet",
+            "sha256": "90574fcc45e46685569dc8e46ca9d7266b2eafaed86746189885835b4b096513"
+          },
+          "web": {
+            "file": "cadastral_districts.geojson",
+            "sha256": "77abbc98328bc4aaf0b2dfabfa1f495ddc772932c9aa115d94c4617521644881"
+          }
+        },
+        "municipality_boundary": {
+          "metric": {
+            "file": "municipality_boundary.parquet",
+            "sha256": "3dab96b0c380ec11cc09d139f7146bb6ce08c458b871ab04dfc2e7af000791cb"
+          },
+          "web": {
+            "file": "municipality_boundary.geojson",
+            "sha256": "cdc1dd22e45e81d55c1d6300e1a48bfd124915f0b0d9a5d07264b9d37d4abb31"
+          }
+        },
+        "parcels": {
+          "metric": {
+            "file": "parcels.parquet",
+            "sha256": "da525af6466f29f0b36066f1575345a0bb6899fb6c2a68e8c5f10b5c3a29ffd1"
+          },
+          "web": {
+            "file": "parcels.geojson",
+            "sha256": "96d3dd957f806ad15ce8dbafb45fe4f99d339f6e4248732a28a787e31c2b3cbd"
+          }
+        },
+        "settlement_units": {
+          "metric": {
+            "file": "settlement_units.parquet",
+            "sha256": "f0826de114c8d8d2c31b691524482e0fd52b469e16425239b6b90b25f69ea7c9"
+          },
+          "web": {
+            "file": "settlement_units.geojson",
+            "sha256": "02b2f2fbf35cb0624d1aac97abed40b271d8f04899f6a47abb673a1b491bf28e"
+          }
+        }
+      },
+      "datasets": {
+        "building_attribute_coverage.csv": {
+          "file": "building_attribute_coverage.csv",
+          "sha256": "243af0833e8fe5472392d48d72f23054305aa4ecda41d9895b0478e0af0e31ae"
+        },
+        "cadastral_districts.csv": {
+          "file": "cadastral_districts.csv",
+          "sha256": "dabd79648febf11ac55e77860f617f720e67a883b379685e95f1abaf26e04751"
+        },
+        "land_categories.csv": {
+          "file": "land_categories.csv",
+          "sha256": "d4895f5b5bff8ee4be14d1ad946179b82b088d14e547e101e3f4e733d983601a"
+        },
+        "parcel_statistics.csv": {
+          "file": "parcel_statistics.csv",
+          "sha256": "bbc013bfd2eca061358aa5a68544c3df9d0448e42be6aff44e88294ba68e5d19"
+        },
+        "registered_building_statistics.csv": {
+          "file": "registered_building_statistics.csv",
+          "sha256": "efac2b1a8375f4e9c3efb406b57bd1db470644144a5f6b81574e88c8cfd596e2"
+        },
+        "residential_density.csv": {
+          "file": "residential_density.csv",
+          "sha256": "979b174820bff81ea2cfb063dcefc72695f31f0f60a6187df09b2551b53dba9a"
+        },
+        "settlement_structure.csv": {
+          "file": "settlement_structure.csv",
+          "sha256": "f9a981ae101308ab93b4e9f64cfab286f1cb981ebfef98361fa5744809be5c44"
+        },
+        "source_coverage.csv": {
+          "file": "source_coverage.csv",
+          "sha256": "cb3705340c9a29f411ce0ee3dae68625ecd3e56061b93684c1d461c890e4b0bf"
+        },
+        "spatial_layer_validation.csv": {
+          "file": "spatial_layer_validation.csv",
+          "sha256": "d5cc41885fcf2991af4118eff178e1034dead327dc95ca821891097e9dcb0577"
+        },
+        "territorial_structure.csv": {
+          "file": "territorial_structure.csv",
+          "sha256": "f88bae60ae5f161f8c97369aa1083476318b632c014dc9e56fa1e4bc7bd7de21"
+        }
+      },
+      "source_reference_dates": {
+        "cadastre_621056": "2026-12-10",
+        "cadastre_637157": "2026-11-23",
+        "cadastre_637165": "2026-12-10",
+        "cadastre_637173": "2026-12-10",
+        "cadastre_637181": "2026-11-16",
+        "cadastre_637190": "2026-09-07",
+        "cadastre_652784": "2026-11-09",
+        "cadastre_685909": "2026-12-10",
+        "cadastre_746142": "2026-12-13",
+        "cadastre_774332": "2026-12-10",
+        "cadastre_774341": "2026-11-30",
+        "ruian": "2026-12-10",
+        "uhdp": "2026-10-01",
+        "vfr": "2026-10-31"
+      },
+      "snapshot_or_as_of": null,
+      "upstream_geospatial_validity_status": "complete_with_limitations",
+      "composition_usability_status": "provenance_only_not_analytical_consumer_value",
+      "consumable_as_metric": false,
+      "usability_metadata": {
+        "geometry_statuses": [
+          "verified_polygon",
+          "repaired_footprint",
+          "footprint_missing",
+          "curved_footprint_excluded",
+          "invalid_footprint_excluded",
+          "unsupported_footprint_excluded",
+          "outside_boundary_excluded"
+        ],
+        "missing_layer_semantics": "A missing/unavailable family or layer is never equivalent to an empty layer or zero observations; consumers must check source_coverage.csv, validation.json and layer status/reference metadata before overlays.",
+        "repair_and_quarantine": "Repairs use documented make_valid with original/repaired areas as diagnostics only; rejected/unrepairable/duplicate records are excluded before analysis and never published as validated geometry; final geometry/ID postconditions are enforced.",
+        "required_metadata_per_layer": [
+          "source_id",
+          "reference_date",
+          "source_reference_dates",
+          "temporal_compatibility",
+          "status"
+        ],
+        "temporal_metadata_required": "Downstream overlays must preserve source_reference_dates/temporal_compatibility and may not treat mixed/unknown dates as exact same-date observations."
+      },
+      "forbidden_interpretations": [
+        "registered cadastral category as physical land cover or actual land use",
+        "unbuilt, garden or agricultural parcel as available development land",
+        "registered dwelling count as occupied dwellings or population",
+        "missing attribute as zero",
+        "morphological grid classification as legal/administrative centre or planning designation",
+        "net residential parcel proxy as planning residential zone or available land"
+      ]
+    },
+    "spatial-capacity": {
+      "contract_version": "1.1.0",
+      "analytical_contract_version": "1.1.0",
+      "crs": {
+        "analysis": "EPSG:5514",
+        "web_geojson": "OGC:CRS84 (EPSG:4326 longitude, latitude)"
+      },
+      "layers": {
+        "capacity_areas": {
+          "metric": {
+            "file": "capacity_areas.parquet",
+            "sha256": "598f9c2f178d6c65530aa461044d00e4e91f3166940fed8f0bb23bc93882d979"
+          },
+          "web": {
+            "file": "capacity_areas.geojson",
+            "sha256": "d66de202026bdf678ac65e79e35d86525fc101ce22059af410a5b5f382f56272"
+          }
+        },
+        "residential_areas": {
+          "metric": {
+            "file": "residential_areas.parquet",
+            "sha256": "8ae7b4a2f022c1226cb185716c1c69355752aa34ca4c882e6070f3bf13afc5fa"
+          },
+          "web": {
+            "file": "residential_areas.geojson",
+            "sha256": "b3b878c0c4a8909f23c6b7662b9bd09989eaefc9d16eea79f991022d7e46af71"
+          }
+        }
+      },
+      "datasets": {
+        "area_capacity.csv": {
+          "file": "area_capacity.csv",
+          "sha256": "4ccc5f507e347148b79c66dedbec12bb32a9d5630e7f5a040455d3459704ec02"
+        },
+        "capacity_assumptions.csv": {
+          "file": "capacity_assumptions.csv",
+          "sha256": "f5a08e74ad9e1c18bf6ba14a1f9d71677699e0c7dde994306d0a1866a058de85"
+        },
+        "capacity_demand_comparison.csv": {
+          "file": "capacity_demand_comparison.csv",
+          "sha256": "398ea26ab91743ba8426c23d02f626890c884a6bec9a2ab1288cf8b7835981de"
+        },
+        "capacity_summary.csv": {
+          "file": "capacity_summary.csv",
+          "sha256": "fa878c14c069d3f3dfc15f625c4e390e8ac9e61654fec6a59b287d3fca33d7fe"
+        },
+        "capacity_validation.csv": {
+          "file": "capacity_validation.csv",
+          "sha256": "2dc68d1911bf4dfc79453f6fa824bc20e5d13e6467a204e30aca05502e864990"
+        },
+        "development_conditions.csv": {
+          "file": "development_conditions.csv",
+          "sha256": "0ff5cb92a8a1a2502bb2215e8f385f372d84b323e23dc4ad1e67571acb516f89"
+        },
+        "opportunity_coverage.csv": {
+          "file": "opportunity_coverage.csv",
+          "sha256": "ae8cd83bf148368e3214ee1fda663b1546f4ef46d17726d5b4d51203aa39ccff"
+        },
+        "residential_area_inventory.csv": {
+          "file": "residential_area_inventory.csv",
+          "sha256": "1b03c585086729e1c6c3d406ee0948163ef9c43814bc383d4762f39679740b84"
+        }
+      },
+      "source_reference_dates": {
+        "planning_as_of": "2026-12-15",
+        "planning_dependency_as_of": "2026-12-15"
+      },
+      "snapshot_or_as_of": "2026-12-15",
+      "upstream_geospatial_validity_status": "complete_with_limitations",
+      "composition_usability_status": "provenance_only_not_analytical_consumer_value",
+      "consumable_as_metric": false,
+      "usability_metadata": {
+        "authoritative_statuses": [
+          "validated",
+          "validated_with_limitations"
+        ],
+        "forbidden_interpretations": [
+          "designated development area as legally available or buildable land",
+          "conditional capacity as guaranteed construction, permit eligibility or feasible capacity",
+          "unregulated density, height, floor-area or plot-size limit",
+          "parcel without mapped building as automatically available land",
+          "registered land category as physical land cover or legal constraint",
+          "constraint overlay intersection as standalone legal prohibition",
+          "excess theoretical capacity as proof of satisfied housing demand or deliverable supply",
+          "realization rate or delivery period as a forecast schedule",
+          "partial observed existing stock as complete stock or exact replacement/net capacity",
+          "advisory-only constraint coverage as established zero deduction",
+          "gross new-build capacity as net portfolio stock change without removed-stock and unreplaced-loss accounting",
+          "whole-horizon demand equated with remaining overlap after planning reference cutoff",
+          "verified condition text as satisfaction, legal compliance or numeric capacity translation",
+          "missing area-specific rule coverage as verified absence or density calibration against incompatible gross-grid denominators as statutory limit",
+          "readiness, ownership, infrastructure capacity, economic viability or developer interest inferred from geometry"
+        ],
+        "rule": "Conditional capacity and demand comparisons are limited/conditional; unavailable/rejected values are null and unusable; terminal validation failure rejects every finding and clears values."
+      },
+      "forbidden_interpretations": [
+        "designated development area as legally available or buildable land",
+        "conditional capacity as guaranteed construction, permit eligibility or feasible capacity",
+        "unregulated density, height, floor-area or plot-size limit",
+        "parcel without mapped building as automatically available land",
+        "registered land category as physical land cover or legal constraint",
+        "constraint overlay intersection as standalone legal prohibition",
+        "excess theoretical capacity as proof of satisfied housing demand or deliverable supply",
+        "realization rate or delivery period as a forecast schedule",
+        "partial observed existing stock as complete stock or exact replacement/net capacity",
+        "advisory-only constraint coverage as established zero deduction",
+        "gross new-build capacity as net portfolio stock change without removed-stock and unreplaced-loss accounting",
+        "whole-horizon demand equated with remaining overlap after planning reference cutoff",
+        "verified condition text as satisfaction, legal compliance or numeric capacity translation",
+        "missing area-specific rule coverage as verified absence or density calibration against incompatible gross-grid denominators as statutory limit",
+        "readiness, ownership, infrastructure capacity, economic viability or developer interest inferred from geometry"
+      ]
+    },
+    "spatial-planning": {
+      "contract_version": "1.1.0",
+      "analytical_contract_version": "1.1.0",
+      "crs": {
+        "analysis": "EPSG:5514",
+        "transformation": "pyproj via GeoPandas to_crs; canonical normalized GeoJSON",
+        "web_geojson": "OGC:CRS84 (EPSG:4326 longitude, latitude)"
+      },
+      "layers": {
+        "combined_constraints": {
+          "metric": {
+            "file": "combined_constraints.parquet",
+            "sha256": "c9a0ee5a78230cf79997b27422af320cd805e657253325bc128e06578ca371ff"
+          },
+          "web": {
+            "file": "combined_constraints.geojson",
+            "sha256": "160b8dd850345e54f6b34cb024588ea9f39cbb2377d03df4e87f2876fbe15c11"
+          }
+        },
+        "constraint_layers": {
+          "metric": {
+            "file": "constraint_layers.parquet",
+            "sha256": "1fa57c0d3bc213813c48ea3d42971954ad146151751aaf53be077b1623d0fd95"
+          },
+          "web": {
+            "file": "constraint_layers.geojson",
+            "sha256": "22efd4a891e1cb6cd8855396737604dbc0a6ace233c279f1a6ea22dfc4f1269a"
+          }
+        },
+        "development_areas": {
+          "metric": {
+            "file": "development_areas.parquet",
+            "sha256": "4ca652cbc0e77975e9881a0c21435dfd5a4e85e5e071ce5fe0705b19611f94d0"
+          },
+          "web": {
+            "file": "development_areas.geojson",
+            "sha256": "8294fc79c5a438e27c52605c7d543069fbe9732614c014de9e0eb94c6ce22983"
+          }
+        }
+      },
+      "datasets": {
+        "constraint_coverage.csv": {
+          "file": "constraint_coverage.csv",
+          "sha256": "de4f37470289bdec7c0fb60c9d6b690e033a2a2991a9a7da0dc7b85ea640b70f"
+        },
+        "constraint_intersections.csv": {
+          "file": "constraint_intersections.csv",
+          "sha256": "a0e078796e667a7b49ca6b0d194d53c0ef277a458a8107c90da73f6125ad9422"
+        },
+        "development_area_inventory.csv": {
+          "file": "development_area_inventory.csv",
+          "sha256": "9edf75c38f9e35e65d7cf0e6b0afea21cc89d82b27fe6b896a9b0fad9ed3fe40"
+        },
+        "plan_building_intersections.csv": {
+          "file": "plan_building_intersections.csv",
+          "sha256": "5b877c067cecf4c0a6be92ba2c5dabd621b92a333bddf4286da477410fd379cf"
+        },
+        "plan_documents.csv": {
+          "file": "plan_documents.csv",
+          "sha256": "651cd16464cf94a00982e2f57af579d9dbfea3968a97c1eac4856567fc85f7fc"
+        },
+        "plan_parcel_intersections.csv": {
+          "file": "plan_parcel_intersections.csv",
+          "sha256": "8babb9363490d97eabaad68b18e32b2ff61784b5ce849044470e697da46c2c21"
+        },
+        "plan_regulations.csv": {
+          "file": "plan_regulations.csv",
+          "sha256": "ea5d9f6bcdce74458425071d3d7ad2b2ec4e60cca5f048bfd3c801ee91ea5aed"
+        },
+        "planning_summary.csv": {
+          "file": "planning_summary.csv",
+          "sha256": "0235dfa9c243fa6288c497e673a3d9665949354cd164c71f76b6d4fb2f171224"
+        },
+        "planning_validation.csv": {
+          "file": "planning_validation.csv",
+          "sha256": "3b25ac750f2e34aa780dc65c9b8a0ebe207bf147e2ecc6de48e231ca0cf3e453"
+        },
+        "source_coverage.csv": {
+          "file": "source_coverage.csv",
+          "sha256": "45aab879c8b6e7d81228b83da2f32bb59191074ff7b634cb6db871e21a6aedf0"
+        }
+      },
+      "source_reference_dates": {
+        "local_adapter_inputs": "sha256_verified_per_adapter",
+        "planning_as_of": "2026-12-15"
+      },
+      "snapshot_or_as_of": "2026-12-15",
+      "upstream_geospatial_validity_status": "complete_with_limitations",
+      "composition_usability_status": "provenance_only_not_analytical_consumer_value",
+      "consumable_as_metric": false,
+      "usability_metadata": {
+        "missing_layer_semantics": "Unavailable constraint coverage is reported as unavailable/null, never zero; verified absence is a separate explicit status.",
+        "repair_and_quarantine": "Local and official layers pass EPSG:5514/plausible-coordinate/valid-geometry/unique-ID postconditions with documented make_valid repairs and quarantine; rejected geometry is not exported.",
+        "required_metadata_per_layer": [
+          "source_id",
+          "source_reference_date",
+          "status",
+          "legal_status"
+        ]
+      },
+      "forbidden_interpretations": [
+        "designated development land as legally available, buildable or feasible construction capacity",
+        "unbuilt, agricultural, garden or forest land as available development land",
+        "constraint intersection as a standalone legal prohibition or permit decision",
+        "descriptive flood return-period layer as a verified statutory prohibition or construction ban",
+        "occupied mapped building footprint as total floor area, dwelling count or housing capacity",
+        "morphological or analytical overlay as a statutory designation",
+        "missing regulation or document as validated permission",
+        "declared area-level residential eligibility as definitive without an applicable validated linked regulation"
+      ]
+    }
+  },
+  "map_presentation": {
+    "available": true,
+    "documented": {
+      "crs_analytical": "EPSG:5514 (authoritative upstream geometry is preserved outside presentation)",
+      "crs_web": "EPSG:4326 / OGC:CRS84 (validated web GeoJSON inputs)",
+      "presentation_only_simplification": "Douglas-Peucker in display SVG coordinates; tolerance 0.6 SVG units; coordinates rounded to 0.1 SVG units",
+      "geometry_areas_not_recomputed": true,
+      "no_external_tiles_or_network": true,
+      "constraint_layer_grouping": "Derived from verified constraint source/layer identifiers at build time; unavailable or empty categories are not offered as map layers.",
+      "residential_layer_grouping": "Residential eligibility layers are derived from verified residential flags and usable status at build time; non-eligible areas remain only in the all-plan layer.",
+      "search_index_scope": "Offline verified territorial unit names and plan-area names/codes only; no address or parcel search index is available."
+    },
+    "limitations": [],
+    "skipped_layers": []
+  },
+  "release_state": "generated",
+  "build_digest": "48e3c51fd26cfdb7dfbd76aae36e9887269aca133579557b710afce61aa30eeb",
+  "release": null,
+  "source_repository": "https://github.com/honza-kasik/municipal-development-framework",
+  "published_pages": [
+    "index.html",
+    "obyvatelstvo.html",
+    "finance.html",
+    "rud.html",
+    "fiskalni-scenare.html",
+    "bydleni.html",
+    "potreba-bydleni.html",
+    "uzemi.html",
+    "uzemni-plany.html",
+    "kapacita.html",
+    "souvislosti.html",
+    "mapy.html",
+    "zdroje-metodika-a-omezeni.html"
+  ],
+  "outputs_sha256": {
+    "ATTRIBUTION.md": "a257017e9f899742ae22d6fd3fb65cffa8b9a3669ac61a5be6a84bd553de48be",
+    "LICENSES/AGPL-3.0-only.txt": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee",
+    "LICENSES/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+    "THIRD-PARTY-NOTICES.md": "c5e8516b8059c8cb590561024aec62ac1cc23811f5a61d9198aba1ac66de20c9",
+    "assets/data/bydleni.js": "ead2d5202cbc335a6c20293fd775c66bcb87a1743a0e03ac3b7551c2873168ae",
+    "assets/data/bydleni.json": "dfe7bc9d3fe70ccda4438ca0e3c4b44f24e28bcbe3c499acd087f3093f83df8a",
+    "assets/data/demograficke_scenare.js": "30da7675990c1628de4738bb31079bec14fd335bcca8f9e1a60a84b3b06db6f6",
+    "assets/data/demograficke_scenare.json": "577dbd9af2a3ca675f90afa5771c5730405dbed8d66db68b73e4a4b92878074c",
+    "assets/data/demografie.js": "f9333ebf92d288e6ec807ada6b9e44491cad20281a891391a98eab623854a346",
+    "assets/data/demografie.json": "a3853706f8bf4a1c1d76c37bf17bfdfa3d9bdcdbcf3a272f5ad359740489f488",
+    "assets/data/finance.js": "54139bf6e11d014d40e97e7871d2cf477960a134386be21632d270abd993f928",
+    "assets/data/finance.json": "4cc5d281e9354674c8953d92e9d5c4ab1b443a04f3253316a3779603286c183a",
+    "assets/data/geoMap.js": "ab9218f13be3571e19a7a3eea8232de9d8c201ce4f732f65e63108cf172bb2b6",
+    "assets/data/geoMap.json": "cad5d8f508d14521c6cd344e0d215a7eeb14cbef61da4cefec9f74026bef932f",
+    "assets/data/potreba_bydleni.js": "caa936bb5bb86824d51915bf53de401165a636d9a2735f2ca91ef613b98f2873",
+    "assets/data/potreba_bydleni.json": "58b8478733e63854b501a3d84efdc42f1b16723820506d4303ec7821624d55e7",
+    "assets/data/profiles.js": "3277d9176a4eaba87ce7e1516e7060c447c3df5afd2ff6d663a3aadb0bcf19bd",
+    "assets/data/profiles.json": "b9f717be596d448676a4b9bb9da2ac6305764def7c488d0d95c7825ed11e9d4a",
+    "assets/lvd.js": "2e082e4ce07f79fff42862e0701c06d0abf3ca2ff50ae7bb19fc0ac57c2ed7e3",
+    "bydleni.html": "00554605cebfcdbbf2e2ffa3c1d200a71c8e17744fbaad0fdb0c15a182976e59",
+    "claim-register.csv": "af52e34f00ba24cd93c8cea2d49c8109d2b723d7f7e093c3db8de10b7dd1e40b",
+    "data/capacity-comparison.csv": "d5d1a552d1f112c9f6c8a52d2133892268e65303f73e3d6c3f2586293f9ae9c9",
+    "data/capacity-scenarios.csv": "7d9d6aff18a29c57635fae7cb01f0fb9d61b70d0ccf0f76df1ba7ef4953972d5",
+    "data/integrated-indicators.csv": "c61735b81f0e7329e7a0f5a17e19e406dfd0db6fccff73a84060f704d35f62d0",
+    "data/peer-migration-comparison.csv": "9430ac6de0d92efb5147752992f0c913c853e2f09df4db037f0f6871771f949f",
+    "data/scenario-linkage.csv": "83f84194efd3acaa39aad42dfd5e2d5f040b19acecfb35a2deda1e1127a99e7e",
+    "data/scenario-series.csv": "ae029f12a7cd6d718c6c75fecc514529a8fc6a3a6f617ed05a2fc64c541dfaa7",
+    "data/sources-public.json": "a7ee7f3aa8246ce2ed69839828501c99566cf1baaf36768b5150d6dad5abe390",
+    "distribution-inventory.json": "987b3e8f7ef0eb33f7e9a80974afdd757f16178fb9eeaf68f7d9bc704c296cba",
+    "evidence-public.json": "495347f8ef626e64550d65f6528f59201bdd1dd276377b89bc9cff7decbefd7d",
+    "finance.html": "130974f91f1da43729bf1de0a0cebb398f32d06bc7473ae5828420972ee22876",
+    "finding-register.csv": "03eb892cbd3ede3c06ef41a6e50c4d5b598b25c0f76202ff1568fd53b07b9bb0",
+    "fiskalni-scenare.html": "c8f6b9ebeff8ed397baf5c0dbce93424c31fe798a62fc32ef76f906a3579991b",
+    "index.html": "ea79528ec09ea9409099ad7f93ff757c584ec6e696fb70979b839e849d2296e7",
+    "kapacita.html": "1114e996654c5059e889c9d5402666f16390453ce69d93b2b2e58e540030b679",
+    "mapy.html": "80024e5f2d89a3f6c3f58659463b1b290f4107fe6bea25f06476160622343d52",
+    "obyvatelstvo.html": "6c1281d43979fe8d09dff377062100af99d09eeb3609c650cade6589cf5d24af",
+    "potreba-bydleni.html": "78a34c4ccaf8dd58b6bddfab7c5bae292bd224001b9e23623d2a9e7d76da764a",
+    "publication-validation.json": "0af9cf6b28dfcc569caab5326aa81f050a6eceabeaf8ccb1cee699f6c5b5070b",
+    "rud.html": "00b0abb6f7f3fef6aa8b01392d3be1916bdfb8433195c79ff8216fcc5cf1e138",
+    "software-source/README.md": "2c373636e09e488d6532c68e2b1371cec5f41725bf88be2d7d46eba9b8c01ee9",
+    "software-source/lvd.js": "2e082e4ce07f79fff42862e0701c06d0abf3ca2ff50ae7bb19fc0ac57c2ed7e3",
+    "software-source/styles.css": "d2f8183fc55d0fed4a9c26b65dca45ebdc60bd2e62741b6fbbc64c11a65dbffe",
+    "souvislosti.html": "c6fa9998c8c6d05552837123a9b06ee2342bba2b663be89c573cf35771a007d3",
+    "styles.css": "d2f8183fc55d0fed4a9c26b65dca45ebdc60bd2e62741b6fbbc64c11a65dbffe",
+    "uzemi.html": "57d4ea86d43a9c34eb03c25e310667003abe280243381a458219d193a1b03cd7",
+    "uzemni-plany.html": "5013e6977919be5e14215f55444768fc76bc96c8a550014d799dc00c3fba6558",
+    "zdroje-metodika-a-omezeni.html": "34a39b02c8e600ad7410b5227e193b43f9dc46e256cadac97cc4b710c11c6e76"
+  },
+  "web_publication": "generated_local_website",
+  "external_publication": false,
+  "source_registry": "data/sources-public.json",
+  "assumption_and_limitation_notes": [
+    "additional_rud_revenue_is_not_net_municipal_fiscal_benefit",
+    "census_march_and_annual_december_reference_dates_not_equated",
+    "conditional_housing_requirements_not_market_demand_financial_feasibility_or_legal_capacity",
+    "conditional_scenario_results_are_not_forecasts_or_legal_entitlements",
+    "cross_domain_findings_are_consistency_and_conditional_cooccurrence_not_causality",
+    "cross_domain_peers_are_descriptive_context_not_controls",
+    "demography:complete_with_projection_limitations",
+    "demography:jump_off/recent_census_shape/deaths",
+    "demography:jump_off/recent_fertility3/births",
+    "explicit_planning_adapter_inputs_require_exact_content_identity_per_requested_role",
+    "finance:annual_coverage_missing",
+    "finance:complete_with_limitations",
+    "finance:peer_comparison_limited_coverage",
+    "finance:peer_validation_failed_years",
+    "finance:peers_descriptive_context_not_causal_controls",
+    "fiscal:complete_with_limitations",
+    "fiscal:employment_held_constant_baseline_count",
+    "fiscal:fiscal_scenarios_not_legal_entitlement_or_forecast",
+    "fiscal:full_recalculation_not_marginal_extrapolation",
+    "fiscal:future_tax_base_constant_real_2025_and_sensitivity_only",
+    "fiscal:legacy_tax_base_scope_differences_documented",
+    "fiscal:legislation_held_constant_not_guaranteed_future_legal_regime",
+    "fiscal:national_population_other_municipalities_and_conditions_held_at_baseline",
+    "fiscal:property_tax_and_other_non_rud_revenues_excluded",
+    "fiscal:school_criterion_scaled_by_projected_age_6_14_previous_year_proxy",
+    "fiscal:web_publication_not_implemented",
+    "future_legislation_is_conditional_assumption_not_guaranteed_law",
+    "housing-demand:building_age_not_technical_condition_or_replacement_forecast",
+    "housing-demand:complete_with_limitations",
+    "housing-demand:conditional_requirements_not_market_demand_or_financial_feasibility",
+    "housing-demand:construction_scenarios_fixed_demography_no_induced_population",
+    "housing-demand:demographic_scenario_age_preserving_construction_assumption",
+    "housing-demand:demography_dependency_validation_limitations",
+    "housing-demand:housing_dependency_validation_limitations",
+    "housing-demand:no_spatial_capacity_land_availability_affordability_prices_or_web_publication",
+    "housing-demand:opening_stock_bridge_includes_2025_method_break",
+    "housing-demand:unoccupied_dwellings_not_assumed_available",
+    "housing-demand:unsupported_age_specific_household_formation_rates_not_applied",
+    "housing-demand:unverified_demolition_conversion_occupancy_change_flows",
+    "housing:building_age_not_technical_condition",
+    "housing:census_2011_original_territorial_structure",
+    "housing:census_definitions_change_2001_2011_2021",
+    "housing:census_infrastructure_not_current_capacity",
+    "housing:census_reference_date_2011_03_26",
+    "housing:census_reference_date_2021_03_26",
+    "housing:complete_with_limitations",
+    "housing:construction_migration_associations_descriptive_only",
+    "housing:housing_method_break_2025_ruian",
+    "housing:missing_sources_isolated",
+    "housing:no_future_housing_demand_projection",
+    "housing:no_web_publication",
+    "housing:statistically_unoccupied_not_immediately_available_housing",
+    "no_web_publication",
+    "publication_approval_remains_pending",
+    "rud:Hrubá katastrální výměra se ověřuje proti příloze; u vyhlášky 264/2023 vykazuje ročník RSO03A 2022 drobné historické rozdíly a u vyhlášky 145/2026 příloha odpovídá ročníku 2024 místo deklarovaného data k 1. 1. 2026. Tyto rozdíly jsou ve validaci a omezují přesnost cap-binding counterfactualů.",
+    "rud:Modelové rozdělení ročního národního daňového výnosu na dílčí období podle dnů je aproximace; skutečné měsíční inkaso se může lišit. Model není právní nárok ani závazný rozpočtový výpočet.",
+    "rud:Národní daňové inkaso za rok 2026 není v použitém oficiálním souboru k dispozici; pro období roku 2026 se vypočte zákonný podíl, ale modelový výnos zůstává prázdný. Pozorované roční příjmy za nedokončený běžný rok se nepovažují za konečné.",
+    "rud:Pozorované daňové příjmy MONITOR jsou dostupné jen pro roky a účetní jednotky, které lze ověřit v UCJED a v ročním výpisu FINM; roční pozorování nelze bez dalších dat přiřadit dílčímu období jedné vyhlášky.",
+    "rud:Výsledky neobsahují dlouhodobé fiskální projekce, RUD scénáře ani veřejnou publikaci.",
+    "rud:Znění zákona je připnuto z veřejného konsolidovaného portálu Zákony pro lidi s uvedením oficiálního odkazu e-Sbírka; relevantní sazby, hmotnosti a data se z něj extrahují a porovnávají s kurátorovanou konfigurací a oficiálními vyhláškami.",
+    "rud:as_of_date_incomplete_year",
+    "rud:cadastral_area_validated_with_declared_reference_discrepancy",
+    "rud:cadastral_area_validated_with_source_discrepancies",
+    "rud:cadastral_declared_reference_date_mismatch",
+    "rud:complete_with_limitations",
+    "rud:incomplete_current_year_observations_not_final",
+    "rud:legacy_tax_base_scope_differences_documented",
+    "rud:model_uses_uniform_daily_accrual_approximation",
+    "rud:modelled_revenue_unavailable",
+    "rud:no_long_term_projections_or_publication",
+    "rud:observed_annual_values_not_period_attributable",
+    "rud:property_size_coefficient_not_applicable",
+    "rud:pupil_and_employee_inputs_from_decree_only",
+    "rud:Školní a zaměstnanecké vstupy jsou převzaty z oficiální přílohy vyhlášky; nezávislý externí zdroj pro jejich křížovou kontrolu nebyl v tomto kroku získán.",
+    "scope:rud:omitted_requested_observation_years",
+    "scope:rud:partially_covered_or_incomplete_requested_years",
+    "scope:rud:unsupported_requested_years_before_domain_coverage",
+    "scope:spatial-capacity:capacity_domain_partial_or_limited",
+    "scope:spatial-capacity:capacity_existing_stock_bounds_partial",
+    "scope:spatial-capacity:non_modelled_opportunities_excluded_from_capacity",
+    "scope:spatial-capacity:partial_area_specific_regulation_coverage",
+    "scope:spatial-planning:constraint_coverage_partial_or_unavailable",
+    "scope:spatial-planning:planning_domain_partial_or_limited",
+    "scope:spatial:mixed_or_unknown_spatial_source_dates",
+    "scope:spatial:spatial_domain_partial_or_limited",
+    "spatial-capacity:area_specific_rule_coverage_not_supplied_not_verified_absence",
+    "spatial-capacity:capacity_not_legally_available_land_or_construction_readiness",
+    "spatial-capacity:complete_with_limitations",
+    "spatial-capacity:conditional_capacity_partial_inputs",
+    "spatial-capacity:conditional_capacity_scenarios_not_statutory",
+    "spatial-capacity:conditional_capacity_scenarios_not_statutory_assumptions",
+    "spatial-capacity:demand_comparison_conditional_not_demand_satisfaction",
+    "spatial-capacity:existing_stabilized_residential_areas_excluded_from_additional_capacity",
+    "spatial-capacity:non_modelled_opportunities_excluded_from_capacity_subtotal",
+    "spatial-capacity:spatial_planning:constraint_sources_partial_coverage",
+    "spatial-capacity:spatial_planning:constraint_sources_unavailable_or_restricted",
+    "spatial-capacity:spatial_planning:local_or_constraint_geometry_repair_or_quarantine_applied",
+    "spatial-capacity:spatial_planning:mixed_reference_dates_conditional_cross_vintage",
+    "spatial-capacity:spatial_planning:phase8a_building_footprint_coverage_partial",
+    "spatial-capacity:spatial_planning:plan_documents_include_limited_metadata_only_rows",
+    "spatial-planning:complete_with_limitations",
+    "spatial-planning:constraint_sources_partial_coverage",
+    "spatial-planning:constraint_sources_unavailable_or_restricted",
+    "spatial-planning:local_or_constraint_geometry_repair_or_quarantine_applied",
+    "spatial-planning:mixed_reference_dates_conditional_cross_vintage",
+    "spatial-planning:phase8a_building_footprint_coverage_partial",
+    "spatial-planning:plan_documents_include_limited_metadata_only_rows",
+    "spatial:cadastral_land_category_is_registered_category_not_physical_land_cover_or_actual_land_use",
+    "spatial:complete_with_limitations",
+    "spatial:completion_year_not_technical_condition_or_renovation",
+    "spatial:footprint_boundary_clipping_or_missing_geometry",
+    "spatial:gross_grid_density_not_population_density",
+    "spatial:missing_attributes_not_zero",
+    "spatial:mixed_reference_dates_retained_explicitly",
+    "spatial:mixed_vintage_cross_source_metrics_conditionally_labelled",
+    "spatial:morphological_core_peripheral_not_administrative_or_legal_centre",
+    "spatial:net_residential_parcel_proxy_not_planning_land_or_available_land",
+    "spatial:net_residential_proxy_partial_join_or_missing_dwellings",
+    "spatial:no_land_use_plan_no_constraint_overlays_no_capacity_no_web_publication",
+    "spatial:no_ownership_title_or_easement_verification_no_private_owner_attributes",
+    "spatial:registered_category_does_not_establish_available_development_land",
+    "spatial:registered_dwellings_are_not_occupied_dwellings_or_population",
+    "spatial:uhdp_vintage_mismatch_not_compared",
+    "spatial_capacity_demand_comparisons_require_selected_validated_housing_demand_identity_effective_horizon_and_valid_contract",
+    "spatial_capacity_exact_values_not_promoted_from_bounds_or_zero_for_unavailable",
+    "spatial_capacity_gross_new_build_additional_replacement_signed_net_and_bounds_remain_distinct",
+    "spatial_capacity_requirements_not_market_demand_or_legal_entitlement",
+    "spatial_capacity_theoretical_and_conditional_delivery_not_guaranteed_supply",
+    "spatial_consumer_values_fail_closed_on_rejected_unavailable_or_unknown_status",
+    "spatial_effective_plans_only_not_draft_or_superseded",
+    "spatial_mapped_occupation_is_not_available_land",
+    "spatial_missing_area_specific_rule_coverage_is_not_verified_absence",
+    "spatial_morphological_grid_is_not_legal_centre_or_development_zone",
+    "spatial_registered_dwellings_are_not_occupied_dwellings_or_population",
+    "spatial_registered_land_category_is_not_physical_land_use_or_available_land",
+    "spatial_resident_capacity_not_demographic_forecast_or_fiscal_revenue_basis",
+    "spatial_stabilized_areas_are_not_development_opportunities",
+    "spatial_verified_constraints_are_not_standalone_prohibitions_or_analytical_assumptions"
+  ],
+  "unavailable_areas": [
+    {
+      "area": "modelled_revenue_unavailable",
+      "domain": "rud",
+      "reason": "reported_by_domain_validation"
+    },
+    {
+      "area": "source:sldb21_domy_obydlen_druh",
+      "domain": "housing",
+      "reason": "reported_by_domain_validation"
+    },
+    {
+      "area": "source_unavailable",
+      "domain": "housing",
+      "reason": "reported_by_domain_validation"
+    },
+    {
+      "area": "source:forest_protection_zone",
+      "domain": "spatial-planning",
+      "reason": "reported_by_domain_validation"
+    },
+    {
+      "area": "source:infrastructure_national",
+      "domain": "spatial-planning",
+      "reason": "reported_by_domain_validation"
+    },
+    {
+      "area": "requested_observation_years",
+      "domain": "rud",
+      "reason": "omitted_requested_years:2023"
+    },
+    {
+      "area": "requested_observation_years_before_domain_support",
+      "domain": "rud",
+      "reason": "unsupported_requested_years:2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022"
+    },
+    {
+      "area": "non_modelled_opportunities_excluded_from_capacity",
+      "domain": "spatial-capacity",
+      "reason": "count=412;gross_area_m2=3058419.2327245213"
+    },
+    {
+      "area": "area_specific_regulation_coverage_not_supplied",
+      "domain": "spatial-capacity",
+      "reason": "count=1431; not verified absence"
+    }
+  ],
+  "ai_interpretation_note": "Samostatná interpretace s využitím AI nebyla dodána.",
+  "status": "generated",
+  "publisher_authorized": false,
+  "files": {
+    "ATTRIBUTION.md": {
+      "sha256": "a257017e9f899742ae22d6fd3fb65cffa8b9a3669ac61a5be6a84bd553de48be",
+      "bytes": 2819
+    },
+    "LICENSES/AGPL-3.0-only.txt": {
+      "sha256": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee",
+      "bytes": 34020
+    },
+    "LICENSES/CC-BY-SA-4.0.txt": {
+      "sha256": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+      "bytes": 18375
+    },
+    "THIRD-PARTY-NOTICES.md": {
+      "sha256": "c5e8516b8059c8cb590561024aec62ac1cc23811f5a61d9198aba1ac66de20c9",
+      "bytes": 1285
+    },
+    "assets/data/bydleni.js": {
+      "sha256": "ead2d5202cbc335a6c20293fd775c66bcb87a1743a0e03ac3b7551c2873168ae",
+      "bytes": 1465
+    },
+    "assets/data/bydleni.json": {
+      "sha256": "dfe7bc9d3fe70ccda4438ca0e3c4b44f24e28bcbe3c499acd087f3093f83df8a",
+      "bytes": 1396
+    },
+    "assets/data/demograficke_scenare.js": {
+      "sha256": "30da7675990c1628de4738bb31079bec14fd335bcca8f9e1a60a84b3b06db6f6",
+      "bytes": 5204
+    },
+    "assets/data/demograficke_scenare.json": {
+      "sha256": "577dbd9af2a3ca675f90afa5771c5730405dbed8d66db68b73e4a4b92878074c",
+      "bytes": 5122
+    },
+    "assets/data/demografie.js": {
+      "sha256": "f9333ebf92d288e6ec807ada6b9e44491cad20281a891391a98eab623854a346",
+      "bytes": 2783
+    },
+    "assets/data/demografie.json": {
+      "sha256": "a3853706f8bf4a1c1d76c37bf17bfdfa3d9bdcdbcf3a272f5ad359740489f488",
+      "bytes": 2711
+    },
+    "assets/data/finance.js": {
+      "sha256": "54139bf6e11d014d40e97e7871d2cf477960a134386be21632d270abd993f928",
+      "bytes": 4727
+    },
+    "assets/data/finance.json": {
+      "sha256": "4cc5d281e9354674c8953d92e9d5c4ab1b443a04f3253316a3779603286c183a",
+      "bytes": 4658
+    },
+    "assets/data/geoMap.js": {
+      "sha256": "ab9218f13be3571e19a7a3eea8232de9d8c201ce4f732f65e63108cf172bb2b6",
+      "bytes": 11132697
+    },
+    "assets/data/geoMap.json": {
+      "sha256": "cad5d8f508d14521c6cd344e0d215a7eeb14cbef61da4cefec9f74026bef932f",
+      "bytes": 11132629
+    },
+    "assets/data/potreba_bydleni.js": {
+      "sha256": "caa936bb5bb86824d51915bf53de401165a636d9a2735f2ca91ef613b98f2873",
+      "bytes": 5891
+    },
+    "assets/data/potreba_bydleni.json": {
+      "sha256": "58b8478733e63854b501a3d84efdc42f1b16723820506d4303ec7821624d55e7",
+      "bytes": 5814
+    },
+    "assets/data/profiles.js": {
+      "sha256": "3277d9176a4eaba87ce7e1516e7060c447c3df5afd2ff6d663a3aadb0bcf19bd",
+      "bytes": 4346
+    },
+    "assets/data/profiles.json": {
+      "sha256": "b9f717be596d448676a4b9bb9da2ac6305764def7c488d0d95c7825ed11e9d4a",
+      "bytes": 4276
+    },
+    "assets/lvd.js": {
+      "sha256": "2e082e4ce07f79fff42862e0701c06d0abf3ca2ff50ae7bb19fc0ac57c2ed7e3",
+      "bytes": 119416
+    },
+    "bydleni.html": {
+      "sha256": "00554605cebfcdbbf2e2ffa3c1d200a71c8e17744fbaad0fdb0c15a182976e59",
+      "bytes": 46960
+    },
+    "claim-register.csv": {
+      "sha256": "af52e34f00ba24cd93c8cea2d49c8109d2b723d7f7e093c3db8de10b7dd1e40b",
+      "bytes": 628752
+    },
+    "data/capacity-comparison.csv": {
+      "sha256": "d5d1a552d1f112c9f6c8a52d2133892268e65303f73e3d6c3f2586293f9ae9c9",
+      "bytes": 2469
+    },
+    "data/capacity-scenarios.csv": {
+      "sha256": "7d9d6aff18a29c57635fae7cb01f0fb9d61b70d0ccf0f76df1ba7ef4953972d5",
+      "bytes": 4959
+    },
+    "data/integrated-indicators.csv": {
+      "sha256": "c61735b81f0e7329e7a0f5a17e19e406dfd0db6fccff73a84060f704d35f62d0",
+      "bytes": 49299
+    },
+    "data/peer-migration-comparison.csv": {
+      "sha256": "9430ac6de0d92efb5147752992f0c913c853e2f09df4db037f0f6871771f949f",
+      "bytes": 2039
+    },
+    "data/scenario-linkage.csv": {
+      "sha256": "83f84194efd3acaa39aad42dfd5e2d5f040b19acecfb35a2deda1e1127a99e7e",
+      "bytes": 20068
+    },
+    "data/scenario-series.csv": {
+      "sha256": "ae029f12a7cd6d718c6c75fecc514529a8fc6a3a6f617ed05a2fc64c541dfaa7",
+      "bytes": 14537001
+    },
+    "data/sources-public.json": {
+      "sha256": "a7ee7f3aa8246ce2ed69839828501c99566cf1baaf36768b5150d6dad5abe390",
+      "bytes": 133280
+    },
+    "distribution-inventory.json": {
+      "sha256": "987b3e8f7ef0eb33f7e9a80974afdd757f16178fb9eeaf68f7d9bc704c296cba",
+      "bytes": 16850
+    },
+    "evidence-public.json": {
+      "sha256": "495347f8ef626e64550d65f6528f59201bdd1dd276377b89bc9cff7decbefd7d",
+      "bytes": 26469103
+    },
+    "finance.html": {
+      "sha256": "130974f91f1da43729bf1de0a0cebb398f32d06bc7473ae5828420972ee22876",
+      "bytes": 36590
+    },
+    "finding-register.csv": {
+      "sha256": "03eb892cbd3ede3c06ef41a6e50c4d5b598b25c0f76202ff1568fd53b07b9bb0",
+      "bytes": 3909617
+    },
+    "fiskalni-scenare.html": {
+      "sha256": "c8f6b9ebeff8ed397baf5c0dbce93424c31fe798a62fc32ef76f906a3579991b",
+      "bytes": 19450
+    },
+    "index.html": {
+      "sha256": "ea79528ec09ea9409099ad7f93ff757c584ec6e696fb70979b839e849d2296e7",
+      "bytes": 46409
+    },
+    "kapacita.html": {
+      "sha256": "1114e996654c5059e889c9d5402666f16390453ce69d93b2b2e58e540030b679",
+      "bytes": 45314
+    },
+    "mapy.html": {
+      "sha256": "80024e5f2d89a3f6c3f58659463b1b290f4107fe6bea25f06476160622343d52",
+      "bytes": 493644
+    },
+    "obyvatelstvo.html": {
+      "sha256": "6c1281d43979fe8d09dff377062100af99d09eeb3609c650cade6589cf5d24af",
+      "bytes": 84846
+    },
+    "potreba-bydleni.html": {
+      "sha256": "78a34c4ccaf8dd58b6bddfab7c5bae292bd224001b9e23623d2a9e7d76da764a",
+      "bytes": 66656
+    },
+    "publication-validation.json": {
+      "sha256": "0af9cf6b28dfcc569caab5326aa81f050a6eceabeaf8ccb1cee699f6c5b5070b",
+      "bytes": 3771
+    },
+    "rud.html": {
+      "sha256": "00b0abb6f7f3fef6aa8b01392d3be1916bdfb8433195c79ff8216fcc5cf1e138",
+      "bytes": 15336
+    },
+    "software-source/README.md": {
+      "sha256": "2c373636e09e488d6532c68e2b1371cec5f41725bf88be2d7d46eba9b8c01ee9",
+      "bytes": 162
+    },
+    "software-source/lvd.js": {
+      "sha256": "2e082e4ce07f79fff42862e0701c06d0abf3ca2ff50ae7bb19fc0ac57c2ed7e3",
+      "bytes": 119416
+    },
+    "software-source/styles.css": {
+      "sha256": "d2f8183fc55d0fed4a9c26b65dca45ebdc60bd2e62741b6fbbc64c11a65dbffe",
+      "bytes": 78513
+    },
+    "souvislosti.html": {
+      "sha256": "c6fa9998c8c6d05552837123a9b06ee2342bba2b663be89c573cf35771a007d3",
+      "bytes": 57009
+    },
+    "styles.css": {
+      "sha256": "d2f8183fc55d0fed4a9c26b65dca45ebdc60bd2e62741b6fbbc64c11a65dbffe",
+      "bytes": 78513
+    },
+    "uzemi.html": {
+      "sha256": "57d4ea86d43a9c34eb03c25e310667003abe280243381a458219d193a1b03cd7",
+      "bytes": 28046
+    },
+    "uzemni-plany.html": {
+      "sha256": "5013e6977919be5e14215f55444768fc76bc96c8a550014d799dc00c3fba6558",
+      "bytes": 21294
+    },
+    "zdroje-metodika-a-omezeni.html": {
+      "sha256": "34a39b02c8e600ad7410b5227e193b43f9dc46e256cadac97cc4b710c11c6e76",
+      "bytes": 147690
+    }
+  }
+}
