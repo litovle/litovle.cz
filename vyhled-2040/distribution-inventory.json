@@ -1,0 +1,416 @@
+{
+  "components": [
+    {
+      "attribution": "Municipal Development Framework; obecní data podle uvedených zdrojů",
+      "category": "document",
+      "component_id": "pages-czech-static",
+      "license": "CC-BY-SA-4.0 (project documentation), AGPL-3.0-only (software)",
+      "note": "",
+      "paths": [
+        "bydleni.html",
+        "finance.html",
+        "fiskalni-scenare.html",
+        "index.html",
+        "kapacita.html",
+        "mapy.html",
+        "obyvatelstvo.html",
+        "potreba-bydleni.html",
+        "rud.html",
+        "souvislosti.html",
+        "uzemi.html",
+        "uzemni-plany.html",
+        "zdroje-metodika-a-omezeni.html"
+      ],
+      "rights_decision": "original_generated_documentation_project_license",
+      "rights_status": "eligible_for_distribution",
+      "source_reference": "",
+      "transformation": "generated from verified analytical outputs with gated values"
+    },
+    {
+      "attribution": "Municipal Development Framework; licence notices in LICENSES/ and THIRD-PARTY-NOTICES.md",
+      "category": "software_asset",
+      "component_id": "publication-software-assets",
+      "license": "AGPL-3.0-only; documentation CC BY-SA 4.0; third-party notices included",
+      "note": "",
+      "paths": [
+        "LICENSES/AGPL-3.0-only.txt",
+        "LICENSES/CC-BY-SA-4.0.txt",
+        "THIRD-PARTY-NOTICES.md",
+        "assets/lvd.js",
+        "software-source/README.md",
+        "software-source/lvd.js",
+        "software-source/styles.css",
+        "styles.css"
+      ],
+      "rights_decision": "agpl_software_with_corresponding_source_and_notices",
+      "rights_status": "eligible_for_distribution",
+      "source_reference": "",
+      "transformation": "editable JavaScript/CSS source is included in software-source/"
+    },
+    {
+      "attribution": "Odvozené datové řady z ověřených analytických běhů; zdroje v ATTRIBUTION.md a zdroji",
+      "category": "derived_extract",
+      "component_id": "chart-data-extracts",
+      "license": "project documentation CC BY-SA 4.0; underlying municipal data per source attribution",
+      "note": "",
+      "paths": [
+        "assets/data/bydleni.js",
+        "assets/data/bydleni.json",
+        "assets/data/demograficke_scenare.js",
+        "assets/data/demograficke_scenare.json",
+        "assets/data/demografie.js",
+        "assets/data/demografie.json",
+        "assets/data/finance.js",
+        "assets/data/finance.json",
+        "assets/data/potreba_bydleni.js",
+        "assets/data/potreba_bydleni.json",
+        "assets/data/profiles.js",
+        "assets/data/profiles.json"
+      ],
+      "rights_decision": "verified_public_or_derived_extract_with_attribution",
+      "rights_status": "eligible_for_distribution",
+      "source_reference": "",
+      "transformation": "gated public series; no unavailable/rejected values as zero; no raw source archive"
+    },
+    {
+      "attribution": "ČÚZK (RÚIAN/VFR/katastr), VÚV TGM, AOPK ČR, místní úřední plánovací dokumenty podle zdrojů vrstev",
+      "category": "geospatial_layer",
+      "component_id": "geospatial-presentation-extracts",
+      "license": "podle zdrojů vrstev: CC BY 4.0 / veřejné úřední dokumenty; uvedení zdroje povinné",
+      "note": "Raw upstream GeoJSON/Parquet files are not distributed; only simplified local presentation paths and safe descriptive properties.",
+      "paths": [
+        "assets/data/geoMap.js",
+        "assets/data/geoMap.json"
+      ],
+      "rights_decision": "derived_presentation_extract_of_verified_public_sources_with_attribution",
+      "rights_status": "eligible_for_distribution",
+      "source_reference": "",
+      "transformation": "presentation-only deterministic Douglas-Peucker simplification; analytical EPSG:5514 geometry not distributed and not recalculated"
+    },
+    {
+      "attribution": "Municipal Development Framework; source attributions summarized",
+      "category": "licence_notice",
+      "component_id": "attribution-and-notices",
+      "license": "project documentation CC BY-SA 4.0",
+      "note": "",
+      "paths": [
+        "ATTRIBUTION.md"
+      ],
+      "rights_decision": "verified_public_or_derived_extract_with_attribution",
+      "rights_status": "eligible_for_distribution",
+      "source_reference": "",
+      "transformation": ""
+    },
+    {
+      "attribution": "Konsolidované ověřené důkazy a odvozené registry; zdroje v data/sources-public.json",
+      "category": "derived_extract",
+      "component_id": "evidence-and-registers",
+      "license": "project documentation CC BY-SA 4.0; source data attribution as listed",
+      "note": "",
+      "paths": [
+        "claim-register.csv",
+        "data/capacity-comparison.csv",
+        "data/capacity-scenarios.csv",
+        "data/integrated-indicators.csv",
+        "data/peer-migration-comparison.csv",
+        "data/scenario-linkage.csv",
+        "data/scenario-series.csv",
+        "data/sources-public.json",
+        "evidence-public.json",
+        "finding-register.csv",
+        "publication-validation.json"
+      ],
+      "rights_decision": "verified_public_or_derived_extract_with_attribution",
+      "rights_status": "eligible_for_distribution",
+      "source_reference": "",
+      "transformation": "usable findings only; rejected/unavailable values excluded; claim and finding registers retained"
+    },
+    {
+      "attribution": "Municipal Development Framework; zdroje podle vrstev a tabulek",
+      "category": "figure",
+      "component_id": "generated-figures-and-tables",
+      "contained_in": [
+        "bydleni.html",
+        "finance.html",
+        "fiskalni-scenare.html",
+        "index.html",
+        "kapacita.html",
+        "mapy.html",
+        "obyvatelstvo.html",
+        "potreba-bydleni.html",
+        "rud.html",
+        "souvislosti.html",
+        "uzemi.html",
+        "uzemni-plany.html",
+        "zdroje-metodika-a-omezeni.html"
+      ],
+      "license": "CC-BY-SA-4.0 (project documentation); AGPL-3.0-only (rendering software)",
+      "note": "Figures and tables are embedded in the Czech HTML pages; no external chart service is used.",
+      "paths": [],
+      "rights_decision": "original_generated_visualisation_from_validated_outputs",
+      "rights_status": "eligible_for_distribution",
+      "source_reference": "claim-register.csv",
+      "transformation": "deterministic inline SVG and HTML tables from gated analytical values; numerical table alternatives included"
+    }
+  ],
+  "composition_contract_version": "2.1.0",
+  "contract_version": "1.0.0",
+  "excluded": [
+    {
+      "component": "raw_national_source_archives_and_caches",
+      "reason": "not distributed; raw national archives and source caches remain in analytical source store",
+      "rights_status": "excluded_by_scope"
+    },
+    {
+      "component": "raw_upstream_geojson_and_parquet_layers",
+      "reason": "not distributed; only deterministic simplified presentation extracts and safe descriptive properties are published",
+      "rights_status": "excluded_raw_source_not_redistributed"
+    },
+    {
+      "component": "raw_upstream_domain_csv_outputs",
+      "reason": "not distributed verbatim; only gated public extracts, indicators, evidence subset and claim/finding registers are published",
+      "rights_status": "excluded_raw_source_not_redistributed"
+    },
+    {
+      "component": "other_municipalities_raw_records",
+      "reason": "not distributed; publication is scoped to the selected municipality only",
+      "rights_status": "excluded_by_scope"
+    },
+    {
+      "component": "private_execution_metadata_and_filesystem_paths",
+      "reason": "not distributed; execution metadata and local paths remain outside the website",
+      "rights_status": "excluded_private_metadata"
+    },
+    {
+      "component": "private_review_records_and_internal_diagnostics",
+      "reason": "not distributed; the website contains reader-facing verification and summarized diagnostics",
+      "rights_status": "excluded_private_review"
+    },
+    {
+      "component": "personal_or_ownership_information",
+      "reason": "not distributed; no personal ownership records are included in the publication scope",
+      "rights_status": "excluded_personal_data"
+    },
+    {
+      "component": "restricted_or_unavailable_spatial_sources",
+      "reason": "forest_protection_zone and infrastructure_national are unavailable/restricted in the verified run and are not represented as zero",
+      "rights_status": "excluded_unresolved_or_unavailable_source"
+    }
+  ],
+  "files": {
+    "ATTRIBUTION.md": {
+      "bytes": 2819,
+      "sha256": "a257017e9f899742ae22d6fd3fb65cffa8b9a3669ac61a5be6a84bd553de48be"
+    },
+    "LICENSES/AGPL-3.0-only.txt": {
+      "bytes": 34020,
+      "sha256": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee"
+    },
+    "LICENSES/CC-BY-SA-4.0.txt": {
+      "bytes": 18375,
+      "sha256": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966"
+    },
+    "THIRD-PARTY-NOTICES.md": {
+      "bytes": 1285,
+      "sha256": "c5e8516b8059c8cb590561024aec62ac1cc23811f5a61d9198aba1ac66de20c9"
+    },
+    "assets/data/bydleni.js": {
+      "bytes": 1465,
+      "sha256": "ead2d5202cbc335a6c20293fd775c66bcb87a1743a0e03ac3b7551c2873168ae"
+    },
+    "assets/data/bydleni.json": {
+      "bytes": 1396,
+      "sha256": "dfe7bc9d3fe70ccda4438ca0e3c4b44f24e28bcbe3c499acd087f3093f83df8a"
+    },
+    "assets/data/demograficke_scenare.js": {
+      "bytes": 5204,
+      "sha256": "30da7675990c1628de4738bb31079bec14fd335bcca8f9e1a60a84b3b06db6f6"
+    },
+    "assets/data/demograficke_scenare.json": {
+      "bytes": 5122,
+      "sha256": "577dbd9af2a3ca675f90afa5771c5730405dbed8d66db68b73e4a4b92878074c"
+    },
+    "assets/data/demografie.js": {
+      "bytes": 2783,
+      "sha256": "f9333ebf92d288e6ec807ada6b9e44491cad20281a891391a98eab623854a346"
+    },
+    "assets/data/demografie.json": {
+      "bytes": 2711,
+      "sha256": "a3853706f8bf4a1c1d76c37bf17bfdfa3d9bdcdbcf3a272f5ad359740489f488"
+    },
+    "assets/data/finance.js": {
+      "bytes": 4727,
+      "sha256": "54139bf6e11d014d40e97e7871d2cf477960a134386be21632d270abd993f928"
+    },
+    "assets/data/finance.json": {
+      "bytes": 4658,
+      "sha256": "4cc5d281e9354674c8953d92e9d5c4ab1b443a04f3253316a3779603286c183a"
+    },
+    "assets/data/geoMap.js": {
+      "bytes": 11132697,
+      "sha256": "ab9218f13be3571e19a7a3eea8232de9d8c201ce4f732f65e63108cf172bb2b6"
+    },
+    "assets/data/geoMap.json": {
+      "bytes": 11132629,
+      "sha256": "cad5d8f508d14521c6cd344e0d215a7eeb14cbef61da4cefec9f74026bef932f"
+    },
+    "assets/data/potreba_bydleni.js": {
+      "bytes": 5891,
+      "sha256": "caa936bb5bb86824d51915bf53de401165a636d9a2735f2ca91ef613b98f2873"
+    },
+    "assets/data/potreba_bydleni.json": {
+      "bytes": 5814,
+      "sha256": "58b8478733e63854b501a3d84efdc42f1b16723820506d4303ec7821624d55e7"
+    },
+    "assets/data/profiles.js": {
+      "bytes": 4346,
+      "sha256": "3277d9176a4eaba87ce7e1516e7060c447c3df5afd2ff6d663a3aadb0bcf19bd"
+    },
+    "assets/data/profiles.json": {
+      "bytes": 4276,
+      "sha256": "b9f717be596d448676a4b9bb9da2ac6305764def7c488d0d95c7825ed11e9d4a"
+    },
+    "assets/lvd.js": {
+      "bytes": 119416,
+      "sha256": "2e082e4ce07f79fff42862e0701c06d0abf3ca2ff50ae7bb19fc0ac57c2ed7e3"
+    },
+    "bydleni.html": {
+      "bytes": 46960,
+      "sha256": "00554605cebfcdbbf2e2ffa3c1d200a71c8e17744fbaad0fdb0c15a182976e59"
+    },
+    "claim-register.csv": {
+      "bytes": 628752,
+      "sha256": "af52e34f00ba24cd93c8cea2d49c8109d2b723d7f7e093c3db8de10b7dd1e40b"
+    },
+    "data/capacity-comparison.csv": {
+      "bytes": 2469,
+      "sha256": "d5d1a552d1f112c9f6c8a52d2133892268e65303f73e3d6c3f2586293f9ae9c9"
+    },
+    "data/capacity-scenarios.csv": {
+      "bytes": 4959,
+      "sha256": "7d9d6aff18a29c57635fae7cb01f0fb9d61b70d0ccf0f76df1ba7ef4953972d5"
+    },
+    "data/integrated-indicators.csv": {
+      "bytes": 49299,
+      "sha256": "c61735b81f0e7329e7a0f5a17e19e406dfd0db6fccff73a84060f704d35f62d0"
+    },
+    "data/peer-migration-comparison.csv": {
+      "bytes": 2039,
+      "sha256": "9430ac6de0d92efb5147752992f0c913c853e2f09df4db037f0f6871771f949f"
+    },
+    "data/scenario-linkage.csv": {
+      "bytes": 20068,
+      "sha256": "83f84194efd3acaa39aad42dfd5e2d5f040b19acecfb35a2deda1e1127a99e7e"
+    },
+    "data/scenario-series.csv": {
+      "bytes": 14537001,
+      "sha256": "ae029f12a7cd6d718c6c75fecc514529a8fc6a3a6f617ed05a2fc64c541dfaa7"
+    },
+    "data/sources-public.json": {
+      "bytes": 133280,
+      "sha256": "a7ee7f3aa8246ce2ed69839828501c99566cf1baaf36768b5150d6dad5abe390"
+    },
+    "evidence-public.json": {
+      "bytes": 26469103,
+      "sha256": "495347f8ef626e64550d65f6528f59201bdd1dd276377b89bc9cff7decbefd7d"
+    },
+    "finance.html": {
+      "bytes": 36590,
+      "sha256": "130974f91f1da43729bf1de0a0cebb398f32d06bc7473ae5828420972ee22876"
+    },
+    "finding-register.csv": {
+      "bytes": 3909617,
+      "sha256": "03eb892cbd3ede3c06ef41a6e50c4d5b598b25c0f76202ff1568fd53b07b9bb0"
+    },
+    "fiskalni-scenare.html": {
+      "bytes": 19450,
+      "sha256": "c8f6b9ebeff8ed397baf5c0dbce93424c31fe798a62fc32ef76f906a3579991b"
+    },
+    "index.html": {
+      "bytes": 46409,
+      "sha256": "ea79528ec09ea9409099ad7f93ff757c584ec6e696fb70979b839e849d2296e7"
+    },
+    "kapacita.html": {
+      "bytes": 45314,
+      "sha256": "1114e996654c5059e889c9d5402666f16390453ce69d93b2b2e58e540030b679"
+    },
+    "mapy.html": {
+      "bytes": 493644,
+      "sha256": "80024e5f2d89a3f6c3f58659463b1b290f4107fe6bea25f06476160622343d52"
+    },
+    "obyvatelstvo.html": {
+      "bytes": 84846,
+      "sha256": "6c1281d43979fe8d09dff377062100af99d09eeb3609c650cade6589cf5d24af"
+    },
+    "potreba-bydleni.html": {
+      "bytes": 66656,
+      "sha256": "78a34c4ccaf8dd58b6bddfab7c5bae292bd224001b9e23623d2a9e7d76da764a"
+    },
+    "publication-validation.json": {
+      "bytes": 3771,
+      "sha256": "0af9cf6b28dfcc569caab5326aa81f050a6eceabeaf8ccb1cee699f6c5b5070b"
+    },
+    "rud.html": {
+      "bytes": 15336,
+      "sha256": "00b0abb6f7f3fef6aa8b01392d3be1916bdfb8433195c79ff8216fcc5cf1e138"
+    },
+    "software-source/README.md": {
+      "bytes": 162,
+      "sha256": "2c373636e09e488d6532c68e2b1371cec5f41725bf88be2d7d46eba9b8c01ee9"
+    },
+    "software-source/lvd.js": {
+      "bytes": 119416,
+      "sha256": "2e082e4ce07f79fff42862e0701c06d0abf3ca2ff50ae7bb19fc0ac57c2ed7e3"
+    },
+    "software-source/styles.css": {
+      "bytes": 78513,
+      "sha256": "d2f8183fc55d0fed4a9c26b65dca45ebdc60bd2e62741b6fbbc64c11a65dbffe"
+    },
+    "souvislosti.html": {
+      "bytes": 57009,
+      "sha256": "c6fa9998c8c6d05552837123a9b06ee2342bba2b663be89c573cf35771a007d3"
+    },
+    "styles.css": {
+      "bytes": 78513,
+      "sha256": "d2f8183fc55d0fed4a9c26b65dca45ebdc60bd2e62741b6fbbc64c11a65dbffe"
+    },
+    "uzemi.html": {
+      "bytes": 28046,
+      "sha256": "57d4ea86d43a9c34eb03c25e310667003abe280243381a458219d193a1b03cd7"
+    },
+    "uzemni-plany.html": {
+      "bytes": 21294,
+      "sha256": "5013e6977919be5e14215f55444768fc76bc96c8a550014d799dc00c3fba6558"
+    },
+    "zdroje-metodika-a-omezeni.html": {
+      "bytes": 147690,
+      "sha256": "34a39b02c8e600ad7410b5227e193b43f9dc46e256cadac97cc4b710c11c6e76"
+    }
+  },
+  "geospatial_distribution": {
+    "authoritative_crs": "EPSG:5514 (preserved in authoritative upstream runs, not redistributed raw)",
+    "geometry_areas_not_recomputed": true,
+    "presentation_only_simplification": "Douglas-Peucker in display coordinates; tolerance 0.6 SVG units",
+    "web_crs": "EPSG:4326 / OGC:CRS84 (verified web GeoJSON inputs)"
+  },
+  "inventory_scope": "all distributed files except manifest.json and distribution-inventory.json itself",
+  "inventory_version": "1.0.0",
+  "license_obligations": [
+    "AGPL-3.0-only: provide corresponding editable JavaScript/CSS source (included in software-source/) and licence text",
+    "CC BY-SA 4.0 for project documentation: retain attribution, share alike for adapted documentation",
+    "CC BY 4.0 / source-specific terms for spatial and statistical data: retain provider attribution and source links",
+    "Official municipal planning documents: derived presentation extracts with source attribution; owner confirms external release wording",
+    "Optional separately supplied AI interpretation: clearly labelled, separate from deterministic analysis, pending human approval"
+  ],
+  "municipality": {
+    "code": "503444",
+    "district": "Olomouc",
+    "name": "Litovel",
+    "orp_name": "LITOVEL"
+  },
+  "publisher_authorized": false,
+  "rights_method": "component-level public-sector information rights assessment; statutory open licences retained with attribution; raw sources excluded",
+  "status": "generated",
+  "unresolved_components": [],
+  "version": "1.0.0"
+}

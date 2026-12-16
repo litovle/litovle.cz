@@ -1,0 +1,98 @@
+{
+  "analytical_fingerprint": "f64f78a7fe782aa93c198eafc970e8ba584414484d022fa7e4df88b889df635a",
+  "checks": [
+    {
+      "check_id": "composition_input_verified",
+      "detail": "checkpoint, analytical fingerprint, inventory and contract 2.1.0 verified",
+      "problem_count": 0,
+      "problems": [],
+      "status": "passed"
+    },
+    {
+      "check_id": "upstream_dependency_verification",
+      "detail": "verified upstream runs: 9; summary-only fallback domains: []",
+      "problem_count": 0,
+      "problems": [],
+      "status": "passed"
+    },
+    {
+      "check_id": "numerical_claims_consistent",
+      "detail": "2241 claims checked against validated findings and registers",
+      "problem_count": 0,
+      "problems": [],
+      "status": "passed"
+    },
+    {
+      "check_id": "unavailable_value_leakage",
+      "detail": "unusable/rejected findings excluded; withheld comparisons not published; unavailable values blank/not zero",
+      "problem_count": 0,
+      "problems": [],
+      "status": "passed"
+    },
+    {
+      "check_id": "effective_horizon_scope",
+      "detail": "annual scenario datasets, downloads and evidence clipped to effective horizon 2040",
+      "problem_count": 0,
+      "problems": [],
+      "status": "passed"
+    },
+    {
+      "check_id": "peer_migration_comparison_consistent",
+      "detail": "three-year peer migration comparison uses one shared layer for web and CSV export",
+      "problem_count": 0,
+      "problems": [],
+      "status": "passed"
+    },
+    {
+      "check_id": "geospatial_assets_valid",
+      "detail": "verified presentation layers: 26; CRS and simplification documented",
+      "problem_count": 0,
+      "problems": [],
+      "status": "passed"
+    },
+    {
+      "check_id": "links_and_assets",
+      "detail": "local links, anchors and offline asset references checked",
+      "problem_count": 0,
+      "problems": [],
+      "status": "passed"
+    },
+    {
+      "check_id": "private_metadata_isolation",
+      "detail": "no invocation paths or private execution metadata in distributed files",
+      "problem_count": 0,
+      "problems": [],
+      "status": "passed"
+    },
+    {
+      "check_id": "analytical_inputs_unchanged",
+      "detail": "published site was written outside the authoritative composition run and did not modify its files",
+      "problem_count": 0,
+      "problems": [],
+      "status": "passed"
+    }
+  ],
+  "claim_count": 2241,
+  "composition_contract_version": "2.1.0",
+  "excluded_unusable_findings": 8184,
+  "geospatial_presentation": {
+    "available": true,
+    "layers": 26,
+    "presentation_only": {
+      "constraint_layer_grouping": "Derived from verified constraint source/layer identifiers at build time; unavailable or empty categories are not offered as map layers.",
+      "crs_analytical": "EPSG:5514 (authoritative upstream geometry is preserved outside presentation)",
+      "crs_web": "EPSG:4326 / OGC:CRS84 (validated web GeoJSON inputs)",
+      "geometry_areas_not_recomputed": true,
+      "no_external_tiles_or_network": true,
+      "presentation_only_simplification": "Douglas-Peucker in display SVG coordinates; tolerance 0.6 SVG units; coordinates rounded to 0.1 SVG units",
+      "residential_layer_grouping": "Residential eligibility layers are derived from verified residential flags and usable status at build time; non-eligible areas remain only in the all-plan layer.",
+      "search_index_scope": "Offline verified territorial unit names and plan-area names/codes only; no address or parcel search index is available."
+    }
+  },
+  "publication_contract_version": "1.0.0",
+  "publisher_authorized": false,
+  "release_state": "generated",
+  "status": "passed",
+  "total_composition_findings": 20058,
+  "usable_evidence_count": 11874
+}
