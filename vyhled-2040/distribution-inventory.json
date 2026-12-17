@@ -88,6 +88,21 @@
       "transformation": "presentation-only deterministic Douglas-Peucker simplification; analytical EPSG:5514 geometry not distributed and not recalculated"
     },
     {
+      "attribution": "Český statistický úřad – API Mobilita (DojizdkovyProud, matice migrace, ukazatel POCET)",
+      "category": "derived_extract",
+      "component_id": "demography-migration-extracts",
+      "license": "ČSÚ Mobilita public API data – source terms apply; attribution required",
+      "note": "Both domestic_migration.csv and domestic_migration_coverage.csv are required together; the extracts mirror the verified upstream demography run.",
+      "paths": [
+        "data/domestic-migration-coverage.csv",
+        "data/domestic-migration.csv"
+      ],
+      "rights_decision": "derived_factual_extract_from_csu_public_api_with_attribution",
+      "rights_status": "source_terms_verification_pending_owner_release",
+      "source_reference": "upstream:demography:sources.json; claim-register.csv",
+      "transformation": "validated annual origin–destination rows and coverage statuses clipped to the publication observation scope; missing rows not zero-filled; raw API responses and caches not distributed"
+    },
+    {
       "attribution": "Municipal Development Framework; source attributions summarized",
       "category": "licence_notice",
       "component_id": "attribution-and-notices",
@@ -151,6 +166,21 @@
       "rights_status": "eligible_for_distribution",
       "source_reference": "claim-register.csv",
       "transformation": "deterministic inline SVG and HTML tables from gated analytical values; numerical table alternatives included"
+    },
+    {
+      "attribution": "Municipal Development Framework; ČSÚ – API Mobilita for migration chart data",
+      "category": "figure",
+      "component_id": "generated-demography-migration-chart",
+      "contained_in": [
+        "obyvatelstvo.html"
+      ],
+      "license": "CC-BY-SA-4.0 (project documentation); source data terms apply",
+      "note": "Chart appears only on the demography page; missing comparable data leaves a short explanation with the tables available.",
+      "paths": [],
+      "rights_decision": "generated_html_chart_from_validated_outputs_with_claims",
+      "rights_status": "source_terms_verification_pending_owner_release",
+      "source_reference": "claim-register.csv; upstream:demography:domestic_migration.csv; upstream:demography:domestic_migration_coverage.csv",
+      "transformation": "deterministic static HTML/CSS grouped horizontal bars from the same verified upstream rows as the tables; no JavaScript or external requests; exact values shown as text; direction labels and patterns distinguish arrivals and departures without relying on colour"
     }
   ],
   "composition_contract_version": "2.1.0",
@@ -199,8 +229,8 @@
   ],
   "files": {
     "ATTRIBUTION.md": {
-      "bytes": 2819,
-      "sha256": "a257017e9f899742ae22d6fd3fb65cffa8b9a3669ac61a5be6a84bd553de48be"
+      "bytes": 3082,
+      "sha256": "5d6d20d1f5ba7c5b0fd792f48b3d3fcd7dafdf0b4638997a728926028297e4dc"
     },
     "LICENSES/AGPL-3.0-only.txt": {
       "bytes": 34020,
@@ -247,12 +277,12 @@
       "sha256": "4cc5d281e9354674c8953d92e9d5c4ab1b443a04f3253316a3779603286c183a"
     },
     "assets/data/geoMap.js": {
-      "bytes": 11132697,
-      "sha256": "ab9218f13be3571e19a7a3eea8232de9d8c201ce4f732f65e63108cf172bb2b6"
+      "bytes": 11137872,
+      "sha256": "f926e154dd179af9dcef2d8e4cda44ac8fd0b302fb960c02d4f9f06576566702"
     },
     "assets/data/geoMap.json": {
-      "bytes": 11132629,
-      "sha256": "cad5d8f508d14521c6cd344e0d215a7eeb14cbef61da4cefec9f74026bef932f"
+      "bytes": 11137804,
+      "sha256": "6ed39f8e69c4b25590bc4885ade06e9a51787f27b88f9a37f15e0e39d6701b91"
     },
     "assets/data/potreba_bydleni.js": {
       "bytes": 5891,
@@ -279,8 +309,8 @@
       "sha256": "00554605cebfcdbbf2e2ffa3c1d200a71c8e17744fbaad0fdb0c15a182976e59"
     },
     "claim-register.csv": {
-      "bytes": 628752,
-      "sha256": "af52e34f00ba24cd93c8cea2d49c8109d2b723d7f7e093c3db8de10b7dd1e40b"
+      "bytes": 734693,
+      "sha256": "f547e0e2cb225fd8597d1a8f01251d4b0e6b9f859409b3d7852b0d203da7d4e3"
     },
     "data/capacity-comparison.csv": {
       "bytes": 2469,
@@ -290,9 +320,17 @@
       "bytes": 4959,
       "sha256": "7d9d6aff18a29c57635fae7cb01f0fb9d61b70d0ccf0f76df1ba7ef4953972d5"
     },
+    "data/domestic-migration-coverage.csv": {
+      "bytes": 6881,
+      "sha256": "afb1fb55d21f6abdb94827f270ced4514d714a11237ebfaa19c4f94c396d02e0"
+    },
+    "data/domestic-migration.csv": {
+      "bytes": 265824,
+      "sha256": "e1ac62694e5d62e6eee01bf39234afe82254fa4e8733a5a1eb449b5afa7cba3b"
+    },
     "data/integrated-indicators.csv": {
       "bytes": 49299,
-      "sha256": "c61735b81f0e7329e7a0f5a17e19e406dfd0db6fccff73a84060f704d35f62d0"
+      "sha256": "1d0da8339c9e2abe90ecee56ee056afa138c070b1b025c49cf233b825698207c"
     },
     "data/peer-migration-comparison.csv": {
       "bytes": 2039,
@@ -304,23 +342,23 @@
     },
     "data/scenario-series.csv": {
       "bytes": 14537001,
-      "sha256": "ae029f12a7cd6d718c6c75fecc514529a8fc6a3a6f617ed05a2fc64c541dfaa7"
+      "sha256": "1013cfd70d7ed84ee8b9a8c3b7adf3b9c12e0018d0ef90d6ee2ea6a5461e3e70"
     },
     "data/sources-public.json": {
-      "bytes": 133280,
-      "sha256": "a7ee7f3aa8246ce2ed69839828501c99566cf1baaf36768b5150d6dad5abe390"
+      "bytes": 139728,
+      "sha256": "5ab34012fc4b22b6470f849f1501be8ae566d27e5b7acd2f077f60bf76125dce"
     },
     "evidence-public.json": {
-      "bytes": 26469103,
-      "sha256": "495347f8ef626e64550d65f6528f59201bdd1dd276377b89bc9cff7decbefd7d"
+      "bytes": 28003107,
+      "sha256": "c73dc2c243a26eaf05f3d5222f6e376c3c39036cfc4d64d2c1d8150a2f7c6e81"
     },
     "finance.html": {
       "bytes": 36590,
       "sha256": "130974f91f1da43729bf1de0a0cebb398f32d06bc7473ae5828420972ee22876"
     },
     "finding-register.csv": {
-      "bytes": 3909617,
-      "sha256": "03eb892cbd3ede3c06ef41a6e50c4d5b598b25c0f76202ff1568fd53b07b9bb0"
+      "bytes": 4121968,
+      "sha256": "5730e0446c08ec3a9833e28cc589c89f83b36eedaabc0000f6721f56e038045e"
     },
     "fiskalni-scenare.html": {
       "bytes": 19450,
@@ -339,8 +377,8 @@
       "sha256": "80024e5f2d89a3f6c3f58659463b1b290f4107fe6bea25f06476160622343d52"
     },
     "obyvatelstvo.html": {
-      "bytes": 84846,
-      "sha256": "6c1281d43979fe8d09dff377062100af99d09eeb3609c650cade6589cf5d24af"
+      "bytes": 106288,
+      "sha256": "265ddad522520be751cd7a664099b1f11a73e5eea86159f652b632ac2aecbe78"
     },
     "potreba-bydleni.html": {
       "bytes": 66656,
@@ -348,7 +386,7 @@
     },
     "publication-validation.json": {
       "bytes": 3771,
-      "sha256": "0af9cf6b28dfcc569caab5326aa81f050a6eceabeaf8ccb1cee699f6c5b5070b"
+      "sha256": "d8497b18b66288d8f162a9a2e1da57cb2920136c1a558665ae7868fb52162358"
     },
     "rud.html": {
       "bytes": 15336,
@@ -363,16 +401,16 @@
       "sha256": "2e082e4ce07f79fff42862e0701c06d0abf3ca2ff50ae7bb19fc0ac57c2ed7e3"
     },
     "software-source/styles.css": {
-      "bytes": 78513,
-      "sha256": "d2f8183fc55d0fed4a9c26b65dca45ebdc60bd2e62741b6fbbc64c11a65dbffe"
+      "bytes": 81566,
+      "sha256": "26426d771d39f76152431978b137e757e3ae11b5dffffa878fbbdd8d8a87b0f8"
     },
     "souvislosti.html": {
       "bytes": 57009,
       "sha256": "c6fa9998c8c6d05552837123a9b06ee2342bba2b663be89c573cf35771a007d3"
     },
     "styles.css": {
-      "bytes": 78513,
-      "sha256": "d2f8183fc55d0fed4a9c26b65dca45ebdc60bd2e62741b6fbbc64c11a65dbffe"
+      "bytes": 81566,
+      "sha256": "26426d771d39f76152431978b137e757e3ae11b5dffffa878fbbdd8d8a87b0f8"
     },
     "uzemi.html": {
       "bytes": 28046,
@@ -383,8 +421,8 @@
       "sha256": "5013e6977919be5e14215f55444768fc76bc96c8a550014d799dc00c3fba6558"
     },
     "zdroje-metodika-a-omezeni.html": {
-      "bytes": 147690,
-      "sha256": "34a39b02c8e600ad7410b5227e193b43f9dc46e256cadac97cc4b710c11c6e76"
+      "bytes": 148052,
+      "sha256": "101b16ed9b4d0e05d96306b4ed3a5b378b42e82f4c5ad0479da1eb6760b1b912"
     }
   },
   "geospatial_distribution": {
