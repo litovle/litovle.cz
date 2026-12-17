@@ -911,3 +911,26 @@ svg.geo-svg { border: 0; background: #fbfdff; }
   .composition-publication .geo-panel dl { grid-template-columns: minmax(0, 1fr); gap: 1px; }
   .composition-publication .geo-panel dt { margin-top: 5px; font-size: .76rem; }
 }
+
+/* Demography migration chart */
+:is(.demography-publication,.composition-publication) .migration-chart{max-width:100%}
+:is(.demography-publication,.composition-publication) .migration-bar-chart{border:1px solid #d9e6f3;border-radius:16px;background:linear-gradient(180deg,#f4f9ff,#fff);padding:15px 18px;margin:14px 0}
+:is(.demography-publication,.composition-publication) .migration-chart-meta{margin:0 0 6px;font-size:.9rem;color:#26425f}
+:is(.demography-publication,.composition-publication) .migration-legend{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;padding:0;margin:6px 0 10px;font-size:.88rem}
+:is(.demography-publication,.composition-publication) .migration-legend li{display:flex;align-items:center;gap:6px}
+:is(.demography-publication,.composition-publication) .migration-swatch{display:inline-block;width:1.5rem;height:.8rem;border:1px solid #7a4b00;border-radius:2px;flex:0 0 auto}
+:is(.demography-publication,.composition-publication) .migration-swatch-arrivals,
+:is(.demography-publication,.composition-publication) .migration-bar-arrivals{background:#1b64be;border:1px solid #14508f}
+:is(.demography-publication,.composition-publication) .migration-swatch-departures,
+:is(.demography-publication,.composition-publication) .migration-bar-departures{background:repeating-linear-gradient(45deg,#7a4b00 0 3px,#fff 3px 6px);border:1px solid #7a4b00}
+:is(.demography-publication,.composition-publication) .migration-bars{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:12px}
+:is(.demography-publication,.composition-publication) .migration-bars>li{display:block;border-top:1px solid var(--line);padding-top:8px;min-width:0}
+:is(.demography-publication,.composition-publication) .migration-peer{display:block;font-size:.92rem;margin-bottom:4px;overflow-wrap:anywhere;text-align:left}
+:is(.demography-publication,.composition-publication) .migration-bar-row{display:grid;grid-template-columns:5.4rem minmax(0,1fr) 3.4rem;gap:6px 8px;align-items:center;font-size:.9rem;margin:3px 0;min-width:0}
+:is(.demography-publication,.composition-publication) .migration-series-label{color:#333}
+:is(.demography-publication,.composition-publication) .migration-track{display:block;height:1rem;border-radius:3px;background:#e3ebf4;overflow:hidden;border:1px solid #cfdae7}
+:is(.demography-publication,.composition-publication) .migration-bar{display:block;height:100%;box-sizing:border-box}
+:is(.demography-publication,.composition-publication) .migration-value{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+:is(.demography-publication,.composition-publication) .migration-chart-source{font-size:.85rem;color:var(--muted);margin:8px 0 0;overflow-wrap:anywhere}
+@media(max-width:520px){:is(.demography-publication,.composition-publication) .migration-bar-row{grid-template-columns:4.4rem minmax(0,1fr) 2.8rem;gap:4px 6px;font-size:.84rem}}
+@media print{:is(.demography-publication,.composition-publication) .migration-bar-chart{break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}}

@@ -13,7 +13,9 @@ Tento soubor shrnuje zdroje, licence a podmínky užití komponent publikace. Ú
 - **Municipal Development Framework; licence notices in LICENSES/ and THIRD-PARTY-NOTICES.md** – publication-software-assets
 - **Municipal Development Framework; obecní data podle uvedených zdrojů** – pages-czech-static
 - **Municipal Development Framework; zdroje podle vrstev a tabulek** – generated-figures-and-tables
+- **Municipal Development Framework; ČSÚ – API Mobilita for migration chart data** – generated-demography-migration-chart
 - **Odvozené datové řady z ověřených analytických běhů; zdroje v ATTRIBUTION.md a zdroji** – chart-data-extracts
+- **Český statistický úřad – API Mobilita (DojizdkovyProud, matice migrace, ukazatel POCET)** – demography-migration-extracts
 - **ČÚZK (RÚIAN/VFR/katastr), VÚV TGM, AOPK ČR, místní úřední plánovací dokumenty podle zdrojů vrstev** – geospatial-presentation-extracts
 
 ## Vyloučené komponenty
