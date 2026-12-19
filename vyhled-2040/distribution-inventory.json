@@ -36,8 +36,16 @@
         "LICENSES/AGPL-3.0-only.txt",
         "LICENSES/CC-BY-SA-4.0.txt",
         "THIRD-PARTY-NOTICES.md",
+        "assets/age-composition.js",
+        "assets/fiscal-sensitivity.js",
+        "assets/functional-expenditure.js",
+        "assets/housing-profiles.js",
         "assets/lvd.js",
         "software-source/README.md",
+        "software-source/age-composition.js",
+        "software-source/fiscal-sensitivity.js",
+        "software-source/functional-expenditure.js",
+        "software-source/housing-profiles.js",
         "software-source/lvd.js",
         "software-source/styles.css",
         "styles.css"
@@ -62,10 +70,14 @@
         "assets/data/demografie.json",
         "assets/data/finance.js",
         "assets/data/finance.json",
+        "assets/data/fiskalni_citlivosti.js",
+        "assets/data/fiskalni_citlivosti.json",
         "assets/data/potreba_bydleni.js",
         "assets/data/potreba_bydleni.json",
         "assets/data/profiles.js",
-        "assets/data/profiles.json"
+        "assets/data/profiles.json",
+        "assets/data/vekove_slozeni.js",
+        "assets/data/vekove_slozeni.json"
       ],
       "rights_decision": "verified_public_or_derived_extract_with_attribution",
       "rights_status": "eligible_for_distribution",
@@ -101,6 +113,34 @@
       "rights_status": "source_terms_verification_pending_owner_release",
       "source_reference": "upstream:demography:sources.json; claim-register.csv",
       "transformation": "validated annual origin–destination rows and coverage statuses clipped to the publication observation scope; missing rows not zero-filled; raw API responses and caches not distributed"
+    },
+    {
+      "attribution": "Municipal Development Framework; podmíněné kohortní scénáře z ověřeného demografického běhu",
+      "category": "derived_extract",
+      "component_id": "demography-age-composition-extracts",
+      "license": "project documentation CC BY-SA 4.0; underlying municipal data per source attribution",
+      "note": "CSV contains all available groups, scenarios and in-scope years; the page interactive selection is derived from the same findings.",
+      "paths": [
+        "data/vekove-slozeni.csv"
+      ],
+      "rights_decision": "derived_conditional_scenario_extract_from_validated_demography_outputs",
+      "rights_status": "eligible_for_distribution",
+      "source_reference": "upstream:demography:projection_groups.csv; claim-register.csv; evidence-public.json",
+      "transformation": "validated, horizon-clipped age group values from composition findings; sex=all used once; unavailable values blank, never zero-filled; overlapping groups not summed"
+    },
+    {
+      "attribution": "Municipal Development Framework; podmíněné fiskální citlivosti z ověřeného fiskálního běhu",
+      "category": "derived_extract",
+      "component_id": "fiscal-sensitivity-extracts",
+      "license": "project documentation CC BY-SA 4.0; underlying municipal data per source attribution",
+      "note": "CSV contains all admitted sensitivity variants for all available scenarios at the effective horizon.",
+      "paths": [
+        "data/fiskalni-citlivosti.csv"
+      ],
+      "rights_decision": "derived_conditional_sensitivity_extract_from_validated_fiscal_outputs",
+      "rights_status": "eligible_for_distribution",
+      "source_reference": "upstream:fiscal:sensitivity.csv; upstream:fiscal:effects_summary.csv; claim-register.csv; evidence-public.json",
+      "transformation": "admitted sensitivity findings at the effective composition horizon; shorter horizons aggregated from verified annual sensitivity rows with full lineage; unavailable values blank, never zero-filled"
     },
     {
       "attribution": "Municipal Development Framework; source attributions summarized",
@@ -139,6 +179,23 @@
       "rights_status": "eligible_for_distribution",
       "source_reference": "",
       "transformation": "usable findings only; rejected/unavailable values excluded; claim and finding registers retained"
+    },
+    {
+      "attribution": "Municipal Development Framework",
+      "category": "derived_extract",
+      "component_id": "other-public-files",
+      "license": "project documentation CC BY-SA 4.0; source terms",
+      "note": "",
+      "paths": [
+        "data/citlivost-potreby-bytu.csv",
+        "data/domacnosti-a-byty-scitani-2021.csv",
+        "data/potreba-bytu-podle-domacnosti.csv",
+        "data/vydaje-podle-oblasti.csv"
+      ],
+      "rights_decision": "verified_public_or_derived_extract_with_attribution",
+      "rights_status": "eligible_for_distribution",
+      "source_reference": "",
+      "transformation": ""
     },
     {
       "attribution": "Municipal Development Framework; zdroje podle vrstev a tabulek",
@@ -181,6 +238,36 @@
       "rights_status": "source_terms_verification_pending_owner_release",
       "source_reference": "claim-register.csv; upstream:demography:domestic_migration.csv; upstream:demography:domestic_migration_coverage.csv",
       "transformation": "deterministic static HTML/CSS grouped horizontal bars from the same verified upstream rows as the tables; no JavaScript or external requests; exact values shown as text; direction labels and patterns distinguish arrivals and departures without relying on colour"
+    },
+    {
+      "attribution": "Municipal Development Framework; podmíněné demografické scénáře",
+      "category": "figure",
+      "component_id": "generated-demography-age-composition-chart",
+      "contained_in": [
+        "obyvatelstvo.html"
+      ],
+      "license": "CC-BY-SA-4.0 (project documentation); AGPL-3.0-only (rendering software)",
+      "note": "The section shows overlapping groups separately and never implies an additive total; static default chart and full tables remain available without JavaScript.",
+      "paths": [],
+      "rights_decision": "generated_html_chart_from_validated_outputs_with_claims",
+      "rights_status": "eligible_for_distribution",
+      "source_reference": "claim-register.csv; data/vekove-slozeni.csv; evidence-public.json",
+      "transformation": "deterministic inline SVG line chart with exact HTML table alternative, progressive selection of available groups/scenarios/years and overlap warning; values from gated findings"
+    },
+    {
+      "attribution": "Municipal Development Framework; podmíněný model sdílených daňových příjmů",
+      "category": "figure",
+      "component_id": "generated-fiscal-sensitivity-chart",
+      "contained_in": [
+        "fiskalni-scenare.html"
+      ],
+      "license": "CC-BY-SA-4.0 (project documentation); AGPL-3.0-only (rendering software)",
+      "note": "The section separates sensitivity effects from the demographic effect versus constant population and never sums variants or different comparison bases.",
+      "paths": [],
+      "rights_decision": "generated_html_chart_from_validated_outputs_with_claims",
+      "rights_status": "eligible_for_distribution",
+      "source_reference": "claim-register.csv; data/fiskalni-citlivosti.csv; evidence-public.json",
+      "transformation": "deterministic static HTML/CSS diverging bar chart with grouped comparison bases, exact HTML table alternative and progressive scenario/variant selection; values from gated findings"
     }
   ],
   "composition_contract_version": "2.1.0",
@@ -229,8 +316,8 @@
   ],
   "files": {
     "ATTRIBUTION.md": {
-      "bytes": 3082,
-      "sha256": "5d6d20d1f5ba7c5b0fd792f48b3d3fcd7dafdf0b4638997a728926028297e4dc"
+      "bytes": 3687,
+      "sha256": "924a459d00684d041afd970fb17968da33799ece06079ab2ec76717e1fb864b8"
     },
     "LICENSES/AGPL-3.0-only.txt": {
       "bytes": 34020,
@@ -243,6 +330,10 @@
     "THIRD-PARTY-NOTICES.md": {
       "bytes": 1285,
       "sha256": "c5e8516b8059c8cb590561024aec62ac1cc23811f5a61d9198aba1ac66de20c9"
+    },
+    "assets/age-composition.js": {
+      "bytes": 17414,
+      "sha256": "93e1d83bf70d9b645d4b55849daa1ff12a3454a6c7e1881f086b7def39782a9a"
     },
     "assets/data/bydleni.js": {
       "bytes": 1465,
@@ -276,6 +367,14 @@
       "bytes": 4658,
       "sha256": "4cc5d281e9354674c8953d92e9d5c4ab1b443a04f3253316a3779603286c183a"
     },
+    "assets/data/fiskalni_citlivosti.js": {
+      "bytes": 113872,
+      "sha256": "7e4b22399d94758a26d3edd9a645113213773d4e41de68806bdee0fd47a50c98"
+    },
+    "assets/data/fiskalni_citlivosti.json": {
+      "bytes": 113791,
+      "sha256": "6def168baa41b286f96ebf2ab46aff6169525c7555ae7854395b730933afdc3d"
+    },
     "assets/data/geoMap.js": {
       "bytes": 11137872,
       "sha256": "f926e154dd179af9dcef2d8e4cda44ac8fd0b302fb960c02d4f9f06576566702"
@@ -300,17 +399,37 @@
       "bytes": 4276,
       "sha256": "b9f717be596d448676a4b9bb9da2ac6305764def7c488d0d95c7825ed11e9d4a"
     },
+    "assets/data/vekove_slozeni.js": {
+      "bytes": 85458,
+      "sha256": "4a9c9d3c2672c1e8b5d9ec1e2a9623dd9859f9d2431043a34c5026904880f5ed"
+    },
+    "assets/data/vekove_slozeni.json": {
+      "bytes": 85382,
+      "sha256": "043a33ff4b953e6641cf57bb9c860078f4da05b689096a0afc90312d6f06fc90"
+    },
+    "assets/fiscal-sensitivity.js": {
+      "bytes": 16421,
+      "sha256": "1a86d9141fa1ca9562cc9e0ae48014ac07083bb5662a9eb3184a6584ccc86b04"
+    },
+    "assets/functional-expenditure.js": {
+      "bytes": 1066,
+      "sha256": "5c4dc3e4570441cc0ced5c4acc203a3ff74bb8d8c197eb90e53d841e2b380571"
+    },
+    "assets/housing-profiles.js": {
+      "bytes": 1315,
+      "sha256": "7ead76b7c03b38f06c672b6fac403df801473f400a6df6b474f7c7d30f46e467"
+    },
     "assets/lvd.js": {
       "bytes": 119416,
       "sha256": "2e082e4ce07f79fff42862e0701c06d0abf3ca2ff50ae7bb19fc0ac57c2ed7e3"
     },
     "bydleni.html": {
-      "bytes": 46960,
-      "sha256": "00554605cebfcdbbf2e2ffa3c1d200a71c8e17744fbaad0fdb0c15a182976e59"
+      "bytes": 97646,
+      "sha256": "ecea57accc1b353f41e40fe8278f84586f0474229703eaa5e2f688710684878b"
     },
     "claim-register.csv": {
-      "bytes": 734693,
-      "sha256": "f547e0e2cb225fd8597d1a8f01251d4b0e6b9f859409b3d7852b0d203da7d4e3"
+      "bytes": 1258844,
+      "sha256": "179173f79dfafd1503b0dce10a7a56cc629b3aa01335496bc534af8ac297d957"
     },
     "data/capacity-comparison.csv": {
       "bytes": 2469,
@@ -320,6 +439,14 @@
       "bytes": 4959,
       "sha256": "7d9d6aff18a29c57635fae7cb01f0fb9d61b70d0ccf0f76df1ba7ef4953972d5"
     },
+    "data/citlivost-potreby-bytu.csv": {
+      "bytes": 6666,
+      "sha256": "dd78a770e86fa100645d51730a1d861a5696dd6d44e92385b7fc8fd79e48d01c"
+    },
+    "data/domacnosti-a-byty-scitani-2021.csv": {
+      "bytes": 44885,
+      "sha256": "f0a634c2d56d81d01bac1b255cf71cfb86e8e81a376e22cacd4b74e464c2ea49"
+    },
     "data/domestic-migration-coverage.csv": {
       "bytes": 6881,
       "sha256": "afb1fb55d21f6abdb94827f270ced4514d714a11237ebfaa19c4f94c396d02e0"
@@ -328,13 +455,21 @@
       "bytes": 265824,
       "sha256": "e1ac62694e5d62e6eee01bf39234afe82254fa4e8733a5a1eb449b5afa7cba3b"
     },
+    "data/fiskalni-citlivosti.csv": {
+      "bytes": 32204,
+      "sha256": "2f4f8f8e0605004423633d386931d6e5635240f9afa2cb47b480e277d12d59e9"
+    },
     "data/integrated-indicators.csv": {
       "bytes": 49299,
-      "sha256": "1d0da8339c9e2abe90ecee56ee056afa138c070b1b025c49cf233b825698207c"
+      "sha256": "c12ab5d6ade9bd27338d18222db9ec815ee4f5df0ed400810374bfdfb4a363ac"
     },
     "data/peer-migration-comparison.csv": {
       "bytes": 2039,
       "sha256": "9430ac6de0d92efb5147752992f0c913c853e2f09df4db037f0f6871771f949f"
+    },
+    "data/potreba-bytu-podle-domacnosti.csv": {
+      "bytes": 27435,
+      "sha256": "b0fb15e05d25302e510f2f03971050682a9966828fe7043b5fad1ccf04736b02"
     },
     "data/scenario-linkage.csv": {
       "bytes": 20068,
@@ -342,87 +477,111 @@
     },
     "data/scenario-series.csv": {
       "bytes": 14537001,
-      "sha256": "1013cfd70d7ed84ee8b9a8c3b7adf3b9c12e0018d0ef90d6ee2ea6a5461e3e70"
+      "sha256": "86299fed33c54c5d672d31e0d9d3fc62839f6bf5cdfa7da25af07f6b3ea53933"
     },
     "data/sources-public.json": {
       "bytes": 139728,
-      "sha256": "5ab34012fc4b22b6470f849f1501be8ae566d27e5b7acd2f077f60bf76125dce"
+      "sha256": "5ce0b4a3279b74f8ce859d48b0369ded313a83cdc3923d4bcbfd95dccf3d7d1a"
+    },
+    "data/vekove-slozeni.csv": {
+      "bytes": 798640,
+      "sha256": "de6e559f4b36497757b93217e3d24ffd088c21e86ddd52b2fef4ad4d79832a1e"
+    },
+    "data/vydaje-podle-oblasti.csv": {
+      "bytes": 119263,
+      "sha256": "00262a651cd57a6a2a54b6fcaa5fd54963e4366b6da02b91746e232d4b714276"
     },
     "evidence-public.json": {
-      "bytes": 28003107,
-      "sha256": "c73dc2c243a26eaf05f3d5222f6e376c3c39036cfc4d64d2c1d8150a2f7c6e81"
+      "bytes": 52122976,
+      "sha256": "c4f2ae4584cc069c88ef761683ae76f3c4d8608497e64694dfd04838305277d2"
     },
     "finance.html": {
-      "bytes": 36590,
-      "sha256": "130974f91f1da43729bf1de0a0cebb398f32d06bc7473ae5828420972ee22876"
+      "bytes": 328784,
+      "sha256": "58d255e885dc18b343b6e56bc471772756f6b8f7d12f61a4d91af8b56e82b3d3"
     },
     "finding-register.csv": {
-      "bytes": 4121968,
-      "sha256": "5730e0446c08ec3a9833e28cc589c89f83b36eedaabc0000f6721f56e038045e"
+      "bytes": 9127686,
+      "sha256": "f2182be74d155691c29bd8dd6fd658cf92de3bb4a961a2fc1e8cd28f738900cf"
     },
     "fiskalni-scenare.html": {
-      "bytes": 19450,
-      "sha256": "c8f6b9ebeff8ed397baf5c0dbce93424c31fe798a62fc32ef76f906a3579991b"
+      "bytes": 70626,
+      "sha256": "4c6f6fe683992bd873a37d5a7c126e46ee2701c4ce1ad096fbbd93bfb439a97d"
     },
     "index.html": {
-      "bytes": 46409,
-      "sha256": "ea79528ec09ea9409099ad7f93ff757c584ec6e696fb70979b839e849d2296e7"
+      "bytes": 47209,
+      "sha256": "3a22f4fe824e867a91f58b88195e0aa72c52f9caa3f13d414da09de426e7aa60"
     },
     "kapacita.html": {
-      "bytes": 45314,
-      "sha256": "1114e996654c5059e889c9d5402666f16390453ce69d93b2b2e58e540030b679"
+      "bytes": 42567,
+      "sha256": "9a10bf7ea2e4ced0be766e46cbe31ecaa8598803bff248785b9601b50b2965b2"
     },
     "mapy.html": {
-      "bytes": 493644,
-      "sha256": "80024e5f2d89a3f6c3f58659463b1b290f4107fe6bea25f06476160622343d52"
+      "bytes": 475834,
+      "sha256": "10910c1115245a96bbcf5149689173337bfffd67fad32262ee0045e5e49a3936"
     },
     "obyvatelstvo.html": {
-      "bytes": 106288,
-      "sha256": "265ddad522520be751cd7a664099b1f11a73e5eea86159f652b632ac2aecbe78"
+      "bytes": 305778,
+      "sha256": "10abceb5feb3bc2cb1fa9e68c563c35efa010dafec4efa365bc31688d7bbf7eb"
     },
     "potreba-bydleni.html": {
-      "bytes": 66656,
-      "sha256": "78a34c4ccaf8dd58b6bddfab7c5bae292bd224001b9e23623d2a9e7d76da764a"
+      "bytes": 117108,
+      "sha256": "8bf6ad65f4cc5466d297017abfedb79ef504f1910f412d7a1f9aa5180e5f311b"
     },
     "publication-validation.json": {
-      "bytes": 3771,
-      "sha256": "d8497b18b66288d8f162a9a2e1da57cb2920136c1a558665ae7868fb52162358"
+      "bytes": 4702,
+      "sha256": "8af7744c87f1f7e0ecced43f4747c903d717494ae14fe3add1a03c28c0f6fa7a"
     },
     "rud.html": {
-      "bytes": 15336,
-      "sha256": "00b0abb6f7f3fef6aa8b01392d3be1916bdfb8433195c79ff8216fcc5cf1e138"
+      "bytes": 13932,
+      "sha256": "ff765d92323a40b5eb51bd89a1768293851a5adfb22692190076f3d92f96967e"
     },
     "software-source/README.md": {
       "bytes": 162,
       "sha256": "2c373636e09e488d6532c68e2b1371cec5f41725bf88be2d7d46eba9b8c01ee9"
+    },
+    "software-source/age-composition.js": {
+      "bytes": 17414,
+      "sha256": "93e1d83bf70d9b645d4b55849daa1ff12a3454a6c7e1881f086b7def39782a9a"
+    },
+    "software-source/fiscal-sensitivity.js": {
+      "bytes": 16421,
+      "sha256": "1a86d9141fa1ca9562cc9e0ae48014ac07083bb5662a9eb3184a6584ccc86b04"
+    },
+    "software-source/functional-expenditure.js": {
+      "bytes": 1066,
+      "sha256": "5c4dc3e4570441cc0ced5c4acc203a3ff74bb8d8c197eb90e53d841e2b380571"
+    },
+    "software-source/housing-profiles.js": {
+      "bytes": 1315,
+      "sha256": "7ead76b7c03b38f06c672b6fac403df801473f400a6df6b474f7c7d30f46e467"
     },
     "software-source/lvd.js": {
       "bytes": 119416,
       "sha256": "2e082e4ce07f79fff42862e0701c06d0abf3ca2ff50ae7bb19fc0ac57c2ed7e3"
     },
     "software-source/styles.css": {
-      "bytes": 81566,
-      "sha256": "26426d771d39f76152431978b137e757e3ae11b5dffffa878fbbdd8d8a87b0f8"
+      "bytes": 104582,
+      "sha256": "403dc8756e05e9e74bfbb30c455942d43eb598a9607b1bce087f89b291438fc8"
     },
     "souvislosti.html": {
-      "bytes": 57009,
-      "sha256": "c6fa9998c8c6d05552837123a9b06ee2342bba2b663be89c573cf35771a007d3"
+      "bytes": 55229,
+      "sha256": "da0a457999c94e1723e63fa05583e035862ccbf63e303ed37e4bbb6e9f1e66dd"
     },
     "styles.css": {
-      "bytes": 81566,
-      "sha256": "26426d771d39f76152431978b137e757e3ae11b5dffffa878fbbdd8d8a87b0f8"
+      "bytes": 104582,
+      "sha256": "403dc8756e05e9e74bfbb30c455942d43eb598a9607b1bce087f89b291438fc8"
     },
     "uzemi.html": {
-      "bytes": 28046,
-      "sha256": "57d4ea86d43a9c34eb03c25e310667003abe280243381a458219d193a1b03cd7"
+      "bytes": 21314,
+      "sha256": "b45be6ca2e052af0e0b8d96da61225129e241ab02001a5d7127db8aa1a61ff1e"
     },
     "uzemni-plany.html": {
-      "bytes": 21294,
-      "sha256": "5013e6977919be5e14215f55444768fc76bc96c8a550014d799dc00c3fba6558"
+      "bytes": 17402,
+      "sha256": "ed589f903723f2ef3c1264812f3af8d7744afef3abc9c53e823a324ab657eca3"
     },
     "zdroje-metodika-a-omezeni.html": {
-      "bytes": 148052,
-      "sha256": "101b16ed9b4d0e05d96306b4ed3a5b378b42e82f4c5ad0479da1eb6760b1b912"
+      "bytes": 139305,
+      "sha256": "3d7a5023c6666987af14709c6cfa90478936aa78ea26a74362a3de75c369e765"
     }
   },
   "geospatial_distribution": {

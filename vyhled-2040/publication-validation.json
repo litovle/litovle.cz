@@ -1,5 +1,5 @@
 {
-  "analytical_fingerprint": "31ba6ad9a98ae977e05eccc22a1b8a2f1ea44ccf899830dbfe827d169f018187",
+  "analytical_fingerprint": "80a8877d2725b499964233514ce0d132da465a1acfed38e41275c2e100c74a57",
   "checks": [
     {
       "check_id": "composition_input_verified",
@@ -17,7 +17,28 @@
     },
     {
       "check_id": "numerical_claims_consistent",
-      "detail": "2302 claims checked against validated findings and registers",
+      "detail": "4333 claims checked against validated findings and registers",
+      "problem_count": 0,
+      "problems": [],
+      "status": "passed"
+    },
+    {
+      "check_id": "reader_text_editorial",
+      "detail": "reader pages show no internal identifiers or working terms, no repeated general statements, at most one caveat box per section and rounded numbers in prose (exact values remain in tables, tooltips, CSV and registers)",
+      "problem_count": 0,
+      "problems": [],
+      "status": "passed"
+    },
+    {
+      "check_id": "age_composition_provenance",
+      "detail": "age composition findings resolve verified demography source records, rows, input findings and register references",
+      "problem_count": 0,
+      "problems": [],
+      "status": "passed"
+    },
+    {
+      "check_id": "fiscal_sensitivity_provenance",
+      "detail": "fiscal sensitivity findings preserve comparison basis, unit, price basis, effective horizon, CSV values, annual aggregation and source lineage",
       "problem_count": 0,
       "problems": [],
       "status": "passed"
@@ -72,7 +93,7 @@
       "status": "passed"
     }
   ],
-  "claim_count": 2302,
+  "claim_count": 4333,
   "composition_contract_version": "2.1.0",
   "excluded_unusable_findings": 8226,
   "geospatial_presentation": {
@@ -93,6 +114,6 @@
   "publisher_authorized": false,
   "release_state": "generated",
   "status": "passed",
-  "total_composition_findings": 21262,
-  "usable_evidence_count": 13036
+  "total_composition_findings": 28451,
+  "usable_evidence_count": 20225
 }

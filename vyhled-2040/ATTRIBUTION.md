@@ -10,8 +10,13 @@ Tento soubor shrnuje zdroje, licence a podmínky užití komponent publikace. Ú
 ## Data, odvozené výstupy a mapové vrstvy
 
 - **Konsolidované ověřené důkazy a odvozené registry; zdroje v data/sources-public.json** – evidence-and-registers
+- **Municipal Development Framework** – other-public-files
 - **Municipal Development Framework; licence notices in LICENSES/ and THIRD-PARTY-NOTICES.md** – publication-software-assets
 - **Municipal Development Framework; obecní data podle uvedených zdrojů** – pages-czech-static
+- **Municipal Development Framework; podmíněné demografické scénáře** – generated-demography-age-composition-chart
+- **Municipal Development Framework; podmíněné fiskální citlivosti z ověřeného fiskálního běhu** – fiscal-sensitivity-extracts
+- **Municipal Development Framework; podmíněné kohortní scénáře z ověřeného demografického běhu** – demography-age-composition-extracts
+- **Municipal Development Framework; podmíněný model sdílených daňových příjmů** – generated-fiscal-sensitivity-chart
 - **Municipal Development Framework; zdroje podle vrstev a tabulek** – generated-figures-and-tables
 - **Municipal Development Framework; ČSÚ – API Mobilita for migration chart data** – generated-demography-migration-chart
 - **Odvozené datové řady z ověřených analytických běhů; zdroje v ATTRIBUTION.md a zdroji** – chart-data-extracts

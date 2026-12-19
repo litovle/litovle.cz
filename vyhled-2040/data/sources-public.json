@@ -22,22 +22,22 @@
       ],
       "resolution": "selected_dependency_analytical_run"
     },
-    "finance:59818f320a106b35a003d8481ca2be43e948f46e6a89aa99f6598f15ccca660b": {
-      "analytical_files_sha256": "8e864c1962bc471d004fe62485a54053295cacffa13464ab62729d7b758d17b7",
-      "analytical_fingerprint": "59818f320a106b35a003d8481ca2be43e948f46e6a89aa99f6598f15ccca660b",
+    "finance:6d9a878197754838daea19a35dd47a0742acd2f94156641b31f6efcb43a2794a": {
+      "analytical_files_sha256": "9cff84c06d62cb6e641fc4c890653af4e48d54f7aed9bdec56f493faa0335337",
+      "analytical_fingerprint": "6d9a878197754838daea19a35dd47a0742acd2f94156641b31f6efcb43a2794a",
       "domain": "finance",
-      "id": "finance:59818f320a106b35a003d8481ca2be43e948f46e6a89aa99f6598f15ccca660b",
+      "id": "finance:6d9a878197754838daea19a35dd47a0742acd2f94156641b31f6efcb43a2794a",
       "object_type": "dependency_reference",
       "referenced_by": [
         "fiscal"
       ],
       "resolution": "selected_dependency_analytical_run"
     },
-    "housing-demand:93c267f547543d9c9d050f8cb0121fc836f7cf9bd10365e94f9db086974f4962": {
-      "analytical_files_sha256": "40a86d055bf53d969778697c8ce7f2c9899845c876f54080add698dc86058510",
-      "analytical_fingerprint": "93c267f547543d9c9d050f8cb0121fc836f7cf9bd10365e94f9db086974f4962",
+    "housing-demand:7d7f006fc778d4c0b07804c94929beb8ebb1fa389ecc212efb4c89808889dbfb": {
+      "analytical_files_sha256": "f61477aa3adc337412d9d4ff7104077f5e2b96561891f3a9c5cd1226bfcb17a5",
+      "analytical_fingerprint": "7d7f006fc778d4c0b07804c94929beb8ebb1fa389ecc212efb4c89808889dbfb",
       "domain": "housing-demand",
-      "id": "housing-demand:93c267f547543d9c9d050f8cb0121fc836f7cf9bd10365e94f9db086974f4962",
+      "id": "housing-demand:7d7f006fc778d4c0b07804c94929beb8ebb1fa389ecc212efb4c89808889dbfb",
       "object_type": "dependency_reference",
       "referenced_by": [
         "spatial-capacity"
