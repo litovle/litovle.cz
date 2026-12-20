@@ -33,3 +33,7 @@ Tento soubor shrnuje zdroje, licence a podmínky užití komponent publikace. Ú
 - `private_review_records_and_internal_diagnostics` – not distributed; the website contains reader-facing verification and summarized diagnostics (stav práv: excluded_private_review)
 - `personal_or_ownership_information` – not distributed; no personal ownership records are included in the publication scope (stav práv: excluded_personal_data)
 - `restricted_or_unavailable_spatial_sources` – forest_protection_zone and infrastructure_national are unavailable/restricted in the verified run and are not represented as zero (stav práv: excluded_unresolved_or_unavailable_source)
+
+## Schválení vydání
+
+Vydání schválil(a) Honza Kašík dne 2026-12-20; odpovědný vydavatel: Honza Kašík; opravy a připomínky: https://github.com/honza-kasik/litovle.cz/issues; zdrojový kód: https://github.com/honza-kasik/municipal-development-framework.

@@ -1298,7 +1298,20 @@
     this.mobileQuery = window.matchMedia ? window.matchMedia("(max-width: 959px)") : null;
     this.build();
     this.updateView();
+    this.selectFromLocation();
   }
+
+  // Select a plan area named in the page address (mapy.html?plocha=CODE), so
+  // other pages can link to one area on the map.
+  GeoMap.prototype.selectFromLocation = function () {
+    var code = null;
+    try { code = new URLSearchParams(window.location.search).get("plocha"); } catch (err) { code = null; }
+    if (!code) return;
+    var entry = (this.data.search_index || []).filter(function (item) {
+      return String(item.code) === code;
+    })[0];
+    if (entry) this.selectSearchResult(entry, null);
+  };
 
   GeoMap.prototype.el = function (tag, attrs, parent, svg) {
     return el(tag, attrs, parent, svg);

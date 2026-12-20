@@ -1,0 +1,79 @@
+record_type,municipality_part_code,municipality_part_name,building_type,building_count,dwelling_count_sum,dwelling_count_missing_count,reference_date,status,evidence_ids
+municipality_part,413674,Litovel,all,1722,3507,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-413674-all-BUILDING_COUNT;spatial:SPATIAL-BUILDING-municipality_part-413674-all-DWELLING_COUNT_SUM
+municipality_part,413674,Litovel,family,1081,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-413674-family-BUILDING_COUNT
+municipality_part,413674,Litovel,apartment,131,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-413674-apartment-BUILDING_COUNT
+municipality_part,413674,Litovel,residential_other,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-413674-residential_other-BUILDING_COUNT
+municipality_part,413674,Litovel,non_residential,504,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-413674-non_residential-BUILDING_COUNT
+municipality_part,413674,Litovel,unknown_use,6,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-413674-unknown_use-BUILDING_COUNT
+municipality_part,37176,Nasobůrky,all,170,213,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37176-all-BUILDING_COUNT;spatial:SPATIAL-BUILDING-municipality_part-37176-all-DWELLING_COUNT_SUM
+municipality_part,37176,Nasobůrky,family,157,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37176-family-BUILDING_COUNT
+municipality_part,37176,Nasobůrky,apartment,1,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37176-apartment-BUILDING_COUNT
+municipality_part,37176,Nasobůrky,residential_other,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37176-residential_other-BUILDING_COUNT
+municipality_part,37176,Nasobůrky,non_residential,12,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37176-non_residential-BUILDING_COUNT
+municipality_part,37176,Nasobůrky,unknown_use,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37176-unknown_use-BUILDING_COUNT
+municipality_part,174343,Unčovice,all,147,180,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174343-all-BUILDING_COUNT;spatial:SPATIAL-BUILDING-municipality_part-174343-all-DWELLING_COUNT_SUM
+municipality_part,174343,Unčovice,family,130,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174343-family-BUILDING_COUNT
+municipality_part,174343,Unčovice,apartment,3,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174343-apartment-BUILDING_COUNT
+municipality_part,174343,Unčovice,residential_other,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174343-residential_other-BUILDING_COUNT
+municipality_part,174343,Unčovice,non_residential,14,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174343-non_residential-BUILDING_COUNT
+municipality_part,174343,Unčovice,unknown_use,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174343-unknown_use-BUILDING_COUNT
+municipality_part,37168,Myslechovice,all,143,166,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37168-all-BUILDING_COUNT;spatial:SPATIAL-BUILDING-municipality_part-37168-all-DWELLING_COUNT_SUM
+municipality_part,37168,Myslechovice,family,133,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37168-family-BUILDING_COUNT
+municipality_part,37168,Myslechovice,apartment,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37168-apartment-BUILDING_COUNT
+municipality_part,37168,Myslechovice,residential_other,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37168-residential_other-BUILDING_COUNT
+municipality_part,37168,Myslechovice,non_residential,10,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37168-non_residential-BUILDING_COUNT
+municipality_part,37168,Myslechovice,unknown_use,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37168-unknown_use-BUILDING_COUNT
+municipality_part,21059,Tři Dvory,all,108,125,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-21059-all-BUILDING_COUNT;spatial:SPATIAL-BUILDING-municipality_part-21059-all-DWELLING_COUNT_SUM
+municipality_part,21059,Tři Dvory,family,101,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-21059-family-BUILDING_COUNT
+municipality_part,21059,Tři Dvory,apartment,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-21059-apartment-BUILDING_COUNT
+municipality_part,21059,Tři Dvory,residential_other,1,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-21059-residential_other-BUILDING_COUNT
+municipality_part,21059,Tři Dvory,non_residential,6,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-21059-non_residential-BUILDING_COUNT
+municipality_part,21059,Tři Dvory,unknown_use,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-21059-unknown_use-BUILDING_COUNT
+municipality_part,37184,Nová Ves,all,86,110,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37184-all-BUILDING_COUNT;spatial:SPATIAL-BUILDING-municipality_part-37184-all-DWELLING_COUNT_SUM
+municipality_part,37184,Nová Ves,family,85,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37184-family-BUILDING_COUNT
+municipality_part,37184,Nová Ves,apartment,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37184-apartment-BUILDING_COUNT
+municipality_part,37184,Nová Ves,residential_other,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37184-residential_other-BUILDING_COUNT
+municipality_part,37184,Nová Ves,non_residential,1,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37184-non_residential-BUILDING_COUNT
+municipality_part,37184,Nová Ves,unknown_use,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37184-unknown_use-BUILDING_COUNT
+municipality_part,37150,Chudobín,all,92,104,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37150-all-BUILDING_COUNT;spatial:SPATIAL-BUILDING-municipality_part-37150-all-DWELLING_COUNT_SUM
+municipality_part,37150,Chudobín,family,85,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37150-family-BUILDING_COUNT
+municipality_part,37150,Chudobín,apartment,1,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37150-apartment-BUILDING_COUNT
+municipality_part,37150,Chudobín,residential_other,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37150-residential_other-BUILDING_COUNT
+municipality_part,37150,Chudobín,non_residential,6,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37150-non_residential-BUILDING_COUNT
+municipality_part,37150,Chudobín,unknown_use,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37150-unknown_use-BUILDING_COUNT
+municipality_part,174335,Rozvadovice,all,79,95,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174335-all-BUILDING_COUNT;spatial:SPATIAL-BUILDING-municipality_part-174335-all-DWELLING_COUNT_SUM
+municipality_part,174335,Rozvadovice,family,76,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174335-family-BUILDING_COUNT
+municipality_part,174335,Rozvadovice,apartment,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174335-apartment-BUILDING_COUNT
+municipality_part,174335,Rozvadovice,residential_other,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174335-residential_other-BUILDING_COUNT
+municipality_part,174335,Rozvadovice,non_residential,3,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174335-non_residential-BUILDING_COUNT
+municipality_part,174335,Rozvadovice,unknown_use,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174335-unknown_use-BUILDING_COUNT
+municipality_part,174327,Březové,all,77,92,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174327-all-BUILDING_COUNT;spatial:SPATIAL-BUILDING-municipality_part-174327-all-DWELLING_COUNT_SUM
+municipality_part,174327,Březové,family,72,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174327-family-BUILDING_COUNT
+municipality_part,174327,Březové,apartment,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174327-apartment-BUILDING_COUNT
+municipality_part,174327,Březové,residential_other,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174327-residential_other-BUILDING_COUNT
+municipality_part,174327,Březové,non_residential,5,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174327-non_residential-BUILDING_COUNT
+municipality_part,174327,Březové,unknown_use,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-174327-unknown_use-BUILDING_COUNT
+municipality_part,146145,Savín,all,82,78,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-146145-all-BUILDING_COUNT;spatial:SPATIAL-BUILDING-municipality_part-146145-all-DWELLING_COUNT_SUM
+municipality_part,146145,Savín,family,61,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-146145-family-BUILDING_COUNT
+municipality_part,146145,Savín,apartment,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-146145-apartment-BUILDING_COUNT
+municipality_part,146145,Savín,residential_other,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-146145-residential_other-BUILDING_COUNT
+municipality_part,146145,Savín,non_residential,21,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-146145-non_residential-BUILDING_COUNT
+municipality_part,146145,Savín,unknown_use,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-146145-unknown_use-BUILDING_COUNT
+municipality_part,37192,Víska,all,45,46,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37192-all-BUILDING_COUNT;spatial:SPATIAL-BUILDING-municipality_part-37192-all-DWELLING_COUNT_SUM
+municipality_part,37192,Víska,family,36,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37192-family-BUILDING_COUNT
+municipality_part,37192,Víska,apartment,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37192-apartment-BUILDING_COUNT
+municipality_part,37192,Víska,residential_other,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37192-residential_other-BUILDING_COUNT
+municipality_part,37192,Víska,non_residential,9,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37192-non_residential-BUILDING_COUNT
+municipality_part,37192,Víska,unknown_use,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-37192-unknown_use-BUILDING_COUNT
+unassigned_buildings,,Bez uvedené části obce,all,1052,1,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-municipality-all-BUILDING_COUNT;spatial:SPATIAL-BUILDING-municipality_part-municipality-all-DWELLING_COUNT_SUM
+unassigned_buildings,,Bez uvedené části obce,family,1,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-municipality-family-BUILDING_COUNT
+unassigned_buildings,,Bez uvedené části obce,apartment,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-municipality-apartment-BUILDING_COUNT
+unassigned_buildings,,Bez uvedené části obce,residential_other,1,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-municipality-residential_other-BUILDING_COUNT
+unassigned_buildings,,Bez uvedené části obce,non_residential,1050,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-municipality-non_residential-BUILDING_COUNT
+unassigned_buildings,,Bez uvedené části obce,unknown_use,0,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality_part-municipality-unknown_use-BUILDING_COUNT
+municipality,,Obec celkem,all,3803,4717,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality-municipality-all-BUILDING_COUNT;spatial:SPATIAL-BUILDING-municipality-municipality-all-DWELLING_COUNT_SUM
+municipality,,Obec celkem,family,2018,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality-municipality-family-BUILDING_COUNT
+municipality,,Obec celkem,apartment,136,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality-municipality-apartment-BUILDING_COUNT
+municipality,,Obec celkem,residential_other,2,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality-municipality-residential_other-BUILDING_COUNT
+municipality,,Obec celkem,non_residential,1641,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality-municipality-non_residential-BUILDING_COUNT
+municipality,,Obec celkem,unknown_use,6,,,2026-10-31,validated_with_limitations,spatial:SPATIAL-BUILDING-municipality-municipality-unknown_use-BUILDING_COUNT

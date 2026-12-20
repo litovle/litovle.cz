@@ -22,7 +22,7 @@
         "zdroje-metodika-a-omezeni.html"
       ],
       "rights_decision": "original_generated_documentation_project_license",
-      "rights_status": "eligible_for_distribution",
+      "rights_status": "cleared_owner_approved_release",
       "source_reference": "",
       "transformation": "generated from verified analytical outputs with gated values"
     },
@@ -37,12 +37,14 @@
         "LICENSES/CC-BY-SA-4.0.txt",
         "THIRD-PARTY-NOTICES.md",
         "assets/age-composition.js",
+        "assets/capacity-areas.js",
         "assets/fiscal-sensitivity.js",
         "assets/functional-expenditure.js",
         "assets/housing-profiles.js",
         "assets/lvd.js",
         "software-source/README.md",
         "software-source/age-composition.js",
+        "software-source/capacity-areas.js",
         "software-source/fiscal-sensitivity.js",
         "software-source/functional-expenditure.js",
         "software-source/housing-profiles.js",
@@ -51,7 +53,7 @@
         "styles.css"
       ],
       "rights_decision": "agpl_software_with_corresponding_source_and_notices",
-      "rights_status": "eligible_for_distribution",
+      "rights_status": "cleared_owner_approved_release",
       "source_reference": "",
       "transformation": "editable JavaScript/CSS source is included in software-source/"
     },
@@ -80,7 +82,7 @@
         "assets/data/vekove_slozeni.json"
       ],
       "rights_decision": "verified_public_or_derived_extract_with_attribution",
-      "rights_status": "eligible_for_distribution",
+      "rights_status": "cleared_owner_approved_release",
       "source_reference": "",
       "transformation": "gated public series; no unavailable/rejected values as zero; no raw source archive"
     },
@@ -95,7 +97,7 @@
         "assets/data/geoMap.json"
       ],
       "rights_decision": "derived_presentation_extract_of_verified_public_sources_with_attribution",
-      "rights_status": "eligible_for_distribution",
+      "rights_status": "cleared_owner_approved_release",
       "source_reference": "",
       "transformation": "presentation-only deterministic Douglas-Peucker simplification; analytical EPSG:5514 geometry not distributed and not recalculated"
     },
@@ -110,7 +112,7 @@
         "data/domestic-migration.csv"
       ],
       "rights_decision": "derived_factual_extract_from_csu_public_api_with_attribution",
-      "rights_status": "source_terms_verification_pending_owner_release",
+      "rights_status": "cleared_owner_approved_release",
       "source_reference": "upstream:demography:sources.json; claim-register.csv",
       "transformation": "validated annual origin–destination rows and coverage statuses clipped to the publication observation scope; missing rows not zero-filled; raw API responses and caches not distributed"
     },
@@ -124,7 +126,7 @@
         "data/vekove-slozeni.csv"
       ],
       "rights_decision": "derived_conditional_scenario_extract_from_validated_demography_outputs",
-      "rights_status": "eligible_for_distribution",
+      "rights_status": "cleared_owner_approved_release",
       "source_reference": "upstream:demography:projection_groups.csv; claim-register.csv; evidence-public.json",
       "transformation": "validated, horizon-clipped age group values from composition findings; sex=all used once; unavailable values blank, never zero-filled; overlapping groups not summed"
     },
@@ -138,7 +140,7 @@
         "data/fiskalni-citlivosti.csv"
       ],
       "rights_decision": "derived_conditional_sensitivity_extract_from_validated_fiscal_outputs",
-      "rights_status": "eligible_for_distribution",
+      "rights_status": "cleared_owner_approved_release",
       "source_reference": "upstream:fiscal:sensitivity.csv; upstream:fiscal:effects_summary.csv; claim-register.csv; evidence-public.json",
       "transformation": "admitted sensitivity findings at the effective composition horizon; shorter horizons aggregated from verified annual sensitivity rows with full lineage; unavailable values blank, never zero-filled"
     },
@@ -152,7 +154,7 @@
         "ATTRIBUTION.md"
       ],
       "rights_decision": "verified_public_or_derived_extract_with_attribution",
-      "rights_status": "eligible_for_distribution",
+      "rights_status": "cleared_owner_approved_release",
       "source_reference": "",
       "transformation": ""
     },
@@ -176,7 +178,7 @@
         "publication-validation.json"
       ],
       "rights_decision": "verified_public_or_derived_extract_with_attribution",
-      "rights_status": "eligible_for_distribution",
+      "rights_status": "cleared_owner_approved_release",
       "source_reference": "",
       "transformation": "usable findings only; rejected/unavailable values excluded; claim and finding registers retained"
     },
@@ -187,13 +189,15 @@
       "license": "project documentation CC BY-SA 4.0; source terms",
       "note": "",
       "paths": [
+        "data/budovy-a-byty-podle-casti-obce.csv",
         "data/citlivost-potreby-bytu.csv",
         "data/domacnosti-a-byty-scitani-2021.csv",
+        "data/kapacita-plochy.csv",
         "data/potreba-bytu-podle-domacnosti.csv",
         "data/vydaje-podle-oblasti.csv"
       ],
       "rights_decision": "verified_public_or_derived_extract_with_attribution",
-      "rights_status": "eligible_for_distribution",
+      "rights_status": "cleared_owner_approved_release",
       "source_reference": "",
       "transformation": ""
     },
@@ -220,7 +224,7 @@
       "note": "Figures and tables are embedded in the Czech HTML pages; no external chart service is used.",
       "paths": [],
       "rights_decision": "original_generated_visualisation_from_validated_outputs",
-      "rights_status": "eligible_for_distribution",
+      "rights_status": "cleared_owner_approved_release",
       "source_reference": "claim-register.csv",
       "transformation": "deterministic inline SVG and HTML tables from gated analytical values; numerical table alternatives included"
     },
@@ -235,7 +239,7 @@
       "note": "Chart appears only on the demography page; missing comparable data leaves a short explanation with the tables available.",
       "paths": [],
       "rights_decision": "generated_html_chart_from_validated_outputs_with_claims",
-      "rights_status": "source_terms_verification_pending_owner_release",
+      "rights_status": "cleared_owner_approved_release",
       "source_reference": "claim-register.csv; upstream:demography:domestic_migration.csv; upstream:demography:domestic_migration_coverage.csv",
       "transformation": "deterministic static HTML/CSS grouped horizontal bars from the same verified upstream rows as the tables; no JavaScript or external requests; exact values shown as text; direction labels and patterns distinguish arrivals and departures without relying on colour"
     },
@@ -250,7 +254,7 @@
       "note": "The section shows overlapping groups separately and never implies an additive total; static default chart and full tables remain available without JavaScript.",
       "paths": [],
       "rights_decision": "generated_html_chart_from_validated_outputs_with_claims",
-      "rights_status": "eligible_for_distribution",
+      "rights_status": "cleared_owner_approved_release",
       "source_reference": "claim-register.csv; data/vekove-slozeni.csv; evidence-public.json",
       "transformation": "deterministic inline SVG line chart with exact HTML table alternative, progressive selection of available groups/scenarios/years and overlap warning; values from gated findings"
     },
@@ -265,7 +269,7 @@
       "note": "The section separates sensitivity effects from the demographic effect versus constant population and never sums variants or different comparison bases.",
       "paths": [],
       "rights_decision": "generated_html_chart_from_validated_outputs_with_claims",
-      "rights_status": "eligible_for_distribution",
+      "rights_status": "cleared_owner_approved_release",
       "source_reference": "claim-register.csv; data/fiskalni-citlivosti.csv; evidence-public.json",
       "transformation": "deterministic static HTML/CSS diverging bar chart with grouped comparison bases, exact HTML table alternative and progressive scenario/variant selection; values from gated findings"
     }
@@ -316,8 +320,8 @@
   ],
   "files": {
     "ATTRIBUTION.md": {
-      "bytes": 3687,
-      "sha256": "924a459d00684d041afd970fb17968da33799ece06079ab2ec76717e1fb864b8"
+      "bytes": 3956,
+      "sha256": "c10b283082c34f77527e8b4a4045c1395929da3fb1d46d989c26f4c380cfad2d"
     },
     "LICENSES/AGPL-3.0-only.txt": {
       "bytes": 34020,
@@ -334,6 +338,10 @@
     "assets/age-composition.js": {
       "bytes": 17414,
       "sha256": "93e1d83bf70d9b645d4b55849daa1ff12a3454a6c7e1881f086b7def39782a9a"
+    },
+    "assets/capacity-areas.js": {
+      "bytes": 5355,
+      "sha256": "c428593571f694f9996dadf4cff92eb85c5a0a0c238b84d81e8fa78b401343ef"
     },
     "assets/data/bydleni.js": {
       "bytes": 1465,
@@ -420,16 +428,20 @@
       "sha256": "7ead76b7c03b38f06c672b6fac403df801473f400a6df6b474f7c7d30f46e467"
     },
     "assets/lvd.js": {
-      "bytes": 119416,
-      "sha256": "2e082e4ce07f79fff42862e0701c06d0abf3ca2ff50ae7bb19fc0ac57c2ed7e3"
+      "bytes": 119963,
+      "sha256": "215916f7fe19c37e4424b23c75e9ef18c37a5d338d3ab769c18c3d83c784a2eb"
     },
     "bydleni.html": {
-      "bytes": 97646,
-      "sha256": "ecea57accc1b353f41e40fe8278f84586f0474229703eaa5e2f688710684878b"
+      "bytes": 98007,
+      "sha256": "981823758c9a1abcf10cd051a63976eee61cea1cf1ad2b73eb9c8d9ec9442ba3"
     },
     "claim-register.csv": {
-      "bytes": 1258844,
-      "sha256": "179173f79dfafd1503b0dce10a7a56cc629b3aa01335496bc534af8ac297d957"
+      "bytes": 1406670,
+      "sha256": "c501e2d4b2f1216ddb8d05fb56b2934722ac7c0306d5291116a68dfd2a051246"
+    },
+    "data/budovy-a-byty-podle-casti-obce.csv": {
+      "bytes": 14099,
+      "sha256": "fc37420b143d609ef0100947dc041ab2bdb171838266bf2f73d57a5b5a670927"
     },
     "data/capacity-comparison.csv": {
       "bytes": 2469,
@@ -461,7 +473,11 @@
     },
     "data/integrated-indicators.csv": {
       "bytes": 49299,
-      "sha256": "c12ab5d6ade9bd27338d18222db9ec815ee4f5df0ed400810374bfdfb4a363ac"
+      "sha256": "cad23b87c3f912971cebc9a2e95e7d50210ab9ebc66add3aad1a9217a45c1c9f"
+    },
+    "data/kapacita-plochy.csv": {
+      "bytes": 262261,
+      "sha256": "143bb934c1b2c58a0e28b8d70ace7d1280afffd18af6c47101ab5608e49c0253"
     },
     "data/peer-migration-comparison.csv": {
       "bytes": 2039,
@@ -492,48 +508,48 @@
       "sha256": "00262a651cd57a6a2a54b6fcaa5fd54963e4366b6da02b91746e232d4b714276"
     },
     "evidence-public.json": {
-      "bytes": 52122976,
-      "sha256": "c4f2ae4584cc069c88ef761683ae76f3c4d8608497e64694dfd04838305277d2"
+      "bytes": 54142504,
+      "sha256": "532eb757391b40ce169fcb99f18eae9d22beee34f7af5195f0196227b46a9d0d"
     },
     "finance.html": {
-      "bytes": 328784,
-      "sha256": "58d255e885dc18b343b6e56bc471772756f6b8f7d12f61a4d91af8b56e82b3d3"
+      "bytes": 329160,
+      "sha256": "5ede5eebd3915d0a95ee4b26fd09b77e92a81ab923cfabece752161ca02fc9f3"
     },
     "finding-register.csv": {
-      "bytes": 9127686,
-      "sha256": "f2182be74d155691c29bd8dd6fd658cf92de3bb4a961a2fc1e8cd28f738900cf"
+      "bytes": 9387488,
+      "sha256": "b55e6752df7aa5a3ccccc07ae955ac14036131a62e7e3bc2c1098049eb603b3b"
     },
     "fiskalni-scenare.html": {
-      "bytes": 70626,
-      "sha256": "4c6f6fe683992bd873a37d5a7c126e46ee2701c4ce1ad096fbbd93bfb439a97d"
+      "bytes": 71002,
+      "sha256": "fa8283ab03f42fe4bc6d17b9c01a368f9c56fda005503f9dbff8b7393b657752"
     },
     "index.html": {
-      "bytes": 47209,
-      "sha256": "3a22f4fe824e867a91f58b88195e0aa72c52f9caa3f13d414da09de426e7aa60"
+      "bytes": 47926,
+      "sha256": "e77f3295b882a6632ecc9ffe182a62bb4c177a6469eeb3337bbb9f66cd97c911"
     },
     "kapacita.html": {
-      "bytes": 42567,
-      "sha256": "9a10bf7ea2e4ced0be766e46cbe31ecaa8598803bff248785b9601b50b2965b2"
+      "bytes": 150341,
+      "sha256": "699eff834c65702b016f0dd4fcbb9daad2c3d7e210ccb6080306c067ea6df6e3"
     },
     "mapy.html": {
-      "bytes": 475834,
-      "sha256": "10910c1115245a96bbcf5149689173337bfffd67fad32262ee0045e5e49a3936"
+      "bytes": 476195,
+      "sha256": "fe5bf24dddff90b83b8feb3ebd394ec3909560d95ceec253da9f75e284a3df84"
     },
     "obyvatelstvo.html": {
-      "bytes": 305778,
-      "sha256": "10abceb5feb3bc2cb1fa9e68c563c35efa010dafec4efa365bc31688d7bbf7eb"
+      "bytes": 306184,
+      "sha256": "e04f707002833e5fc1b573d20fbdd399f0d5e1ee3b3ea74454ccd5e45db617b6"
     },
     "potreba-bydleni.html": {
-      "bytes": 117108,
-      "sha256": "8bf6ad65f4cc5466d297017abfedb79ef504f1910f412d7a1f9aa5180e5f311b"
+      "bytes": 117484,
+      "sha256": "d7047786b56ba0d7e50160077e181a3c2700ab09b8bca6e5b33d8e140add8b95"
     },
     "publication-validation.json": {
-      "bytes": 4702,
-      "sha256": "8af7744c87f1f7e0ecced43f4747c903d717494ae14fe3add1a03c28c0f6fa7a"
+      "bytes": 4715,
+      "sha256": "167280d4a56521826379018f7bfed4459e6c2091944da2a0c8d767254da4173f"
     },
     "rud.html": {
-      "bytes": 13932,
-      "sha256": "ff765d92323a40b5eb51bd89a1768293851a5adfb22692190076f3d92f96967e"
+      "bytes": 14263,
+      "sha256": "7488a19a7b1155bd90b678205ba5409fbc0d6f239a9567e33823c6e047a3043c"
     },
     "software-source/README.md": {
       "bytes": 162,
@@ -542,6 +558,10 @@
     "software-source/age-composition.js": {
       "bytes": 17414,
       "sha256": "93e1d83bf70d9b645d4b55849daa1ff12a3454a6c7e1881f086b7def39782a9a"
+    },
+    "software-source/capacity-areas.js": {
+      "bytes": 5355,
+      "sha256": "c428593571f694f9996dadf4cff92eb85c5a0a0c238b84d81e8fa78b401343ef"
     },
     "software-source/fiscal-sensitivity.js": {
       "bytes": 16421,
@@ -556,32 +576,32 @@
       "sha256": "7ead76b7c03b38f06c672b6fac403df801473f400a6df6b474f7c7d30f46e467"
     },
     "software-source/lvd.js": {
-      "bytes": 119416,
-      "sha256": "2e082e4ce07f79fff42862e0701c06d0abf3ca2ff50ae7bb19fc0ac57c2ed7e3"
+      "bytes": 119963,
+      "sha256": "215916f7fe19c37e4424b23c75e9ef18c37a5d338d3ab769c18c3d83c784a2eb"
     },
     "software-source/styles.css": {
-      "bytes": 104582,
-      "sha256": "403dc8756e05e9e74bfbb30c455942d43eb598a9607b1bce087f89b291438fc8"
+      "bytes": 105742,
+      "sha256": "741d2d1daf3f309114f50fdfddcf13363a330a55eb45a1fb9ba523381baa88c4"
     },
     "souvislosti.html": {
-      "bytes": 55229,
-      "sha256": "da0a457999c94e1723e63fa05583e035862ccbf63e303ed37e4bbb6e9f1e66dd"
+      "bytes": 55560,
+      "sha256": "e04d680fa6c2dabceb6a6ff7179eaa432a547c9026f1a7b2bcc01873e48a4696"
     },
     "styles.css": {
-      "bytes": 104582,
-      "sha256": "403dc8756e05e9e74bfbb30c455942d43eb598a9607b1bce087f89b291438fc8"
+      "bytes": 105742,
+      "sha256": "741d2d1daf3f309114f50fdfddcf13363a330a55eb45a1fb9ba523381baa88c4"
     },
     "uzemi.html": {
-      "bytes": 21314,
-      "sha256": "b45be6ca2e052af0e0b8d96da61225129e241ab02001a5d7127db8aa1a61ff1e"
+      "bytes": 36491,
+      "sha256": "2ddda2a701aa637a25be93c3d0dc75775cb53f77337ac494c2f9b014a909d9b0"
     },
     "uzemni-plany.html": {
-      "bytes": 17402,
-      "sha256": "ed589f903723f2ef3c1264812f3af8d7744afef3abc9c53e823a324ab657eca3"
+      "bytes": 17733,
+      "sha256": "fc41d5de6a9a82c2ecb09c2c7120ef6882ed44e23fab1b0462ec69bcc9e755d4"
     },
     "zdroje-metodika-a-omezeni.html": {
-      "bytes": 139305,
-      "sha256": "3d7a5023c6666987af14709c6cfa90478936aa78ea26a74362a3de75c369e765"
+      "bytes": 140057,
+      "sha256": "8fd0222741e60227d5c4a1d294ea7502f906c9ec4b2b78081c3910c7c6499f1d"
     }
   },
   "geospatial_distribution": {
@@ -597,7 +617,7 @@
     "CC BY-SA 4.0 for project documentation: retain attribution, share alike for adapted documentation",
     "CC BY 4.0 / source-specific terms for spatial and statistical data: retain provider attribution and source links",
     "Official municipal planning documents: derived presentation extracts with source attribution; owner confirms external release wording",
-    "Optional separately supplied AI interpretation: clearly labelled, separate from deterministic analysis, pending human approval"
+    "Optional separately supplied AI interpretation: clearly labelled, separate from deterministic analysis, approved by the owner as part of this edition"
   ],
   "municipality": {
     "code": "503444",
@@ -605,9 +625,9 @@
     "name": "Litovel",
     "orp_name": "LITOVEL"
   },
-  "publisher_authorized": false,
+  "publisher_authorized": true,
   "rights_method": "component-level public-sector information rights assessment; statutory open licences retained with attribution; raw sources excluded",
-  "status": "generated",
+  "status": "approved_public_edition",
   "unresolved_components": [],
   "version": "1.0.0"
 }
