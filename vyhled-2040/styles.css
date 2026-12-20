@@ -1152,3 +1152,17 @@ nav.subnav a[aria-current=page] { color: var(--brand-dark); box-shadow: inset 0 
   .composition-publication .cb-bars > li { grid-template-columns: 15rem minmax(0,1fr); column-gap: 14px; align-items: center; }
   .composition-publication .cb-label { grid-row: span 2; }
 }
+
+/* Capacity areas (#33): filter, sortable headers and area conditions. */
+.ca-filter { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; margin: .75rem 0 .5rem; }
+.ca-filter label { display: inline-flex; gap: .4rem; align-items: center; font-size: .9rem; }
+.ca-filter select, .ca-filter input { font: inherit; padding: .3rem .45rem; border: 1px solid #b8c4d2; border-radius: .4rem; background: #fff; }
+.ca-filter .ca-status { margin: 0; font-size: .85rem; color: #52606d; flex-basis: 100%; }
+.ca-sort { font: inherit; font-weight: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; text-decoration: underline dotted; text-underline-offset: .2em; }
+th[aria-sort="ascending"] .ca-sort::after { content: " ▲"; }
+th[aria-sort="descending"] .ca-sort::after { content: " ▼"; }
+.ca-conditions { padding-left: 1.1rem; }
+.ca-conditions > li { margin: .6rem 0; }
+.ca-conditions li ul { margin: .25rem 0 0; padding-left: 1.1rem; }
+.ca-conditions li li { margin: .2rem 0; font-size: .92rem; }
+.ca-conditions > li:target { background: #fff8e1; outline: 2px solid #e0b000; outline-offset: 2px; }
