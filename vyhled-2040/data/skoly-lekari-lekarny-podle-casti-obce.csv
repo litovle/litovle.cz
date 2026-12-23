@@ -1,0 +1,93 @@
+record_type,municipality_part_code,municipality_part_name,service_type,registered_places,distance_m,nearest_in_municipality,facility_id,facility_name,capacity,capacity_unit,status,evidence_ids
+municipality_count,,,kindergarten,7.0,,,,,,,validated,services:SERVICES-COUNT-MUNICIPALITY-503444-KINDERGARTEN
+municipality_count,,,basic_school,4.0,,,,,,,validated,services:SERVICES-COUNT-MUNICIPALITY-503444-BASIC_SCHOOL
+municipality_count,,,gp_adult,6.0,,,,,,,validated,services:SERVICES-COUNT-MUNICIPALITY-503444-GP_ADULT
+municipality_count,,,gp_child,4.0,,,,,,,validated,services:SERVICES-COUNT-MUNICIPALITY-503444-GP_CHILD
+municipality_count,,,dentist,7.0,,,,,,,validated,services:SERVICES-COUNT-MUNICIPALITY-503444-DENTIST
+municipality_count,,,gynaecology,3.0,,,,,,,validated,services:SERVICES-COUNT-MUNICIPALITY-503444-GYNAECOLOGY
+municipality_count,,,pharmacy,5.0,,,,,,,validated,services:SERVICES-COUNT-MUNICIPALITY-503444-PHARMACY
+municipality_part,413674,Litovel,kindergarten,5.0,198.1,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-413674-KINDERGARTEN;services:SERVICES-DISTANCE-413674-KINDERGARTEN
+municipality_part,413674,Litovel,basic_school,3.0,211.0,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-413674-BASIC_SCHOOL;services:SERVICES-DISTANCE-413674-BASIC_SCHOOL
+municipality_part,413674,Litovel,gp_adult,6.0,135.6,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-413674-GP_ADULT;services:SERVICES-DISTANCE-413674-GP_ADULT
+municipality_part,413674,Litovel,gp_child,4.0,135.6,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-413674-GP_CHILD;services:SERVICES-DISTANCE-413674-GP_CHILD
+municipality_part,413674,Litovel,dentist,7.0,244.5,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-413674-DENTIST;services:SERVICES-DISTANCE-413674-DENTIST
+municipality_part,413674,Litovel,gynaecology,3.0,135.6,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-413674-GYNAECOLOGY;services:SERVICES-DISTANCE-413674-GYNAECOLOGY
+municipality_part,413674,Litovel,pharmacy,5.0,120.6,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-413674-PHARMACY;services:SERVICES-DISTANCE-413674-PHARMACY
+municipality_part,174327,Březové,kindergarten,0.0,1880.1,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174327-KINDERGARTEN;services:SERVICES-DISTANCE-174327-KINDERGARTEN
+municipality_part,174327,Březové,basic_school,0.0,2880.5,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174327-BASIC_SCHOOL;services:SERVICES-DISTANCE-174327-BASIC_SCHOOL
+municipality_part,174327,Březové,gp_adult,0.0,2888.4,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174327-GP_ADULT;services:SERVICES-DISTANCE-174327-GP_ADULT
+municipality_part,174327,Březové,gp_child,0.0,2897.9,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174327-GP_CHILD;services:SERVICES-DISTANCE-174327-GP_CHILD
+municipality_part,174327,Březové,dentist,0.0,3506.5,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174327-DENTIST;services:SERVICES-DISTANCE-174327-DENTIST
+municipality_part,174327,Březové,gynaecology,0.0,3859.6,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174327-GYNAECOLOGY;services:SERVICES-DISTANCE-174327-GYNAECOLOGY
+municipality_part,174327,Březové,pharmacy,0.0,3840.5,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174327-PHARMACY;services:SERVICES-DISTANCE-174327-PHARMACY
+municipality_part,37150,Chudobín,kindergarten,0.0,983.9,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37150-KINDERGARTEN;services:SERVICES-DISTANCE-37150-KINDERGARTEN
+municipality_part,37150,Chudobín,basic_school,0.0,983.9,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37150-BASIC_SCHOOL;services:SERVICES-DISTANCE-37150-BASIC_SCHOOL
+municipality_part,37150,Chudobín,gp_adult,0.0,3183.2,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37150-GP_ADULT;services:SERVICES-DISTANCE-37150-GP_ADULT
+municipality_part,37150,Chudobín,gp_child,0.0,3332.9,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37150-GP_CHILD;services:SERVICES-DISTANCE-37150-GP_CHILD
+municipality_part,37150,Chudobín,dentist,0.0,3006.1,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37150-DENTIST;services:SERVICES-DISTANCE-37150-DENTIST
+municipality_part,37150,Chudobín,gynaecology,0.0,2919.0,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37150-GYNAECOLOGY;services:SERVICES-DISTANCE-37150-GYNAECOLOGY
+municipality_part,37150,Chudobín,pharmacy,0.0,2881.2,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37150-PHARMACY;services:SERVICES-DISTANCE-37150-PHARMACY
+municipality_part,37168,Myslechovice,kindergarten,0.0,519.5,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37168-KINDERGARTEN;services:SERVICES-DISTANCE-37168-KINDERGARTEN
+municipality_part,37168,Myslechovice,basic_school,0.0,519.5,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37168-BASIC_SCHOOL;services:SERVICES-DISTANCE-37168-BASIC_SCHOOL
+municipality_part,37168,Myslechovice,gp_adult,0.0,1990.2,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37168-GP_ADULT;services:SERVICES-DISTANCE-37168-GP_ADULT
+municipality_part,37168,Myslechovice,gp_child,0.0,3897.2,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37168-GP_CHILD;services:SERVICES-DISTANCE-37168-GP_CHILD
+municipality_part,37168,Myslechovice,dentist,0.0,3374.2,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37168-DENTIST;services:SERVICES-DISTANCE-37168-DENTIST
+municipality_part,37168,Myslechovice,gynaecology,0.0,3407.3,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37168-GYNAECOLOGY;services:SERVICES-DISTANCE-37168-GYNAECOLOGY
+municipality_part,37168,Myslechovice,pharmacy,0.0,3420.3,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37168-PHARMACY;services:SERVICES-DISTANCE-37168-PHARMACY
+municipality_part,37176,Nasobůrky,kindergarten,1.0,158.9,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37176-KINDERGARTEN;services:SERVICES-DISTANCE-37176-KINDERGARTEN
+municipality_part,37176,Nasobůrky,basic_school,1.0,158.9,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37176-BASIC_SCHOOL;services:SERVICES-DISTANCE-37176-BASIC_SCHOOL
+municipality_part,37176,Nasobůrky,gp_adult,0.0,1866.8,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37176-GP_ADULT;services:SERVICES-DISTANCE-37176-GP_ADULT
+municipality_part,37176,Nasobůrky,gp_child,0.0,2067.3,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37176-GP_CHILD;services:SERVICES-DISTANCE-37176-GP_CHILD
+municipality_part,37176,Nasobůrky,dentist,0.0,1634.9,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37176-DENTIST;services:SERVICES-DISTANCE-37176-DENTIST
+municipality_part,37176,Nasobůrky,gynaecology,0.0,1590.8,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37176-GYNAECOLOGY;services:SERVICES-DISTANCE-37176-GYNAECOLOGY
+municipality_part,37176,Nasobůrky,pharmacy,0.0,1588.9,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37176-PHARMACY;services:SERVICES-DISTANCE-37176-PHARMACY
+municipality_part,37184,Nová Ves,kindergarten,0.0,1762.7,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37184-KINDERGARTEN;services:SERVICES-DISTANCE-37184-KINDERGARTEN
+municipality_part,37184,Nová Ves,basic_school,0.0,1762.7,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37184-BASIC_SCHOOL;services:SERVICES-DISTANCE-37184-BASIC_SCHOOL
+municipality_part,37184,Nová Ves,gp_adult,0.0,3612.1,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37184-GP_ADULT;services:SERVICES-DISTANCE-37184-GP_ADULT
+municipality_part,37184,Nová Ves,gp_child,0.0,4209.9,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37184-GP_CHILD;services:SERVICES-DISTANCE-37184-GP_CHILD
+municipality_part,37184,Nová Ves,dentist,0.0,4633.0,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37184-DENTIST;services:SERVICES-DISTANCE-37184-DENTIST
+municipality_part,37184,Nová Ves,gynaecology,0.0,4546.0,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37184-GYNAECOLOGY;services:SERVICES-DISTANCE-37184-GYNAECOLOGY
+municipality_part,37184,Nová Ves,pharmacy,0.0,4509.2,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37184-PHARMACY;services:SERVICES-DISTANCE-37184-PHARMACY
+municipality_part,174335,Rozvadovice,kindergarten,0.0,1526.6,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174335-KINDERGARTEN;services:SERVICES-DISTANCE-174335-KINDERGARTEN
+municipality_part,174335,Rozvadovice,basic_school,0.0,2254.6,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174335-BASIC_SCHOOL;services:SERVICES-DISTANCE-174335-BASIC_SCHOOL
+municipality_part,174335,Rozvadovice,gp_adult,0.0,2433.3,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174335-GP_ADULT;services:SERVICES-DISTANCE-174335-GP_ADULT
+municipality_part,174335,Rozvadovice,gp_child,0.0,3018.2,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174335-GP_CHILD;services:SERVICES-DISTANCE-174335-GP_CHILD
+municipality_part,174335,Rozvadovice,dentist,0.0,2383.2,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174335-DENTIST;services:SERVICES-DISTANCE-174335-DENTIST
+municipality_part,174335,Rozvadovice,gynaecology,0.0,2741.8,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174335-GYNAECOLOGY;services:SERVICES-DISTANCE-174335-GYNAECOLOGY
+municipality_part,174335,Rozvadovice,pharmacy,0.0,2834.1,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174335-PHARMACY;services:SERVICES-DISTANCE-174335-PHARMACY
+municipality_part,146145,Savín,kindergarten,0.0,1555.2,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-146145-KINDERGARTEN;services:SERVICES-DISTANCE-146145-KINDERGARTEN
+municipality_part,146145,Savín,basic_school,0.0,3822.3,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-146145-BASIC_SCHOOL;services:SERVICES-DISTANCE-146145-BASIC_SCHOOL
+municipality_part,146145,Savín,gp_adult,0.0,3924.4,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-146145-GP_ADULT;services:SERVICES-DISTANCE-146145-GP_ADULT
+municipality_part,146145,Savín,gp_child,0.0,3924.4,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-146145-GP_CHILD;services:SERVICES-DISTANCE-146145-GP_CHILD
+municipality_part,146145,Savín,dentist,0.0,3992.7,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-146145-DENTIST;services:SERVICES-DISTANCE-146145-DENTIST
+municipality_part,146145,Savín,gynaecology,0.0,6832.9,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-146145-GYNAECOLOGY;services:SERVICES-DISTANCE-146145-GYNAECOLOGY
+municipality_part,146145,Savín,pharmacy,0.0,6792.3,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-146145-PHARMACY;services:SERVICES-DISTANCE-146145-PHARMACY
+municipality_part,21059,Tři Dvory,kindergarten,0.0,1537.9,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-21059-KINDERGARTEN;services:SERVICES-DISTANCE-21059-KINDERGARTEN
+municipality_part,21059,Tři Dvory,basic_school,0.0,1548.3,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-21059-BASIC_SCHOOL;services:SERVICES-DISTANCE-21059-BASIC_SCHOOL
+municipality_part,21059,Tři Dvory,gp_adult,0.0,2218.1,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-21059-GP_ADULT;services:SERVICES-DISTANCE-21059-GP_ADULT
+municipality_part,21059,Tři Dvory,gp_child,0.0,2100.8,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-21059-GP_CHILD;services:SERVICES-DISTANCE-21059-GP_CHILD
+municipality_part,21059,Tři Dvory,dentist,0.0,2521.3,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-21059-DENTIST;services:SERVICES-DISTANCE-21059-DENTIST
+municipality_part,21059,Tři Dvory,gynaecology,0.0,2455.5,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-21059-GYNAECOLOGY;services:SERVICES-DISTANCE-21059-GYNAECOLOGY
+municipality_part,21059,Tři Dvory,pharmacy,0.0,2430.5,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-21059-PHARMACY;services:SERVICES-DISTANCE-21059-PHARMACY
+municipality_part,174343,Unčovice,kindergarten,1.0,234.3,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174343-KINDERGARTEN;services:SERVICES-DISTANCE-174343-KINDERGARTEN
+municipality_part,174343,Unčovice,basic_school,0.0,2093.2,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174343-BASIC_SCHOOL;services:SERVICES-DISTANCE-174343-BASIC_SCHOOL
+municipality_part,174343,Unčovice,gp_adult,0.0,2181.6,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174343-GP_ADULT;services:SERVICES-DISTANCE-174343-GP_ADULT
+municipality_part,174343,Unčovice,gp_child,0.0,2071.9,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174343-GP_CHILD;services:SERVICES-DISTANCE-174343-GP_CHILD
+municipality_part,174343,Unčovice,dentist,0.0,3756.1,False,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174343-DENTIST;services:SERVICES-DISTANCE-174343-DENTIST
+municipality_part,174343,Unčovice,gynaecology,0.0,4395.7,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174343-GYNAECOLOGY;services:SERVICES-DISTANCE-174343-GYNAECOLOGY
+municipality_part,174343,Unčovice,pharmacy,0.0,4474.5,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-174343-PHARMACY;services:SERVICES-DISTANCE-174343-PHARMACY
+municipality_part,37192,Víska,kindergarten,0.0,1258.3,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37192-KINDERGARTEN;services:SERVICES-DISTANCE-37192-KINDERGARTEN
+municipality_part,37192,Víska,basic_school,0.0,1258.3,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37192-BASIC_SCHOOL;services:SERVICES-DISTANCE-37192-BASIC_SCHOOL
+municipality_part,37192,Víska,gp_adult,0.0,1657.0,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37192-GP_ADULT;services:SERVICES-DISTANCE-37192-GP_ADULT
+municipality_part,37192,Víska,gp_child,0.0,1738.8,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37192-GP_CHILD;services:SERVICES-DISTANCE-37192-GP_CHILD
+municipality_part,37192,Víska,dentist,0.0,1424.2,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37192-DENTIST;services:SERVICES-DISTANCE-37192-DENTIST
+municipality_part,37192,Víska,gynaecology,0.0,1442.8,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37192-GYNAECOLOGY;services:SERVICES-DISTANCE-37192-GYNAECOLOGY
+municipality_part,37192,Víska,pharmacy,0.0,1364.3,True,,,,,limited,services:SERVICES-COUNT-MUNICIPALITY_PART-37192-PHARMACY;services:SERVICES-DISTANCE-37192-PHARMACY
+school_capacity,,Litovel,kindergarten,,,,107627744,"Mateřská škola Gemerská, příspěvková organizace",168.0,dítě,validated,services:SERVICES-CAPACITY-KINDERGARTEN-107627744
+school_capacity,,Unčovice;Litovel,kindergarten,,,,107626659,"Mateřská škola G. Frištenského, příspěvková organizace",118.0,dítě,validated,services:SERVICES-CAPACITY-KINDERGARTEN-107626659
+school_capacity,,Litovel,kindergarten,,,,181019604,Církevní mateřská škola Svatojánek v Litovli,50.0,dítě,validated,services:SERVICES-CAPACITY-KINDERGARTEN-181019604
+school_capacity,,Nasobůrky,kindergarten,,,,107626331,Základní škola a mateřská škola Nasobůrky,25.0,dítě,validated,services:SERVICES-CAPACITY-KINDERGARTEN-107626331
+school_capacity,,Litovel,basic_school,,,,000849324,"Základní škola Litovel, Vítězná 1250, okres Olomouc",720.0,žák,validated,services:SERVICES-CAPACITY-BASIC_SCHOOL-000849324
+school_capacity,,Litovel,basic_school,,,,045238782,"Základní škola Litovel, Jungmannova 655, okres Olomouc",440.0,žák,validated,services:SERVICES-CAPACITY-BASIC_SCHOOL-045238782
+school_capacity,,Nasobůrky,basic_school,,,,102308390,Základní škola a mateřská škola Nasobůrky,80.0,žák,validated,services:SERVICES-CAPACITY-BASIC_SCHOOL-102308390
+school_capacity,,Litovel,basic_school,,,,102332037,Základní škola a Dětský domov Litovel,70.0,žák,validated,services:SERVICES-CAPACITY-BASIC_SCHOOL-102332037

@@ -85,7 +85,8 @@
       "object_type": "dependency_reference",
       "referenced_by": [
         "spatial-planning",
-        "spatial-capacity"
+        "spatial-capacity",
+        "services"
       ],
       "resolution": "selected_dependency_analytical_run"
     }
@@ -341,6 +342,7 @@
       "status": "available",
       "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/621056.zip",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -364,6 +366,7 @@
       "status": "available",
       "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/637157.zip",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -387,6 +390,7 @@
       "status": "available",
       "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/637165.zip",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -410,6 +414,7 @@
       "status": "available",
       "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/637173.zip",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -433,6 +438,7 @@
       "status": "available",
       "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/637181.zip",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -456,6 +462,7 @@
       "status": "available",
       "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/637190.zip",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -479,6 +486,7 @@
       "status": "available",
       "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/652784.zip",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -502,6 +510,7 @@
       "status": "available",
       "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/685909.zip",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -525,6 +534,7 @@
       "status": "available",
       "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/746142.zip",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -548,6 +558,7 @@
       "status": "available",
       "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/774332.zip",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -571,6 +582,7 @@
       "status": "available",
       "url": "https://services.cuzk.gov.cz/shp/ku/epsg-5514/774341.zip",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -594,6 +606,7 @@
       "status": "available",
       "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_621056.xml",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -617,6 +630,7 @@
       "status": "available",
       "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_637157.xml",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -640,6 +654,7 @@
       "status": "available",
       "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_637165.xml",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -663,6 +678,7 @@
       "status": "available",
       "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_637173.xml",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -686,6 +702,7 @@
       "status": "available",
       "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_637181.xml",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -709,6 +726,7 @@
       "status": "available",
       "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_637190.xml",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -732,6 +750,7 @@
       "status": "available",
       "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_652784.xml",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -755,6 +774,7 @@
       "status": "available",
       "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_685909.xml",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -778,6 +798,7 @@
       "status": "available",
       "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_746142.xml",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -801,6 +822,7 @@
       "status": "available",
       "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_774332.xml",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -824,11 +846,68 @@
       "status": "available",
       "url": "https://atom.cuzk.cz/KM-KU-SHP/datasetFeeds/CZ-00025712-CUZK_KM-KU-SHP_774341.xml",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
       ],
       "version": "cadastral SHP / Atom feed"
+    },
+    "cisjr_jdf": {
+      "direct_domains": [
+        "transport"
+      ],
+      "license": "Otevřená data CIS JŘ, Ministerstvo dopravy",
+      "provider": "Ministerstvo dopravy, CIS JŘ",
+      "reference_period": "current national bus timetable export",
+      "sha256": "bf3e49ca911a8d102914460f7a48143500a4d196abcbd1db4c52e05788fdb629",
+      "status": "available",
+      "url": "ftp://ftp.cisjr.cz/JDF/JDF.zip",
+      "used_by": [
+        "transport"
+      ]
+    },
+    "cisjr_netex_bus": {
+      "direct_domains": [
+        "transport"
+      ],
+      "license": "Otevřená data CIS JŘ, Ministerstvo dopravy",
+      "provider": "Ministerstvo dopravy, CIS JŘ",
+      "reference_period": "current national bus timetable export",
+      "sha256": "a6e078cf39be9fb608662d16cb0956e66fd91442e63f179b18260f8f525d4bb5",
+      "status": "available",
+      "url": "ftp://ftp.cisjr.cz/netex/NeTEx_VerejnaLinkovaDoprava.zip",
+      "used_by": [
+        "transport"
+      ]
+    },
+    "cisjr_netex_rail_gvd2027": {
+      "direct_domains": [
+        "transport"
+      ],
+      "license": "Otevřená data CIS JŘ, Ministerstvo dopravy",
+      "provider": "Ministerstvo dopravy, CIS JŘ",
+      "reference_period": "national rail timetable NeTEx_GVD2027.zip",
+      "sha256": "bb17ccedf071c5fe0fcb51a8e9dd1d8ea2bee7f601db502a20efcc5355ab0aac",
+      "status": "available",
+      "url": "ftp://ftp.cisjr.cz/netex/NeTEx_GVD2027.zip",
+      "used_by": [
+        "transport"
+      ]
+    },
+    "cisjr_netex_rail_gvd2027_updates_2026-12": {
+      "direct_domains": [
+        "transport"
+      ],
+      "license": "Otevřená data CIS JŘ, Ministerstvo dopravy",
+      "provider": "Ministerstvo dopravy, CIS JŘ",
+      "reference_period": "national rail timetable NeTEx_GVD2027_updates_2026-12.zip",
+      "sha256": "014d59421e8ed695eb3a5518af620d45705e147f560d1757d5eeb7a39f397fad",
+      "status": "available",
+      "url": "ftp://ftp.cisjr.cz/netex/NeTEx_GVD2027_updates_2026-12.zip",
+      "used_by": [
+        "transport"
+      ]
     },
     "csu_bvz_completions_2025": {
       "direct_domains": [
@@ -873,6 +952,48 @@
         "housing",
         "housing-demand",
         "spatial-capacity"
+      ]
+    },
+    "csu_commuting_flows_2021": {
+      "direct_domains": [
+        "commuting"
+      ],
+      "license": "Otevřená data ČSÚ, podmínky užití ČSÚ",
+      "provider": "Český statistický úřad",
+      "reference_period": "Sčítání lidu, domů a bytů 2021, rozhodný okamžik 2021-03-26",
+      "sha256": "cd20da4f39aade60c26c1d4c10e644a533705ba847d2d1d4bdcf08da3798e05c",
+      "status": "available",
+      "url": "https://csu.gov.cz/docs/107508/4dbdab3b-905c-deff-4cfa-e4828a6fa2de/dojizdka_obce.csv?version=1.0",
+      "used_by": [
+        "commuting"
+      ]
+    },
+    "csu_commuting_flows_2021_schema": {
+      "direct_domains": [
+        "commuting"
+      ],
+      "license": "Otevřená data ČSÚ, podmínky užití ČSÚ",
+      "provider": "Český statistický úřad",
+      "reference_period": "Sčítání lidu, domů a bytů 2021, rozhodný okamžik 2021-03-26",
+      "sha256": "892524b63cee9a1f7e3d946f7c20aac52d64dc2dd3ac17648c6391f664173933",
+      "status": "available",
+      "url": "https://csu.gov.cz/docs/107508/88ea7bb8-82f0-1ec0-7a82-20c1b9e07444/dojizdka_obce-metadata.json?version=1.0",
+      "used_by": [
+        "commuting"
+      ]
+    },
+    "csu_commuting_totals_2021": {
+      "direct_domains": [
+        "commuting"
+      ],
+      "license": "Otevřená data ČSÚ, podmínky užití ČSÚ",
+      "provider": "Český statistický úřad",
+      "reference_period": "Sčítání lidu, domů a bytů 2021, rozhodný okamžik 2021-03-26",
+      "sha256": "d63171b5544ff3fe2fb2d0933bc8cae5c2ae919d85e45552598b31537df2ee0b",
+      "status": "available",
+      "url": "https://csu.gov.cz/docs/107508/e55c8733-aa42-fb36-6003-cdf3aee36cdc/sldb2021_vyjizdka_pracoviste_skola_pohlavi.csv?version=1.0",
+      "used_by": [
+        "commuting"
       ]
     },
     "csu_cpi": {
@@ -1165,6 +1286,7 @@
       "status": "available",
       "url": "https://services.cuzk.cz/sestavy/cis/SC_D_POZEMKU.zip",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -1874,7 +1996,8 @@
     },
     "mos_2000": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -1883,18 +2006,21 @@
         2000
       ],
       "sha256": "567ccc98b85885172601b5a250257e625b380022a169e7132e6122f86431aa89",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2000.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2001": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -1903,18 +2029,21 @@
         2001
       ],
       "sha256": "69dc549bc9c3d387fba315e5f511af9b64a861cce9208779f46cba67e82dae19",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2001.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2002": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -1923,18 +2052,21 @@
         2002
       ],
       "sha256": "c2a55741419fa464878d1b3558bbc926dcf986a5942afeaacf58e27112a0a19d",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2002.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2003": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -1943,18 +2075,21 @@
         2003
       ],
       "sha256": "4b27c0e6f0cf91f30354f3a11004f71ebcd89466d477741285096d01c39e0f18",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2003.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2004": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -1963,18 +2098,21 @@
         2004
       ],
       "sha256": "43f457606b5a6a4c3b5a345a1ed69f20985da3e90f496e7fd98526dcb5510ab2",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2004.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2005": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -1983,18 +2121,21 @@
         2005
       ],
       "sha256": "38d737489f75af59cf347bdf643e31bc6b5cf4349a2c4a48858dc74edfd8d47f",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2005.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2006": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2003,18 +2144,21 @@
         2006
       ],
       "sha256": "6b5fbad718beec35b723946c8b93270c1b3ee3cca68c76cfe00e8f1c94bc5888",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2006.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2007": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2023,18 +2167,21 @@
         2007
       ],
       "sha256": "e089b1573eac73474b29bde0bfc72224f4c7d7e812d9262c230f15bd2d4180a7",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2007.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2008": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2043,18 +2190,21 @@
         2008
       ],
       "sha256": "07b4c8f8f56f0451d1c52344bb65cdbf6a1d54e2835f2f8a96e7f9f59ca42437",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2008.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2009": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2063,18 +2213,21 @@
         2009
       ],
       "sha256": "148c1132670a5d144e83d743642b1228bf791fb0add2e46b65a12dbe0909eaa8",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2009.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2010": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2083,18 +2236,21 @@
         2010
       ],
       "sha256": "6a126977827c313b4e55e7112ef333a7030a0b2f2fb62928c4eea3e3fe66db25",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2010.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2011": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2103,18 +2259,21 @@
         2011
       ],
       "sha256": "aa8d295e2858d7e215abec1e05dbc4337e631c5ec8365fde5b3f3f23e9e5d665",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2011.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2012": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2123,18 +2282,21 @@
         2012
       ],
       "sha256": "033c0855d0e698d11283723d09eaba16969ae38dac12c8a6b5bafbd75eb63693",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2012.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2013": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2143,18 +2305,21 @@
         2013
       ],
       "sha256": "2b54db7a15918fb2652a0fcc717b8422dc01726552da238a65b10a105c661319",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2013.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2014": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2163,18 +2328,21 @@
         2014
       ],
       "sha256": "e40f955889b4b295b0cad819677b79036c79488ff04e4557a90e05bebf9fbe41",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2014.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2015": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2183,18 +2351,21 @@
         2015
       ],
       "sha256": "5bd185416284098689c29fa26c9d31864a93125b8f214dd677acd7032193c781",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2015.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2016": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2203,18 +2374,21 @@
         2016
       ],
       "sha256": "8ecef3046644f90adc80f8a9a628b1844632179c0f421ee2c79b8e76dbe0d0bd",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2016.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2017": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2223,18 +2397,21 @@
         2017
       ],
       "sha256": "1fe76ceacd907a3c052299b1fbf33275aa24d3a0ef0a9d44450beb2c95217bbc",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2017.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2018": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2243,18 +2420,21 @@
         2018
       ],
       "sha256": "50ba659423bcae24827f638f7b0d8c2fc10018094dbb9a7fba81eba8fc3d0d76",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2018.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2019": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2263,18 +2443,21 @@
         2019
       ],
       "sha256": "1a445008c832996e305cd7181cf53d7977e4d5af8235133870a969484695b735",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2019.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2020": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2283,18 +2466,21 @@
         2020
       ],
       "sha256": "7a90c8507917ae7ebb0c507c5ffd65b5ea91b1a398d25b77546b0fbafea2ce46",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2020.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2021": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2303,18 +2489,21 @@
         2021
       ],
       "sha256": "abcacf7af5fab07415b3921c7c454519a5e0fd293fd94d856de49052a8b74888",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2021.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2022": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2323,18 +2512,21 @@
         2022
       ],
       "sha256": "cded9dac2ec499657c4c6a9e2cddf909abddaba193908f3d20b3e99461ad37f1",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2022.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2023": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2343,18 +2535,21 @@
         2023
       ],
       "sha256": "4d3ce4cf41781b9a4de74aaa5f2be9e0a6668373165b474a662c12af30d6a531",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2023.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2024": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2363,18 +2558,21 @@
         2024
       ],
       "sha256": "ac6cb67f22c45606675424c6dd6ee8dd61bad5d0d3b595593267184aad36f54e",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2024.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_2025": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2383,38 +2581,46 @@
         2025
       ],
       "sha256": "7a3affa34717b7e19f6408b21a5c766070b9d4530778c1d6e1c9b2ae5da86258",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_data_2025.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_indicators": {
       "direct_domains": [
-        "demography"
+        "demography",
+        "population-peers"
       ],
       "limitations": "Verify units, validity and official labels.",
       "provider": "Czech Statistical Office",
       "reference_period": "provider coverage",
       "sha256": "af13a862f48aeb419a131ae2235675df2c892167f7730aa816817528c99a3274",
+      "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_ukaz.csv",
       "used_by": [
         "demography",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "spatial-capacity"
       ]
     },
     "mos_territories": {
       "direct_domains": [
+        "commuting",
         "demography",
         "finance",
+        "population-peers",
         "rud",
-        "spatial"
+        "spatial",
+        "transport"
       ],
       "family": "reference",
       "license": "Czech Statistical Office open data; public administrative register",
@@ -2427,15 +2633,33 @@
       "status": "available",
       "url": "https://opendata.csu.gov.cz/soubory/od/od_mos01/mos_uzemi.csv",
       "used_by": [
+        "commuting",
         "demography",
         "finance",
         "fiscal",
         "housing",
         "housing-demand",
+        "population-peers",
         "rud",
+        "services",
         "spatial",
         "spatial-capacity",
-        "spatial-planning"
+        "spatial-planning",
+        "transport"
+      ]
+    },
+    "msmt_school_register": {
+      "direct_domains": [
+        "services"
+      ],
+      "license": "Otevřená data MŠMT; podmínky užití: neobsahuje osobní údaje ani autorská díla (data.gov.cz podmínky užití)",
+      "provider": "Ministerstvo školství, mládeže a tělovýchovy",
+      "reference_period": "current snapshot; register output date recorded from datumVystupu",
+      "sha256": "d5065096497d840137c8ce8c857824897a03160158e1f42fa0649340e7590e2d",
+      "status": "available",
+      "url": "https://lkod-ftp.msmt.gov.cz/00022985/88a7c12b-6084-4e47-8b50-46097c6e683f/RSSZ-cela-CR.jsonld",
+      "used_by": [
+        "services"
       ]
     },
     "nature_mzchu": {
@@ -2606,6 +2830,20 @@
       ],
       "version": "NGÚP public document registry listing v2"
     },
+    "nrpzs_places_2026-12": {
+      "direct_domains": [
+        "services"
+      ],
+      "license": "Otevřená data NRPZS, ÚZIS ČR",
+      "provider": "Ústav zdravotnických informací a statistiky ČR",
+      "reference_period": "monthly export 2026-12",
+      "sha256": "df83febc0b6b727ff4a07a23105194439dbf543817993518da527bfdb469becf",
+      "status": "available",
+      "url": "https://nrpzs.uzis.cz/res/file/export/export-2026-12.csv",
+      "used_by": [
+        "services"
+      ]
+    },
     "ql_csu_population_age": {
       "direct_domains": [
         "demography"
@@ -2746,11 +2984,28 @@
       "status": "available",
       "url": "https://services.cuzk.gov.cz/shp/obec/epsg-5514/503444.zip",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
       ],
       "version": "RÚIAN municipal SHP / Atom feed"
+    },
+    "ruian_addresses_20261130": {
+      "direct_domains": [
+        "services",
+        "transport"
+      ],
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "RÚIAN address points valid on 20261130",
+      "sha256": "848fbd4a65792f41dfcbc74f90446fb45bed735cfd1a0d05ccc9b9c156f5effb",
+      "status": "available",
+      "url": "https://vdp.cuzk.gov.cz/vymenny_format/csv/20261130_OB_ADR_csv.zip",
+      "used_by": [
+        "services",
+        "transport"
+      ]
     },
     "ruian_metadata_503444": {
       "dataset_reference_date": "2026-12-10",
@@ -2769,11 +3024,26 @@
       "status": "available",
       "url": "https://atom.cuzk.cz/RUIAN-OBCE-SHP/datasetFeeds/CZ-00025712-CUZK_RUIAN-OBCE-SHP_503444.xml",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
       ],
       "version": "RÚIAN municipal SHP / Atom feed"
+    },
+    "ruian_state_basic_20261130": {
+      "direct_domains": [
+        "population-peers"
+      ],
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "RÚIAN state-level basic data valid on 20261130",
+      "sha256": "008ae79a7b80b6d524f037bee8a9993f53a981497b33e487303038292bbb3bd3",
+      "status": "available",
+      "url": "https://vdp.cuzk.gov.cz/vymenny_format/soucasna/20261130_ST_UZSZ.xml.zip",
+      "used_by": [
+        "population-peers"
+      ]
     },
     "sldb21_byty_energie": {
       "direct_domains": [
@@ -3229,6 +3499,20 @@
         "spatial-capacity"
       ]
     },
+    "sz_sr70_2354391": {
+      "direct_domains": [
+        "transport"
+      ],
+      "license": "Veřejně zveřejněný číselník Správy železnic",
+      "provider": "Správa železnic, státní organizace",
+      "reference_period": "Číselník SR70 (Číselník DVM) od 13. prosince 2026 do 15. ledna 2027",
+      "sha256": "813dc8f52ea6b9c294a7d48036e8d83e7d7d009150f23d01a6f5d659d965f197",
+      "status": "available",
+      "url": "https://provoz.spravazeleznic.cz/Portal/Show.aspx?oid=2354391",
+      "used_by": [
+        "transport"
+      ]
+    },
     "uhdp_20261001": {
       "dataset_reference_date": "2026-10-01",
       "direct_domains": [
@@ -3248,6 +3532,7 @@
       "status": "available",
       "url": "https://services.cuzk.cz/sestavy/UHDP/UHDP-20261001.zip",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -3292,6 +3577,7 @@
       "status": "available",
       "url": "https://services.cuzk.gov.cz/vfr/202610/20261031_OB_503444_UKSH.xml.zip",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"
@@ -3317,6 +3603,7 @@
       "status": "available",
       "url": "https://services.cuzk.gov.cz/vfr/202610/20261003_ST_UCIS.xml.zip",
       "used_by": [
+        "services",
         "spatial",
         "spatial-capacity",
         "spatial-planning"

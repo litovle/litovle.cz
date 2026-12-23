@@ -1,0 +1,360 @@
+record_type,category,municipality_code,municipality_name,district,work,school,total,daily,census_date
+residents_by_place,at_home,,,,917.0,0.0,917.0,,2021-03-26
+residents_by_place,within_municipality,,,,1397.0,855.0,2252.0,1529.0,2021-03-26
+residents_by_place,other_municipality,,,,1887.0,460.0,2347.0,1708.0,2021-03-26
+residents_by_place,abroad,,,,22.0,1.0,23.0,5.0,2021-03-26
+residents_by_place,no_fixed_place,,,,395.0,0.0,395.0,,2021-03-26
+residents_by_place,unknown,,,,89.0,10.0,99.0,,2021-03-26
+residents_by_place,all,,,,4707.0,1326.0,6033.0,3242.0,2021-03-26
+inbound_from_other_municipalities,,,,,2373.0,564.0,2937.0,2289.0,2021-03-26
+net_inter_municipal,,,,,486.0,104.0,590.0,581.0,2021-03-26
+flow_to,,500496,Olomouc,Olomouc,769.0,208.0,977.0,721.0,2021-03-26
+flow_to,,552186,Červenka,Olomouc,188.0,4.0,192.0,157.0,2021-03-26
+flow_to,,505587,Uničov,Olomouc,156.0,28.0,184.0,153.0,2021-03-26
+flow_to,,540471,Mohelnice,Šumperk,100.0,24.0,124.0,84.0,2021-03-26
+flow_to,,504246,Mladeč,Olomouc,75.0,0.0,75.0,46.0,2021-03-26
+flow_to,,552178,Haňovice,Olomouc,46.0,15.0,61.0,56.0,2021-03-26
+flow_to,,582786,Brno,Brno-město,28.0,25.0,53.0,10.0,2021-03-26
+flow_to,,505188,Šternberk,Olomouc,49.0,1.0,50.0,41.0,2021-03-26
+flow_to,,505081,Senice na Hané,Olomouc,40.0,1.0,41.0,37.0,2021-03-26
+flow_to,,589250,Prostějov,Prostějov,21.0,14.0,35.0,26.0,2021-03-26
+flow_to,,504441,Náklo,Olomouc,23.0,10.0,33.0,32.0,2021-03-26
+flow_to,,554782,Praha,Hlavní město Praha,21.0,11.0,32.0,0.0,2021-03-26
+flow_to,,503622,Luká,Olomouc,11.0,20.0,31.0,25.0,2021-03-26
+flow_to,,503657,Lutín,Olomouc,23.0,5.0,28.0,24.0,2021-03-26
+flow_to,,502839,Cholina,Olomouc,17.0,10.0,27.0,27.0,2021-03-26
+flow_to,,523704,Šumperk,Šumperk,10.0,13.0,23.0,20.0,2021-03-26
+flow_to,,540196,Loštice,Šumperk,20.0,0.0,20.0,15.0,2021-03-26
+flow_to,,554821,Ostrava,Ostrava,5.0,12.0,17.0,3.0,2021-03-26
+flow_to,,541354,Zábřeh,Šumperk,9.0,8.0,17.0,14.0,2021-03-26
+flow_to,,500623,Bílá Lhota,Olomouc,12.0,4.0,16.0,12.0,2021-03-26
+flow_to,,502235,Hněvotín,Olomouc,16.0,0.0,16.0,16.0,2021-03-26
+flow_to,,502545,Horka nad Moravou,Olomouc,14.0,1.0,15.0,14.0,2021-03-26
+flow_to,,511382,Přerov,Přerov,9.0,4.0,13.0,10.0,2021-03-26
+flow_to,,552160,Pňovice,Olomouc,10.0,1.0,11.0,10.0,2021-03-26
+flow_to,,552194,Slavětín,Olomouc,9.0,1.0,10.0,9.0,2021-03-26
+flow_to,,505161,Štěpánov,Olomouc,9.0,1.0,10.0,8.0,2021-03-26
+flow_to,,500861,Bouzov,Olomouc,8.0,1.0,9.0,6.0,2021-03-26
+flow_to,,554901,Křelov-Břuchotín,Olomouc,9.0,0.0,9.0,8.0,2021-03-26
+flow_to,,502146,Hlubočky,Olomouc,8.0,0.0,8.0,8.0,2021-03-26
+flow_to,,505013,Příkazy,Olomouc,7.0,1.0,8.0,7.0,2021-03-26
+flow_to,,547026,Bystrovany,Olomouc,7.0,0.0,7.0,6.0,2021-03-26
+flow_to,,589292,Bohuslavice,Prostějov,6.0,0.0,6.0,4.0,2021-03-26
+flow_to,,552372,Medlov,Olomouc,5.0,1.0,6.0,4.0,2021-03-26
+flow_to,,568961,Vilémov,Olomouc,6.0,0.0,6.0,5.0,2021-03-26
+flow_to,,514705,Lipník nad Bečvou,Přerov,5.0,0.0,5.0,4.0,2021-03-26
+flow_to,,552267,Senička,Olomouc,5.0,0.0,5.0,5.0,2021-03-26
+flow_to,,505111,Slatinice,Olomouc,5.0,0.0,5.0,1.0,2021-03-26
+flow_to,,533769,Tři Dvory,Kolín,5.0,0.0,5.0,3.0,2021-03-26
+flow_to,,569810,Hradec Králové,Hradec Králové,3.0,1.0,4.0,0.0,2021-03-26
+flow_to,,513750,Hranice,Přerov,3.0,1.0,4.0,2.0,2021-03-26
+flow_to,,536687,Klopina,Šumperk,4.0,0.0,4.0,4.0,2021-03-26
+flow_to,,588296,Kroměříž,Kroměříž,2.0,2.0,4.0,3.0,2021-03-26
+flow_to,,580511,Lanškroun,Ústí nad Orlicí,0.0,4.0,4.0,1.0,2021-03-26
+flow_to,,504505,Náměšť na Hané,Olomouc,3.0,1.0,4.0,3.0,2021-03-26
+flow_to,,505927,Opava,Opava,3.0,1.0,4.0,0.0,2021-03-26
+flow_to,,555134,Pardubice,Pardubice,1.0,3.0,4.0,1.0,2021-03-26
+flow_to,,504785,Paseka,Olomouc,4.0,0.0,4.0,2.0,2021-03-26
+flow_to,,552411,Přáslavice,Olomouc,4.0,0.0,4.0,2.0,2021-03-26
+flow_to,,505609,Velká Bystřice,Olomouc,4.0,0.0,4.0,2.0,2021-03-26
+flow_to,,585068,Zlín,Zlín,1.0,3.0,4.0,2.0,2021-03-26
+flow_to,,505862,Žerotín,Olomouc,3.0,1.0,4.0,1.0,2021-03-26
+flow_to,,536385,Jeseník,Jeseník,0.0,3.0,3.0,0.0,2021-03-26
+flow_to,,569003,Liboš,Olomouc,3.0,0.0,3.0,1.0,2021-03-26
+flow_to,,540480,Moravičany,Šumperk,3.0,0.0,3.0,2.0,2021-03-26
+flow_to,,569381,Mírov,Šumperk,3.0,0.0,3.0,1.0,2021-03-26
+flow_to,,592005,Uherské Hradiště,Uherské Hradiště,0.0,3.0,3.0,0.0,2021-03-26
+flow_to,,505650,Velký Týnec,Olomouc,3.0,0.0,3.0,2.0,2021-03-26
+flow_to,,505668,Velký Újezd,Olomouc,2.0,1.0,3.0,3.0,2021-03-26
+flow_to,,505218,Šumvald,Olomouc,3.0,0.0,3.0,2.0,2021-03-26
+flow_to,,552062,Bílsko,Olomouc,2.0,0.0,2.0,1.0,2021-03-26
+flow_to,,501476,Dlouhá Loučka,Olomouc,2.0,0.0,2.0,1.0,2021-03-26
+flow_to,,588458,Holešov,Kroměříž,1.0,1.0,2.0,2.0,2021-03-26
+flow_to,,553221,Hrabová,Šumperk,2.0,0.0,2.0,1.0,2021-03-26
+flow_to,,532053,Kladno,Kladno,1.0,1.0,2.0,0.0,2021-03-26
+flow_to,,563889,Liberec,Liberec,1.0,1.0,2.0,0.0,2021-03-26
+flow_to,,539961,Libina,Šumperk,2.0,0.0,2.0,2.0,2021-03-26
+flow_to,,540544,Oskava,Šumperk,2.0,0.0,2.0,0.0,2021-03-26
+flow_to,,519146,Tovačov,Přerov,1.0,1.0,2.0,2.0,2021-03-26
+flow_to,,505293,Troubelice,Olomouc,2.0,0.0,2.0,1.0,2021-03-26
+flow_to,,500801,Blatec,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,500852,Bohuňovice,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,538094,Brandýs nad Labem-Stará Boleslav,Praha-východ,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,592943,Bučovice,Vyškov,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,586081,Bzenec,Hodonín,0.0,1.0,1.0,0.0,2021-03-26
+flow_to,,500526,Bělkovice-Lašťany,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,584291,Břeclav,Břeclav,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,597228,Břidličná,Bruntál,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,501646,Dolany,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,568392,Doloplazy,Olomouc,0.0,1.0,1.0,0.0,2021-03-26
+flow_to,,501751,Drahanovice,Olomouc,0.0,1.0,1.0,1.0,2021-03-26
+flow_to,,558419,Držovice,Prostějov,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,598003,Frýdek-Místek,Frýdek-Místek,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,501841,Grygov,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,552020,Hlušovice,Olomouc,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,502405,Hnojice,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,513491,Horní Moštěnice,Přerov,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,594156,Hrušovany nad Jevišovkou,Znojmo,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,578193,Jevíčko,Svitavy,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,545881,Jindřichův Hradec,Jindřichův Hradec,0.0,1.0,1.0,0.0,2021-03-26
+flow_to,,598917,Karviná,Karviná,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,538311,Klecany,Praha-východ,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,547123,Komárov,Olomouc,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,589624,Konice,Prostějov,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,589632,Kostelec na Hané,Prostějov,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,569372,Krchleby,Šumperk,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,578339,Linhartice,Svitavy,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,540030,Lipová-lázně,Jeseník,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,597589,Lomnice,Bruntál,0.0,1.0,1.0,0.0,2021-03-26
+flow_to,,571776,Luže,Chrudim,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,540366,Maletín,Šumperk,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,583391,Modřice,Brno-venkov,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,578444,Moravská Třebová,Svitavy,0.0,1.0,1.0,0.0,2021-03-26
+flow_to,,597678,Moravský Beroun,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,500160,Město Libavá,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,599191,Nový Jičín,Nový Jičín,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,540510,Olšany,Šumperk,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,589829,Olšany u Prostějova,Prostějov,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,589837,Ondratice,Prostějov,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,540595,Palonín,Šumperk,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,583634,Podolí,Brno-venkov,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,538647,Postřižín,Mělník,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,544841,Rožnov pod Radhoštěm,Vsetín,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,597783,Rýmařov,Bruntál,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,560286,Sokolov,Sokolov,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,586587,Strážnice,Hodonín,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,547018,Střeň,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,552046,Tábor,Tábor,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,545058,Valašské Meziříčí,Vsetín,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,541265,Velké Losiny,Šumperk,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,597007,Velké Meziříčí,Žďár nad Sázavou,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,592889,Vyškov,Vyškov,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,593711,Znojmo,Znojmo,0.0,1.0,1.0,0.0,2021-03-26
+flow_to,,505501,Újezd,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,579891,Ústí nad Orlicí,Ústí nad Orlicí,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,589403,Čelechovice na Hané,Prostějov,1.0,0.0,1.0,1.0,2021-03-26
+flow_to,,580031,Česká Třebová,Ústí nad Orlicí,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,544256,České Budějovice,České Budějovice,0.0,1.0,1.0,0.0,2021-03-26
+flow_to,,598933,Český Těšín,Karviná,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,565709,Štětí,Litoměřice,1.0,0.0,1.0,0.0,2021-03-26
+flow_to,,523640,Želatovice,Přerov,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,505587,Uničov,Olomouc,291.0,35.0,326.0,258.0,2021-03-26
+flow_from,,552186,Červenka,Olomouc,183.0,94.0,277.0,223.0,2021-03-26
+flow_from,,500496,Olomouc,Olomouc,243.0,26.0,269.0,200.0,2021-03-26
+flow_from,,504246,Mladeč,Olomouc,89.0,49.0,138.0,119.0,2021-03-26
+flow_from,,502839,Cholina,Olomouc,76.0,38.0,114.0,97.0,2021-03-26
+flow_from,,500623,Bílá Lhota,Olomouc,102.0,10.0,112.0,102.0,2021-03-26
+flow_from,,552178,Haňovice,Olomouc,79.0,28.0,107.0,92.0,2021-03-26
+flow_from,,552160,Pňovice,Olomouc,80.0,7.0,87.0,67.0,2021-03-26
+flow_from,,500861,Bouzov,Olomouc,60.0,18.0,78.0,62.0,2021-03-26
+flow_from,,503622,Luká,Olomouc,61.0,11.0,72.0,63.0,2021-03-26
+flow_from,,505081,Senice na Hané,Olomouc,58.0,13.0,71.0,63.0,2021-03-26
+flow_from,,540471,Mohelnice,Šumperk,47.0,17.0,64.0,52.0,2021-03-26
+flow_from,,504441,Náklo,Olomouc,53.0,7.0,60.0,47.0,2021-03-26
+flow_from,,504505,Náměšť na Hané,Olomouc,33.0,19.0,52.0,42.0,2021-03-26
+flow_from,,552372,Medlov,Olomouc,41.0,8.0,49.0,34.0,2021-03-26
+flow_from,,505013,Příkazy,Olomouc,41.0,8.0,49.0,43.0,2021-03-26
+flow_from,,505188,Šternberk,Olomouc,40.0,4.0,44.0,31.0,2021-03-26
+flow_from,,540196,Loštice,Šumperk,25.0,14.0,39.0,34.0,2021-03-26
+flow_from,,552194,Slavětín,Olomouc,34.0,3.0,37.0,30.0,2021-03-26
+flow_from,,568911,Měrotín,Olomouc,32.0,3.0,35.0,29.0,2021-03-26
+flow_from,,547018,Střeň,Olomouc,24.0,10.0,34.0,29.0,2021-03-26
+flow_from,,568961,Vilémov,Olomouc,19.0,10.0,29.0,23.0,2021-03-26
+flow_from,,505161,Štěpánov,Olomouc,28.0,0.0,28.0,18.0,2021-03-26
+flow_from,,505293,Troubelice,Olomouc,16.0,8.0,24.0,19.0,2021-03-26
+flow_from,,552071,Dubčany,Olomouc,17.0,6.0,23.0,16.0,2021-03-26
+flow_from,,505501,Újezd,Olomouc,22.0,1.0,23.0,16.0,2021-03-26
+flow_from,,589560,Hvozd,Prostějov,18.0,3.0,21.0,20.0,2021-03-26
+flow_from,,554901,Křelov-Břuchotín,Olomouc,11.0,9.0,20.0,16.0,2021-03-26
+flow_from,,589705,Ludmírov,Prostějov,19.0,1.0,20.0,15.0,2021-03-26
+flow_from,,589250,Prostějov,Prostějov,20.0,0.0,20.0,16.0,2021-03-26
+flow_from,,552062,Bílsko,Olomouc,14.0,5.0,19.0,16.0,2021-03-26
+flow_from,,505218,Šumvald,Olomouc,18.0,1.0,19.0,14.0,2021-03-26
+flow_from,,552259,Olbramice,Olomouc,15.0,3.0,18.0,14.0,2021-03-26
+flow_from,,552151,Skrbeň,Olomouc,16.0,1.0,17.0,15.0,2021-03-26
+flow_from,,502545,Horka nad Moravou,Olomouc,15.0,1.0,16.0,12.0,2021-03-26
+flow_from,,505862,Žerotín,Olomouc,16.0,0.0,16.0,7.0,2021-03-26
+flow_from,,589624,Konice,Prostějov,15.0,0.0,15.0,11.0,2021-03-26
+flow_from,,589292,Bohuslavice,Prostějov,12.0,1.0,13.0,12.0,2021-03-26
+flow_from,,500852,Bohuňovice,Olomouc,12.0,1.0,13.0,6.0,2021-03-26
+flow_from,,539961,Libina,Šumperk,8.0,5.0,13.0,7.0,2021-03-26
+flow_from,,541354,Zábřeh,Šumperk,8.0,5.0,13.0,8.0,2021-03-26
+flow_from,,552038,Loučka,Olomouc,7.0,5.0,12.0,7.0,2021-03-26
+flow_from,,540480,Moravičany,Šumperk,11.0,1.0,12.0,8.0,2021-03-26
+flow_from,,552381,Nová Hradečná,Olomouc,11.0,1.0,12.0,9.0,2021-03-26
+flow_from,,597783,Rýmařov,Bruntál,12.0,0.0,12.0,7.0,2021-03-26
+flow_from,,501751,Drahanovice,Olomouc,10.0,1.0,11.0,5.0,2021-03-26
+flow_from,,523704,Šumperk,Šumperk,7.0,4.0,11.0,5.0,2021-03-26
+flow_from,,552267,Senička,Olomouc,9.0,1.0,10.0,8.0,2021-03-26
+flow_from,,501476,Dlouhá Loučka,Olomouc,9.0,0.0,9.0,7.0,2021-03-26
+flow_from,,540595,Palonín,Šumperk,5.0,4.0,9.0,7.0,2021-03-26
+flow_from,,504785,Paseka,Olomouc,5.0,4.0,9.0,4.0,2021-03-26
+flow_from,,511382,Přerov,Přerov,9.0,0.0,9.0,8.0,2021-03-26
+flow_from,,589594,Kladky,Prostějov,6.0,2.0,8.0,7.0,2021-03-26
+flow_from,,541222,Úsov,Šumperk,7.0,1.0,8.0,6.0,2021-03-26
+flow_from,,569003,Liboš,Olomouc,7.0,0.0,7.0,4.0,2021-03-26
+flow_from,,540609,Pavlov,Šumperk,5.0,2.0,7.0,6.0,2021-03-26
+flow_from,,549967,Hačky,Prostějov,6.0,0.0,6.0,6.0,2021-03-26
+flow_from,,536687,Klopina,Šumperk,6.0,0.0,6.0,6.0,2021-03-26
+flow_from,,552232,Loučany,Olomouc,6.0,0.0,6.0,5.0,2021-03-26
+flow_from,,505650,Velký Týnec,Olomouc,6.0,0.0,6.0,4.0,2021-03-26
+flow_from,,501646,Dolany,Olomouc,4.0,1.0,5.0,3.0,2021-03-26
+flow_from,,502146,Hlubočky,Olomouc,4.0,1.0,5.0,2.0,2021-03-26
+flow_from,,502405,Hnojice,Olomouc,5.0,0.0,5.0,3.0,2021-03-26
+flow_from,,549983,Polomí,Prostějov,3.0,2.0,5.0,5.0,2021-03-26
+flow_from,,540773,Postřelmov,Šumperk,4.0,1.0,5.0,4.0,2021-03-26
+flow_from,,505111,Slatinice,Olomouc,4.0,1.0,5.0,4.0,2021-03-26
+flow_from,,505269,Těšetice,Olomouc,4.0,1.0,5.0,3.0,2021-03-26
+flow_from,,505609,Velká Bystřice,Olomouc,5.0,0.0,5.0,3.0,2021-03-26
+flow_from,,568872,Charváty,Olomouc,4.0,0.0,4.0,4.0,2021-03-26
+flow_from,,597368,Horní Město,Bruntál,2.0,2.0,4.0,3.0,2021-03-26
+flow_from,,503657,Lutín,Olomouc,4.0,0.0,4.0,4.0,2021-03-26
+flow_from,,540161,Líšnice,Šumperk,3.0,1.0,4.0,4.0,2021-03-26
+flow_from,,505927,Opava,Opava,2.0,2.0,4.0,3.0,2021-03-26
+flow_from,,554821,Ostrava,Ostrava,4.0,0.0,4.0,3.0,2021-03-26
+flow_from,,589969,Rakůvka,Prostějov,4.0,0.0,4.0,4.0,2021-03-26
+flow_from,,552399,Želechovice,Olomouc,3.0,1.0,4.0,4.0,2021-03-26
+flow_from,,500801,Blatec,Olomouc,3.0,0.0,3.0,2.0,2021-03-26
+flow_from,,534927,Dubicko,Šumperk,3.0,0.0,3.0,1.0,2021-03-26
+flow_from,,502235,Hněvotín,Olomouc,3.0,0.0,3.0,2.0,2021-03-26
+flow_from,,589586,Jesenec,Prostějov,2.0,1.0,3.0,3.0,2021-03-26
+flow_from,,597457,Jiříkov,Bruntál,3.0,0.0,3.0,0.0,2021-03-26
+flow_from,,514705,Lipník nad Bečvou,Přerov,2.0,1.0,3.0,3.0,2021-03-26
+flow_from,,597678,Moravský Beroun,Olomouc,3.0,0.0,3.0,2.0,2021-03-26
+flow_from,,589829,Olšany u Prostějova,Prostějov,3.0,0.0,3.0,3.0,2021-03-26
+flow_from,,540544,Oskava,Šumperk,2.0,1.0,3.0,2.0,2021-03-26
+flow_from,,554782,Praha,Hlavní město Praha,1.0,2.0,3.0,0.0,2021-03-26
+flow_from,,547077,Samotišky,Olomouc,2.0,1.0,3.0,2.0,2021-03-26
+flow_from,,552089,Tovéř,Olomouc,3.0,0.0,3.0,2.0,2021-03-26
+flow_from,,590185,Vrbátky,Prostějov,2.0,1.0,3.0,2.0,2021-03-26
+flow_from,,541478,Zvole,Šumperk,3.0,0.0,3.0,3.0,2021-03-26
+flow_from,,552364,Ústín,Olomouc,3.0,0.0,3.0,3.0,2021-03-26
+flow_from,,525880,Bohuslavice,Šumperk,2.0,0.0,2.0,1.0,2021-03-26
+flow_from,,597180,Bruntál,Bruntál,1.0,1.0,2.0,1.0,2021-03-26
+flow_from,,500526,Bělkovice-Lašťany,Olomouc,2.0,0.0,2.0,2.0,2021-03-26
+flow_from,,584291,Břeclav,Břeclav,1.0,1.0,2.0,0.0,2021-03-26
+flow_from,,501794,Dub nad Moravou,Olomouc,2.0,0.0,2.0,2.0,2021-03-26
+flow_from,,552020,Hlušovice,Olomouc,2.0,0.0,2.0,1.0,2021-03-26
+flow_from,,569798,Horní Loděnice,Olomouc,2.0,0.0,2.0,1.0,2021-03-26
+flow_from,,536091,Hrabišín,Šumperk,1.0,1.0,2.0,1.0,2021-03-26
+flow_from,,503304,Kožušany-Tážaly,Olomouc,2.0,0.0,2.0,2.0,2021-03-26
+flow_from,,589659,Kralice na Hané,Prostějov,2.0,0.0,2.0,2.0,2021-03-26
+flow_from,,537713,Leština,Šumperk,1.0,1.0,2.0,0.0,2021-03-26
+flow_from,,540005,Lipinka,Olomouc,2.0,0.0,2.0,2.0,2021-03-26
+flow_from,,540234,Lukavice,Šumperk,1.0,1.0,2.0,1.0,2021-03-26
+flow_from,,503738,Majetín,Olomouc,2.0,0.0,2.0,2.0,2021-03-26
+flow_from,,552348,Mladějovice,Olomouc,2.0,0.0,2.0,2.0,2021-03-26
+flow_from,,569381,Mírov,Šumperk,2.0,0.0,2.0,1.0,2021-03-26
+flow_from,,540501,Nový Malín,Šumperk,1.0,1.0,2.0,1.0,2021-03-26
+flow_from,,589870,Pěnčín,Prostějov,2.0,0.0,2.0,2.0,2021-03-26
+flow_from,,517534,Radslavice,Přerov,2.0,0.0,2.0,0.0,2021-03-26
+flow_from,,540978,Ruda nad Moravou,Šumperk,2.0,0.0,2.0,1.0,2021-03-26
+flow_from,,590011,Slatinky,Prostějov,2.0,0.0,2.0,2.0,2021-03-26
+flow_from,,540986,Sobotín,Šumperk,1.0,1.0,2.0,0.0,2021-03-26
+flow_from,,570281,Stavenice,Šumperk,1.0,1.0,2.0,2.0,2021-03-26
+flow_from,,567442,Teplice,Teplice,0.0,2.0,2.0,0.0,2021-03-26
+flow_from,,551821,Tvrdkov,Bruntál,1.0,1.0,2.0,2.0,2021-03-26
+flow_from,,569445,Vikýřovice,Šumperk,1.0,1.0,2.0,1.0,2021-03-26
+flow_from,,552011,Štarnov,Olomouc,2.0,0.0,2.0,2.0,2021-03-26
+flow_from,,552356,Babice,Olomouc,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,592013,Babice,Uherské Hradiště,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,589268,Bedihošť,Prostějov,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,574309,Bezděčí u Trnávky,Svitavy,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,572519,Biskupice,Svitavy,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,599051,Bohumín,Karviná,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,525979,Bohutín,Šumperk,0.0,1.0,1.0,1.0,2021-03-26
+flow_from,,579947,Brandýs nad Orlicí,Ústí nad Orlicí,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,569437,Bratrušov,Šumperk,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,512800,Brodek u Přerova,Přerov,0.0,1.0,1.0,1.0,2021-03-26
+flow_from,,552402,Bukovany,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,532894,Bušín,Šumperk,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,547026,Bystrovany,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,592021,Bánov,Uherské Hradiště,0.0,1.0,1.0,1.0,2021-03-26
+flow_from,,589331,Březsko,Prostějov,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,597228,Břidličná,Bruntál,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,588512,Chropyně,Kroměříž,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,571164,Chrudim,Chrudim,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,539198,Dobřichovice,Praha-západ,0.0,1.0,1.0,0.0,2021-03-26
+flow_from,,589462,Drahany,Prostějov,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,570141,Drozdov,Šumperk,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,567507,Dubí,Teplice,0.0,1.0,1.0,0.0,2021-03-26
+flow_from,,589497,Dzbel,Prostějov,0.0,1.0,1.0,1.0,2021-03-26
+flow_from,,562335,Děčín,Děčín,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,574325,Gruna,Svitavy,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,535532,Hanušovice,Šumperk,0.0,1.0,1.0,0.0,2021-03-26
+flow_from,,589501,Hluchov,Prostějov,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,586021,Hodonín,Hodonín,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,507113,Holasovice,Opava,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,594130,Hrabětice,Znojmo,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,569810,Hradec Králové,Hradec Králové,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,513750,Hranice,Přerov,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,563510,Jablonec nad Nisou,Jablonec n.Nisou,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,574121,Jaroměř,Náchod,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,578151,Jaroměřice,Svitavy,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,536385,Jeseník,Jeseník,0.0,1.0,1.0,0.0,2021-03-26
+flow_from,,536521,Jindřichov,Šumperk,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,545881,Jindřichův Hradec,Jindřichův Hradec,0.0,1.0,1.0,0.0,2021-03-26
+flow_from,,503142,Jívová,Olomouc,0.0,1.0,1.0,0.0,2021-03-26
+flow_from,,536571,Kamenná,Šumperk,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,598917,Karviná,Karviná,0.0,1.0,1.0,0.0,2021-03-26
+flow_from,,514152,Kokory,Přerov,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,599565,Kopřivnice,Nový Jičín,0.0,1.0,1.0,0.0,2021-03-26
+flow_from,,598321,Kozlovice,Frýdek-Místek,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,569372,Krchleby,Šumperk,0.0,1.0,1.0,0.0,2021-03-26
+flow_from,,578282,Kunčina,Svitavy,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,583251,Kuřim,Brno-venkov,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,541982,Křivoklát,Rakovník,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,514471,Lazníky,Přerov,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,589675,Laškov,Prostějov,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,537284,Lesnice,Šumperk,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,540030,Lipová-lázně,Jeseník,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,578347,Litomyšl,Svitavy,0.0,1.0,1.0,0.0,2021-03-26
+flow_from,,540226,Loučná nad Desnou,Šumperk,0.0,1.0,1.0,0.0,2021-03-26
+flow_from,,552216,Luběnice,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,507971,Ludgeřovice,Opava,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,588733,Lutopecny,Kroměříž,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,569844,Lužice,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,586358,Lužice,Hodonín,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,578371,Malíkov,Svitavy,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,578444,Moravská Třebová,Svitavy,0.0,1.0,1.0,0.0,2021-03-26
+flow_from,,554944,Mrsklesy,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,500160,Město Libavá,Olomouc,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,515787,Nelešovice,Přerov,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,589811,Ochoz,Prostějov,0.0,1.0,1.0,0.0,2021-03-26
+flow_from,,553000,Oplocany,Přerov,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,500020,Petrov nad Desnou,Šumperk,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,599085,Petřvald,Karviná,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,589896,Plumlov,Prostějov,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,594644,Podmolí,Znojmo,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,540731,Police,Šumperk,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,549401,Pozlovice,Zlín,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,589918,Prostějovičky,Prostějov,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,589934,Přemyslovice,Prostějov,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,589951,Raková u Konice,Prostějov,0.0,1.0,1.0,1.0,2021-03-26
+flow_from,,540871,Rohle,Šumperk,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,540919,Rovensko,Šumperk,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,582280,Rozsíčka,Blansko,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,544841,Rožnov pod Radhoštěm,Vsetín,0.0,1.0,1.0,1.0,2021-03-26
+flow_from,,551945,Rudná pod Pradědem,Bruntál,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,540854,Rájec,Šumperk,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,517887,Stará Ves,Přerov,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,590053,Stařechovice,Prostějov,0.0,1.0,1.0,1.0,2021-03-26
+flow_from,,569054,Strukov,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,544914,Střelná,Vsetín,0.0,1.0,1.0,0.0,2021-03-26
+flow_from,,552887,Stříbrnice,Přerov,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,590088,Suchdol,Prostějov,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,541125,Svébohov,Šumperk,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,598810,Třinec,Frýdek-Místek,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,582531,Uhřice,Blansko,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,545058,Valašské Meziříčí,Vsetín,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,505668,Velký Újezd,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,500259,Veřovice,Nový Jičín,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,578975,Vranová Lhota,Svitavy,0.0,1.0,1.0,1.0,2021-03-26
+flow_from,,592889,Vyškov,Vyškov,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,552119,Věrovany,Olomouc,0.0,1.0,1.0,1.0,2021-03-26
+flow_from,,585068,Zlín,Zlín,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,547514,Zábeštní Lhota,Přerov,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,579777,Úpice,Trutnov,1.0,0.0,1.0,0.0,2021-03-26
+flow_from,,589403,Čelechovice na Hané,Prostějov,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,554103,Řídeč,Olomouc,1.0,0.0,1.0,1.0,2021-03-26
+flow_from,,541168,Štíty,Šumperk,1.0,0.0,1.0,1.0,2021-03-26
