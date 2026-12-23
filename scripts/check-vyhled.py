@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 from xml.etree import ElementTree
 
-SECTION = "vyhled-2040"
+SECTION = "data"
 SITEMAP_URL = f"https://litovle.cz/{SECTION}/"
 SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 
@@ -24,12 +24,27 @@ def main():
         for file in outlook.rglob("*")
         if file.is_file()
     } - {"manifest.json"}
-    if actual != expected.keys():
+    # GitHub Pages renders Markdown without front matter (jekyll-optional-front-matter,
+    # jekyll-readme-index) next to the original file. Only those renderings of Markdown
+    # files listed in the manifest are tolerated; the originals are still checked.
+    rendered = set()
+    for name in expected:
+        path = Path(name)
+        if path.suffix != ".md":
+            continue
+        if path.name == "README.md":
+            if path.parent != Path("."):
+                rendered.add((path.parent / "index.html").as_posix())
+        else:
+            rendered.add((path.with_suffix("") / "index.html").as_posix())
+    missing = expected.keys() - actual
+    extra = actual - expected.keys() - rendered
+    if missing or extra:
         raise SystemExit(
             f"Outlook file inventory differs from manifest: "
-            f"missing {sorted(expected.keys() - actual)}, extra {sorted(actual - expected.keys())}"
+            f"missing {sorted(missing)}, extra {sorted(extra)}"
         )
-    for name in sorted(actual):
+    for name in sorted(actual & expected.keys()):
         with (outlook / name).open("rb") as stream:
             checksum = hashlib.file_digest(stream, "sha256").hexdigest()
         if checksum != expected[name]["sha256"]:

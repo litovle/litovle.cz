@@ -45,7 +45,7 @@ description: "Nezávislá občanská iniciativa propojující město, lidi a tec
 <div class="item-card landing-card">
     <h2>Litovel do roku 2040</h2>
     <p>Jak se může změnit počet obyvatel, potřeba bydlení a příjmy města. Výhled doplňují grafy, mapy a zdroje.</p>
-    <a class="button" href="{{ '/vyhled-2040/' | relative_url }}">Prohlédnout výhled</a>
+    <a class="button" href="{{ '/data/' | relative_url }}">Prohlédnout výhled</a>
 </div>
 
 <div class="item-card landing-card">
