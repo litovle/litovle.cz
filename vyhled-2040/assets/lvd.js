@@ -1457,7 +1457,14 @@
           if (pts.length === 2 && typeof pts[0] === "number") pts = [pts];
           node = el("g", { class: "geo-feature-point" }, g, true);
           pts.forEach(function (pt) {
-            el("circle", { cx: pt[0], cy: pt[1], r: "2.2", fill: layer.color, "fill-opacity": "0.75" }, node, true);
+            var circle = { cx: pt[0], cy: pt[1], r: String(style.point_radius || 2.2), fill: layer.color, "fill-opacity": "0.75" };
+            if (style.point_radius) {
+              circle["fill-opacity"] = "0.95";
+              circle.stroke = "#ffffff";
+              circle["stroke-width"] = "1.2";
+              circle["vector-effect"] = "non-scaling-stroke";
+            }
+            el("circle", circle, node, true);
           });
         } else {
           return;

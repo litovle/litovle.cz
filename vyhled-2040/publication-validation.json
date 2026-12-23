@@ -1,5 +1,5 @@
 {
-  "analytical_fingerprint": "b2ae8dc957a1c616c823c42ce53c7004e5f09db82638f04721f25cae50518314",
+  "analytical_fingerprint": "9d20f8b94fc243d510924c399c4e144d7531f37a620b344e5cbab6e5ffe1a99d",
   "checks": [
     {
       "check_id": "composition_input_verified",
@@ -10,14 +10,14 @@
     },
     {
       "check_id": "upstream_dependency_verification",
-      "detail": "verified upstream runs: 9; summary-only fallback domains: []",
+      "detail": "verified upstream runs: 13; summary-only fallback domains: []",
       "problem_count": 0,
       "problems": [],
       "status": "passed"
     },
     {
       "check_id": "numerical_claims_consistent",
-      "detail": "5036 claims checked against validated findings and registers",
+      "detail": "6817 claims checked against validated findings and registers",
       "problem_count": 0,
       "problems": [],
       "status": "passed"
@@ -66,7 +66,7 @@
     },
     {
       "check_id": "geospatial_assets_valid",
-      "detail": "verified presentation layers: 26; CRS and simplification documented",
+      "detail": "verified presentation layers: 33; CRS and simplification documented",
       "problem_count": 0,
       "problems": [],
       "status": "passed"
@@ -93,12 +93,12 @@
       "status": "passed"
     }
   ],
-  "claim_count": 5036,
+  "claim_count": 6817,
   "composition_contract_version": "2.1.0",
   "excluded_unusable_findings": 8226,
   "geospatial_presentation": {
     "available": true,
-    "layers": 26,
+    "layers": 33,
     "presentation_only": {
       "constraint_layer_grouping": "Derived from verified constraint source/layer identifiers at build time; unavailable or empty categories are not offered as map layers.",
       "crs_analytical": "EPSG:5514 (authoritative upstream geometry is preserved outside presentation)",
@@ -114,6 +114,6 @@
   "publisher_authorized": true,
   "release_state": "approved_public_edition",
   "status": "passed",
-  "total_composition_findings": 29161,
-  "usable_evidence_count": 20935
+  "total_composition_findings": 34660,
+  "usable_evidence_count": 26434
 }
