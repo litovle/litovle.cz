@@ -10,7 +10,7 @@ description: "Nezávislá občanská iniciativa propojující město, lidi a tec
 <section class="landing-section">
     <h2>Co tu najdete</h2>
     <p>
-        Praktické odkazy pro Litovel na jednom místě: svoz odpadu, aplikace, usnesení, zastupitelstvo a novinky.
+        Praktické odkazy pro Litovel na jednom místě: svoz odpadu, aplikace, usnesení, zastupitelstvo, data o městě a novinky.
     </p>
 </section>
 
@@ -43,9 +43,9 @@ description: "Nezávislá občanská iniciativa propojující město, lidi a tec
 </div>
 
 <div class="item-card landing-card">
-    <h2>Litovel do roku 2040</h2>
-    <p>Jak se může změnit počet obyvatel, potřeba bydlení a příjmy města. Výhled doplňují grafy, mapy a zdroje.</p>
-    <a class="button" href="{{ '/data/' | relative_url }}">Prohlédnout výhled</a>
+    <h2>📊 Litovel v datech</h2>
+    <p>Obyvatelé, bydlení, peníze města, služby a území v grafech a mapách. Součástí je výhled do roku 2040.</p>
+    <a class="button" href="{{ '/data/' | relative_url }}">Prohlédnout data</a>
 </div>
 
 <div class="item-card landing-card">

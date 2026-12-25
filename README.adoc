@@ -4,7 +4,9 @@
 
 Tento repozitář obsahuje zdrojové kódy a datové pipeline pro neoficiální, plně statický web, který zpřehledňuje veřejně dostupné informace města Litovel.
 
-Projekt nevytváří nový obsah ani neinterpretuje data. Pouze strukturuje a zobrazuje již publikované městské podklady tak, aby byly dlouhodobě přehledné, vyhledatelné a snadno dostupné.
+Projekt strukturuje a zobrazuje již publikované městské podklady tak, aby byly dlouhodobě přehledné, vyhledatelné a snadno dostupné. Rozhodnutí města nehodnotí ani nevykládá.
+
+Vlastní výpočty, například výhled do roku 2040, jsou vždy označené a mají uvedený postup, zdroje a omezení.
 
 == Co web nabízí
 
@@ -79,6 +81,19 @@ dokumentace datové pipeline.
 Více informací:
 https://github.com/litovle/usneseni-mesta
 
+=== Litovel v datech
+
+Sekce `/data/` ukazuje data o obyvatelích, bydlení, financích, službách a území města
+v grafech, tabulkách a mapách. Její součástí je výhled do roku 2040: podmíněné scénáře
+vypočtené projektem, nikoli předpověď ani stanovisko města.
+
+Stránky vytváří `municipal-development-framework` a do `data/` se importují beze změn.
+Shodu s manifestem ověřuje `scripts/check-vyhled.py`, proto se soubory v `data/` neupravují
+ručně. Důvody popisuje `docs/adr/0001-vzhled-dat-urcuje-framework.md`.
+
+Více informací:
+https://github.com/honza-kasik/municipal-development-framework
+
 === Svoz odpadu
 
 Přehled svozu odpadu podle ulic, postavený nad veřejně dostupnými podklady města Litovel.
@@ -95,8 +110,8 @@ Projekt je otevřen spolupráci a dalším příspěvkům, ať už ve formě tec
 Spolupráce je vítána především v oblastech, které podporují dlouhodobou udržitelnost projektu, transparentnost zpracování dat
 a technickou jednoduchost řešení.
 
-Projekt si zachovává nekomerční a nepolitický charakter. Příspěvky by měly respektovat skutečnost, že cílem není interpretace obsahu,
-ale jeho zpřehlednění a dlouhodobá dostupnost.
+Projekt si zachovává nekomerční a nepolitický charakter. Příspěvky by měly respektovat skutečnost, že cílem není hodnocení rozhodnutí města,
+ale zpřehlednění veřejných informací a jejich dlouhodobá dostupnost.
 
 Projekt a veškeré odkazované projekty jsou vedeny transparentně a veškeré změny jsou veřejně dohledatelné v historii konkrétního repozitáře.
 
