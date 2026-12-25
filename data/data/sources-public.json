@@ -860,7 +860,7 @@
       "license": "Otevřená data CIS JŘ, Ministerstvo dopravy",
       "provider": "Ministerstvo dopravy, CIS JŘ",
       "reference_period": "current national bus timetable export",
-      "sha256": "bf3e49ca911a8d102914460f7a48143500a4d196abcbd1db4c52e05788fdb629",
+      "sha256": "2e465851bb0715ee9ec90d646dc4f5be7e76a34b7a56568e5f66b74fcffdd3ac",
       "status": "available",
       "url": "ftp://ftp.cisjr.cz/JDF/JDF.zip",
       "used_by": [
@@ -874,7 +874,7 @@
       "license": "Otevřená data CIS JŘ, Ministerstvo dopravy",
       "provider": "Ministerstvo dopravy, CIS JŘ",
       "reference_period": "current national bus timetable export",
-      "sha256": "a6e078cf39be9fb608662d16cb0956e66fd91442e63f179b18260f8f525d4bb5",
+      "sha256": "5d6e308b4b4f3ce5f65ea38ac98585d453bf59571966ab442f415dc4d90921c5",
       "status": "available",
       "url": "ftp://ftp.cisjr.cz/netex/NeTEx_VerejnaLinkovaDoprava.zip",
       "used_by": [
@@ -902,7 +902,7 @@
       "license": "Otevřená data CIS JŘ, Ministerstvo dopravy",
       "provider": "Ministerstvo dopravy, CIS JŘ",
       "reference_period": "national rail timetable NeTEx_GVD2027_updates_2026-12.zip",
-      "sha256": "014d59421e8ed695eb3a5518af620d45705e147f560d1757d5eeb7a39f397fad",
+      "sha256": "8f59ce36883c3d7451ff93b8a66c69c4d21e250e6bf1a49e94fb6b91a541f394",
       "status": "available",
       "url": "ftp://ftp.cisjr.cz/netex/NeTEx_GVD2027_updates_2026-12.zip",
       "used_by": [
@@ -3004,6 +3004,20 @@
       "url": "https://vdp.cuzk.gov.cz/vymenny_format/csv/20261130_OB_ADR_csv.zip",
       "used_by": [
         "services",
+        "transport"
+      ]
+    },
+    "ruian_boundaries_20261130": {
+      "direct_domains": [
+        "transport"
+      ],
+      "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
+      "provider": "Český úřad zeměměřický a katastrální",
+      "reference_period": "RÚIAN cadastral areas valid on 20261130",
+      "sha256": "860b4e2cf25b4478cbacf00b8a844c0d7616f053b61aef6febaef3cab9c8ebdd",
+      "status": "available",
+      "url": "https://vdp.cuzk.gov.cz/vymenny_format/soucasna/20261130_ST_UKSG.xml.zip",
+      "used_by": [
         "transport"
       ]
     },

@@ -10,7 +10,11 @@
   "use strict";
   document.documentElement.classList.add("has-js");
   var NS = "http://www.w3.org/2000/svg";
-  var COLORS = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2"];
+  // The palette lives in styles.css (--chart-*), shared with the charts drawn by Python.
+  var rootStyle = getComputedStyle(document.documentElement);
+  function token(name) { return rootStyle.getPropertyValue(name).trim(); }
+  var COLORS = [1, 2, 3, 4, 5, 6, 7].map(function (n) { return token("--chart-" + n); });
+  var CONTEXT = token("--chart-context");
   var MAX_EXTRA = 6;
 
   function el(tag, attrs, parent, svg) {
@@ -43,6 +47,203 @@
     for (var t = start; t <= hi + step * 0.5; t += step) ticks.push(Math.round(t / step) * step);
     return ticks;
   }
+
+  // Colours in fixed order from ``first``; past the palette they repeat with a line pattern.
+  // The first colour always belongs to the main line.
+  function styleLines(lines, first) {
+    var patterns = ["", "1 6", "8 4", "10 4 2 4", "4 3"], free = COLORS.length - first, used = 0;
+    lines.forEach(function (l) {
+      l.color = l.main ? COLORS[0] : COLORS[first + used % free];
+      if (l.main) return;
+      l.pattern = patterns[Math.floor(used / free) % patterns.length] || l.pattern;
+      used += 1;
+    });
+  }
+
+  function lineSwatch(l, parent) {
+    var swatch = el("svg", { class: "lvd-swatch", viewBox: "0 0 24 6", "aria-hidden": "true" },
+      parent, true);
+    var line = el("line", { x1: 2, x2: 22, y1: 3, y2: 3, class: "lvd-line", stroke: l.color },
+      swatch, true);
+    if (l.pattern) line.setAttribute("stroke-dasharray", l.pattern);
+  }
+
+  function lineValues(data) {
+    var all = [];
+    data.lines.forEach(function (l) { l.values.forEach(function (v) { if (v !== null) all.push(v); }); });
+    if (data.band) {
+      ["q1", "q3", "median"].forEach(function (k) {
+        data.band[k].forEach(function (v) { if (v !== null) all.push(v); });
+      });
+    }
+    return all;
+  }
+
+  /* The only line-chart drawing in the scripts: axes, band, lines, last values and legend. */
+  function drawLines(svg, legend, data) {
+    var all = lineValues(data);
+    var lo = Math.min.apply(null, all), hi = Math.max.apply(null, all);
+    if (data.zero) { lo = Math.min(lo, 0); hi = Math.max(hi, 0); }
+    var ticks = niceTicks(lo, hi, 5);
+    lo = Math.min(lo, ticks[0]); hi = Math.max(hi, ticks[ticks.length - 1]);
+    // Draw at the real width so that text stays readable on phones (12 px at scale 1).
+    var avail = Math.round((svg.parentNode && svg.parentNode.clientWidth) || 760);
+    var W = Math.max(300, Math.min(760, avail)), narrow = W < 520;
+    var H = narrow ? 300 : 380;
+    var m = narrow ? { l: 46, r: 92, t: 12, b: 30 } : { l: 70, r: 150, t: 14, b: 34 };
+    // The left margin grows with the longest axis number so that "30 000" is never cut off.
+    var longest = Math.max.apply(null, ticks.map(function (t) { return fmt(t, 0).length; }));
+    m.l = Math.max(m.l, longest * 7 + 14);
+    // Every line ends with its last value; the names are in the legend below the chart.
+    var ends = data.lines.map(function (l) { return l.values; });
+    if (data.band) ends.push(data.band.median);
+    m.r = 20 + 7.5 * Math.max.apply(null, ends.map(function (values) {
+      var last = values.filter(function (v) { return v !== null; }).pop();
+      return last === undefined ? 1 : fmt(last, data.digits).length;
+    }));
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+    var n = data.years.length;
+    var x = function (i) { return m.l + (n === 1 ? 0 : (i * (W - m.l - m.r)) / (n - 1)); };
+    var y = function (v) { return m.t + ((hi - v) * (H - m.t - m.b)) / (hi - lo); };
+    var axes = el("g", { class: "lvd-axes" }, svg, true);
+    ticks.forEach(function (t) {
+      el("line", { x1: m.l, x2: W - m.r, y1: y(t), y2: y(t), class: t === 0 ? "zero" : "grid" },
+        axes, true);
+      el("text", { x: m.l - 8, y: y(t) + 4, "text-anchor": "end", text: fmt(t, 0) }, axes, true);
+    });
+    var step = n > 30 ? 10 : n > 12 ? (narrow ? 10 : 5) : n > 6 ? 2 : 1;
+    // Keep endpoint labels and use the rendered text widths to space interior labels.
+    function yearLabel(i) {
+      return el("text", { x: x(i), y: H - 10, "text-anchor": "middle",
+        class: "lvd-year-tick", text: data.years[i] }, axes, true);
+    }
+    var firstYear = yearLabel(0);
+    if (n > 1) {
+      var lastYear = yearLabel(n - 1);
+      var padding = 8;
+      var previousRight = x(0) + firstYear.getComputedTextLength() / 2;
+      var lastLeft = x(n - 1) - lastYear.getComputedTextLength() / 2;
+      for (var i = 1; i < n - 1; i++) {
+        if (data.years[i] % step !== 0) continue;
+        var label = yearLabel(i);
+        var half = label.getComputedTextLength() / 2;
+        if (x(i) - half < previousRight + padding || x(i) + half > lastLeft - padding) {
+          axes.removeChild(label);
+        } else {
+          previousRight = x(i) + half;
+        }
+      }
+      axes.appendChild(lastYear);
+    }
+    function pathFor(vals) {
+      var d = "", pen = false;
+      vals.forEach(function (v, i) {
+        if (v === null) { pen = false; return; }
+        d += (pen ? "L" : "M") + x(i).toFixed(1) + " " + y(v).toFixed(1);
+        pen = true;
+      });
+      return d;
+    }
+    if (data.band) {
+      var top = "", bottom = "";
+      var segs = [], cur = [];
+      data.years.forEach(function (_, i) {
+        if (data.band.q1[i] === null || data.band.q3[i] === null) {
+          if (cur.length) segs.push(cur); cur = [];
+        } else cur.push(i);
+      });
+      if (cur.length) segs.push(cur);
+      segs.forEach(function (seg) {
+        top = seg.map(function (i, k) {
+          return (k ? "L" : "M") + x(i).toFixed(1) + " " + y(data.band.q3[i]).toFixed(1);
+        }).join("");
+        bottom = seg.slice().reverse().map(function (i) {
+          return "L" + x(i).toFixed(1) + " " + y(data.band.q1[i]).toFixed(1);
+        }).join("");
+        el("path", { d: top + bottom + "Z", class: "lvd-band" }, svg, true);
+      });
+      el("path", { d: pathFor(data.band.median), class: "lvd-median" }, svg, true);
+    }
+    var labels = [];
+    data.lines.forEach(function (l) {
+      var p = el("path", { d: pathFor(l.values), class: "lvd-line" + (l.main ? " main" : ""),
+        stroke: l.color }, svg, true);
+      if (l.pattern) p.setAttribute("stroke-dasharray", l.pattern);
+      var last = -1;
+      l.values.forEach(function (v, i) { if (v !== null) last = i; });
+      if (last >= 0) labels.push({ y: y(l.values[last]), text: fmt(l.values[last], data.digits), color: l.color,
+        x: x(last) });
+      l.values.forEach(function (v, i) {
+        var prev = i > 0 ? l.values[i - 1] : null, next = i < n - 1 ? l.values[i + 1] : null;
+        if (v !== null && prev === null && next === null) {
+          el("circle", { cx: x(i), cy: y(v), r: 3.5, fill: l.color }, svg, true);
+        }
+      });
+    });
+    if (data.band) {
+      var lastB = -1;
+      data.band.median.forEach(function (v, i) { if (v !== null) lastB = i; });
+      if (lastB >= 0) labels.push({ y: y(data.band.median[lastB]), x: x(lastB),
+        text: fmt(data.band.median[lastB], data.digits), color: CONTEXT });
+    }
+    function endMark(lab) {
+      el("circle", { cx: lab.x, cy: lab.y, r: 4, fill: lab.color, class: "lvd-dot" }, svg, true);
+    }
+    // A line that ends before the last year (observed values next to scenarios) is labelled at
+    // its end point, not at the right edge, so that no leader suggests a continuation.
+    var inner = labels.filter(function (lab) { return lab.x < W - m.r - 2; });
+    labels = labels.filter(function (lab) { return lab.x >= W - m.r - 2; });
+    inner.forEach(function (lab) {
+      endMark(lab);
+      el("text", { x: lab.x - 4, y: lab.y + 20, "text-anchor": "end", class: "chart-end-value",
+        text: lab.text }, svg, true);
+    });
+    labels.sort(function (a, b) { return a.y - b.y; });
+    var previousY = null;
+    labels.forEach(function (lab) {
+      endMark(lab);
+      var textY = previousY === null ? lab.y : Math.max(lab.y, previousY + 14);
+      previousY = textY;
+      if (textY - lab.y > 3 && labels.length <= 10) {
+        el("line", { x1: lab.x + 5, x2: lab.x + 11, y1: lab.y, y2: textY, stroke: lab.color,
+          class: "lvd-leader" }, svg, true);
+      }
+      if (labels.length <= 10) el("text", { x: lab.x + 13, y: textY + 4, class: "chart-end-value", text: lab.text }, svg,
+        true);
+    });
+    legend.innerHTML = "";
+    data.lines.forEach(function (l) {
+      var item = el("li", null, legend);
+      lineSwatch(l, item);
+      item.appendChild(document.createTextNode(l.name));
+    });
+    if (data.band) {
+      var bandItem = el("li", null, legend);
+      el("span", { class: "lvd-band-swatch", "aria-hidden": "true" }, bandItem);
+      bandItem.appendChild(document.createTextNode(data.band.name));
+    }
+    return { x: x, y: y, data: data, m: m, W: W, H: H, lo: lo };
+  }
+
+  window.LVD = window.LVD || {};
+  window.LVD.lines = { style: styleLines, draw: drawLines };
+
+  /* The only bar drawing in the scripts, same markup as chart_components.bar_row.
+   * Positions are percent of the track; a row without a kind draws no mark. */
+  function barRow(list, row) {
+    var li = el("li", row.title ? { title: row.title } : null, list);
+    el("span", { class: "bar-label", text: row.label }, li);
+    var line = el("span", { class: "bar-line" }, el("span", { class: "bar-body" }, li));
+    var track = el("span", { class: "bar-track", "aria-hidden": "true" }, line);
+    track.style.setProperty("--bar-zero", row.zero.toFixed(2) + "%");
+    if (row.kind) {
+      var mark = el("span", { class: "bar-mark bar-" + row.kind }, track);
+      mark.style.left = row.left.toFixed(2) + "%";
+      mark.style.width = Math.max(0, row.width).toFixed(2) + "%";
+    }
+    el("span", { class: "bar-value", text: row.text }, line);
+  }
+  window.LVD.barRow = barRow;
 
   function uid(prefix) {
     uid.n = (uid.n || 0) + 1;
@@ -145,14 +346,6 @@
 
   // Line-end labels must stay whole words: "F: počet obyvatel…" becomes "F" (the legend
   // carries the full name), "Skutečnost podle ČSÚ" becomes "Skutečnost".
-  function shortLabel(text, max) {
-    if (text.length <= max) return text;
-    var code = /^([A-Z0-9]{1,3}):\s/.exec(text);
-    if (code) return code[1];
-    var cut = text.lastIndexOf(" ", max);
-    return cut > 3 ? text.slice(0, cut) : text.slice(0, max - 1) + "…";
-  }
-
   /* A collapsible settings panel opened by a button (S33 §1). The panel follows the button,
    * so opening it never moves content above the reader's position. Esc closes it. */
   function settings(root, toolbar, label) {
@@ -395,20 +588,18 @@
     var lines = s.entities.map(function (code) {
       var vals = (v.values[code] || []).slice(i0, i1 + 1);
       return {
-        code: code, name: d.entities[code], values: vals, color: COLORS[0],
-        main: code === d.highlight, dash: styles[code] === "dash"
+        code: code, name: d.entities[code], values: vals,
+        main: code === d.highlight, pattern: styles[code] === "dash" ? "6 4" : ""
       };
     });
-    var colorIndex = 1;
-    lines.forEach(function (l) {
-      if (!l.main) { l.color = COLORS[colorIndex % 7]; colorIndex += 1; }
-    });
+    styleLines(lines, 1);
     var bandData = null;
     if (s.band && v.bands && v.bands[s.band]) {
       var b = v.bands[s.band];
       bandData = {
         median: b.median.slice(i0, i1 + 1), q1: b.q1.slice(i0, i1 + 1),
-        q3: b.q3.slice(i0, i1 + 1), n: b.n.slice(i0, i1 + 1), label: d.groups[s.band].short
+        q3: b.q3.slice(i0, i1 + 1), n: b.n.slice(i0, i1 + 1), label: d.groups[s.band].short,
+        name: d.groups[s.band].label + ": medián a prostřední polovina obcí"
       };
     }
     return { years: years, lines: lines, band: bandData, unit: v.unit, digits: v.digits,
@@ -429,13 +620,7 @@
       this.tableWrap.innerHTML = "";
       return;
     }
-    var all = [];
-    data.lines.forEach(function (l) { l.values.forEach(function (v) { if (v !== null) all.push(v); }); });
-    if (data.band) {
-      ["q1", "q3", "median"].forEach(function (k) {
-        data.band[k].forEach(function (v) { if (v !== null) all.push(v); });
-      });
-    }
+    var all = lineValues(data);
     this.title.textContent = ind.label + " (" + data.unit + "), " + data.years[0] + "–" +
       data.years[data.years.length - 1];
     if (!all.length) {
@@ -449,141 +634,11 @@
     }).map(function (l) { return l.name; });
     this.message.textContent = missing.length ?
       "Bez údajů pro tento ukazatel: " + missing.join(", ") + "." : "";
-    var lo = Math.min.apply(null, all), hi = Math.max.apply(null, all);
-    if (data.zero) { lo = Math.min(lo, 0); hi = Math.max(hi, 0); }
-    var ticks = niceTicks(lo, hi, 5);
-    lo = Math.min(lo, ticks[0]); hi = Math.max(hi, ticks[ticks.length - 1]);
-    // Draw at the real width so that text stays readable on phones (12 px at scale 1).
-    var avail = Math.round((this.svg.parentNode && this.svg.parentNode.clientWidth) || 760);
-    var W = Math.max(300, Math.min(760, avail)), narrow = W < 520;
-    var H = narrow ? 300 : 380;
-    var m = narrow ? { l: 46, r: 92, t: 12, b: 30 } : { l: 70, r: 150, t: 14, b: 34 };
-    // The left margin grows with the longest axis number so that "30 000" is never cut off.
-    var longest = Math.max.apply(null, ticks.map(function (t) { return fmt(t, 0).length; }));
-    m.l = Math.max(m.l, longest * 7 + 14);
-    var maxLabel = narrow ? 12 : 22;
-    svg.setAttribute("viewBox", "0 0 " + W + " " + H);
-    this.width = W;
-    var n = data.years.length;
-    var x = function (i) { return m.l + (n === 1 ? 0 : (i * (W - m.l - m.r)) / (n - 1)); };
-    var y = function (v) { return m.t + ((hi - v) * (H - m.t - m.b)) / (hi - lo); };
-    this.geom = { x: x, y: y, data: data, m: m, W: W, H: H };
-    var axes = el("g", { class: "lvd-axes" }, svg, true);
-    ticks.forEach(function (t) {
-      el("line", { x1: m.l, x2: W - m.r, y1: y(t), y2: y(t), class: t === 0 ? "zero" : "grid" },
-        axes, true);
-      el("text", { x: m.l - 8, y: y(t) + 4, "text-anchor": "end", text: fmt(t, 0) }, axes, true);
-    });
-    var step = n > 30 ? 10 : n > 12 ? (narrow ? 10 : 5) : n > 6 ? 2 : 1;
-    // Keep endpoint labels and use the rendered text widths to space interior labels.
-    function yearLabel(i) {
-      return el("text", { x: x(i), y: H - 10, "text-anchor": "middle",
-        class: "lvd-year-tick", text: data.years[i] }, axes, true);
-    }
-    var firstYear = yearLabel(0);
-    if (n > 1) {
-      var lastYear = yearLabel(n - 1);
-      var padding = 8;
-      var previousRight = x(0) + firstYear.getComputedTextLength() / 2;
-      var lastLeft = x(n - 1) - lastYear.getComputedTextLength() / 2;
-      for (var i = 1; i < n - 1; i++) {
-        if (data.years[i] % step !== 0) continue;
-        var label = yearLabel(i);
-        var half = label.getComputedTextLength() / 2;
-        if (x(i) - half < previousRight + padding || x(i) + half > lastLeft - padding) {
-          axes.removeChild(label);
-        } else {
-          previousRight = x(i) + half;
-        }
-      }
-      axes.appendChild(lastYear);
-    }
-    function pathFor(vals) {
-      var d = "", pen = false;
-      vals.forEach(function (v, i) {
-        if (v === null) { pen = false; return; }
-        d += (pen ? "L" : "M") + x(i).toFixed(1) + " " + y(v).toFixed(1);
-        pen = true;
-      });
-      return d;
-    }
-    if (data.band) {
-      var top = "", bottom = "";
-      var segs = [], cur = [];
-      data.years.forEach(function (_, i) {
-        if (data.band.q1[i] === null || data.band.q3[i] === null) {
-          if (cur.length) segs.push(cur); cur = [];
-        } else cur.push(i);
-      });
-      if (cur.length) segs.push(cur);
-      segs.forEach(function (seg) {
-        top = seg.map(function (i, k) {
-          return (k ? "L" : "M") + x(i).toFixed(1) + " " + y(data.band.q3[i]).toFixed(1);
-        }).join("");
-        bottom = seg.slice().reverse().map(function (i) {
-          return "L" + x(i).toFixed(1) + " " + y(data.band.q1[i]).toFixed(1);
-        }).join("");
-        el("path", { d: top + bottom + "Z", class: "lvd-band" }, svg, true);
-      });
-      el("path", { d: pathFor(data.band.median), class: "lvd-median" }, svg, true);
-    }
-    var labels = [];
-    data.lines.forEach(function (l) {
-      var p = el("path", { d: pathFor(l.values), class: "lvd-line" + (l.main ? " main" : ""),
-        stroke: l.color }, svg, true);
-      if (l.dash) p.setAttribute("stroke-dasharray", "6 4");
-      var last = -1;
-      l.values.forEach(function (v, i) { if (v !== null) last = i; });
-      if (last >= 0) labels.push({ y: y(l.values[last]), text: l.name, color: l.color,
-        x: x(last) });
-      l.values.forEach(function (v, i) {
-        var prev = i > 0 ? l.values[i - 1] : null, next = i < n - 1 ? l.values[i + 1] : null;
-        if (v !== null && prev === null && next === null) {
-          el("circle", { cx: x(i), cy: y(v), r: 3.5, fill: l.color }, svg, true);
-        }
-      });
-    });
-    if (data.band) {
-      var lastB = -1;
-      data.band.median.forEach(function (v, i) { if (v !== null) lastB = i; });
-      if (lastB >= 0) labels.push({ y: y(data.band.median[lastB]), x: x(lastB),
-        text: "medián " + data.band.label, color: "#666666" });
-    }
-    // A line that ends before the last year (observed values next to scenarios) is labelled at
-    // its end point, not at the right edge, so that no leader suggests a continuation.
-    var inner = labels.filter(function (lab) { return lab.x < W - m.r - 2; });
-    labels = labels.filter(function (lab) { return lab.x >= W - m.r - 2; });
-    inner.forEach(function (lab) {
-      var name = shortLabel(lab.text, maxLabel);
-      el("text", { x: lab.x - 4, y: lab.y + 20, "text-anchor": "end", class: "lvd-label",
-        text: name }, svg, true);
-    });
-    labels.sort(function (a, b) { return a.y - b.y; });
-    for (var i = 1; i < labels.length; i++) {
-      if (labels[i].y - labels[i - 1].y < 13) labels[i].y = labels[i - 1].y + 13;
-    }
-    labels.forEach(function (lab) {
-      var name = shortLabel(lab.text, maxLabel);
-      el("text", { x: W - m.r + 8, y: lab.y + 4, class: "lvd-label", text: name }, svg, true);
-      el("line", { x1: lab.x + 3, x2: W - m.r + 5, y1: lab.y, y2: lab.y, stroke: lab.color,
-        class: "lvd-leader" }, svg, true);
-    });
+    var geom = this.geom = drawLines(svg, this.legend, data);
+    this.width = geom.W;
     this.cursor = el("g", { class: "lvd-cursor", visibility: "hidden" }, svg, true);
-    data.lines.forEach(function (l) {
-      var item = el("li", null, this.legend);
-      var sw = el("span", { class: "lvd-swatch" + (l.dash ? " dash" : ""), "aria-hidden": "true" },
-        item);
-      sw.style.borderColor = l.color;
-      item.appendChild(document.createTextNode(l.name));
-    }, this);
-    if (data.band) {
-      var bi = el("li", null, this.legend);
-      el("span", { class: "lvd-swatch band", "aria-hidden": "true" }, bi);
-      bi.appendChild(document.createTextNode(
-        this.data.groups[this.state.band].label + ": medián a prostřední polovina obcí"));
-    }
     var notes = [];
-    if (!data.zero && lo > 0) notes.push("Svislá osa nezačíná nulou.");
+    if (!data.zero && geom.lo > 0) notes.push("Svislá osa nezačíná nulou.");
     notes.push("Zdroj: " + this.data.source);
     this.note.textContent = notes.join(" ");
     svg.setAttribute("aria-label", this.title.textContent + ". " + this.summary(data) +
@@ -652,18 +707,17 @@
       if (v !== null) {
         el("circle", { cx: g.x(i), cy: g.y(v), r: 4.5, fill: l.color, class: "lvd-dot" }, c, true);
       }
-      rows.push([l.name, fmt(v, data.digits), l.color]);
+      rows.push([l.name, fmt(v, data.digits), l]);
     });
     if (data.band) rows.push(["medián " + data.band.label, fmt(data.band.median[i], data.digits),
-      "#666666"]);
+      { color: CONTEXT, pattern: "4 3" }]);
     var tip = this.tooltip;
     tip.innerHTML = "";
     el("strong", { text: String(data.years[i]) }, tip);
     var ul = el("ul", null, tip);
     rows.forEach(function (r) {
       var li = el("li", null, ul);
-      var sw = el("span", { class: "lvd-swatch", "aria-hidden": "true" }, li);
-      sw.style.borderColor = r[2];
+      lineSwatch(r[2], li);
       li.appendChild(document.createTextNode(r[0] + ": " + r[1]));
     });
     tip.hidden = false;
@@ -721,326 +775,20 @@
 
   /* ------------------------------------------------------------ map */
 
-  var STATUS_LABEL = {
-    unresolved: "s nevyřešenou podstatnou podmínkou",
-    conditional: "bez zjištěné nevyřešené podmínky (připravenost neověřena)",
-    not_assessed: "kapacita neposuzována"
-  };
-  var TYPE_LABEL = { developable: "zastavitelná plocha", transformation: "plocha přestavby" };
-
-  function AreaMap(root) {
-    this.root = root;
-    this.data = window.LVD && LVD.data && LVD.data.mapa;
-    if (!this.data) return;
-    root.classList.add("is-ready");
-    var nojs = root.querySelector(".lvd-nojs");
-    if (nojs) nojs.remove();
-    this.view = { x: 0, y: 0, w: this.data.width, h: this.data.height };
-    this.filters = { settlement: "", type: "", status: { unresolved: true, conditional: true,
-      not_assessed: true } };
-    this.build();
-    this.applyFilters();
-    var m = /^#mapa-(.+)$/.exec(location.hash);
-    if (m) this.select(decodeURIComponent(m[1]), false);
-  }
-
-  AreaMap.prototype.build = function () {
-    var self = this, d = this.data, root = this.root;
-    var toolbar = el("form", { class: "lvd-toolbar", "aria-label": "Výběr na mapě" }, root);
-    toolbar.addEventListener("submit", function (e) { e.preventDefault(); });
-    var panelCtl = settings(root, toolbar, "Filtry a vrstvy");
-    var form = el("form", { class: "lvd-controls", "aria-label": "Filtry a vrstvy mapy" },
-      panelCtl.panel);
-    form.addEventListener("submit", function (e) { e.preventDefault(); });
-    var settlements = [];
-    d.areas.forEach(function (a) { if (settlements.indexOf(a.settlement) < 0) settlements.push(a.settlement); });
-    settlements.sort(function (a, b) { return a.localeCompare(b, "cs"); });
-
-    var f1 = el("div", { class: "lvd-field" }, toolbar);
-    toolbar.insertBefore(f1, panelCtl.button);
-    var idS = uid("cast");
-    el("label", { for: idS, text: "Místní část" }, f1);
-    this.settlementSelect = el("select", { id: idS }, f1);
-    el("option", { value: "", text: "všechny" }, this.settlementSelect);
-    settlements.forEach(function (s) { el("option", { value: s, text: s }, self.settlementSelect); });
-    this.settlementSelect.addEventListener("change", function () {
-      self.filters.settlement = this.value; self.applyFilters(true);
-    });
-
-    var f2 = el("div", { class: "lvd-field" }, form);
-    var idT = uid("typ");
-    el("label", { for: idT, text: "Druh plochy" }, f2);
-    this.typeSelect = el("select", { id: idT }, f2);
-    [["", "všechny"], ["developable", "zastavitelné plochy"],
-      ["transformation", "plochy přestavby"]].forEach(function (o) {
-      el("option", { value: o[0], text: o[1] }, self.typeSelect);
-    });
-    this.typeSelect.addEventListener("change", function () {
-      self.filters.type = this.value; self.applyFilters(false);
-    });
-
-    var f3 = el("fieldset", { class: "lvd-field lvd-radios" }, form);
-    el("legend", { text: "Stav podmínek" }, f3);
-    Object.keys(STATUS_LABEL).forEach(function (k) {
-      var lab = el("label", null, f3);
-      var inp = el("input", { type: "checkbox", value: k, checked: "checked" }, lab);
-      el("span", { class: "lvd-key status-" + k, "aria-hidden": "true" }, lab);
-      lab.appendChild(document.createTextNode(" " + STATUS_LABEL[k]));
-      inp.addEventListener("change", function () {
-        self.filters.status[k] = this.checked; self.applyFilters(false);
-      });
-    });
-
-    var f4 = el("fieldset", { class: "lvd-field lvd-radios" }, form);
-    el("legend", { text: "Vrstvy" }, f4);
-    this.layerNodes = {};
-    Object.keys(d.layers).forEach(function (k) {
-      var lab = el("label", null, f4);
-      var inp = el("input", { type: "checkbox", value: k }, lab);
-      if (k === "built") inp.checked = true;
-      el("span", { class: "lvd-key layer-" + k, "aria-hidden": "true" }, lab);
-      lab.appendChild(document.createTextNode(" " + d.layers[k].label));
-      inp.addEventListener("change", function () {
-        self.layerNodes[k].setAttribute("visibility", this.checked ? "visible" : "hidden");
-      });
-      self.layerInputs = self.layerInputs || {};
-      self.layerInputs[k] = inp;
-    });
-
-    var f5 = el("div", { class: "lvd-field" }, toolbar);
-    toolbar.insertBefore(f5, panelCtl.button);
-    var idA = uid("plocha");
-    el("label", { for: idA, text: "Plocha" }, f5);
-    this.areaSelect = el("select", { id: idA }, f5);
-    this.areaSelect.addEventListener("change", function () {
-      if (this.value) self.select(this.value, true);
-    });
-
-    el("div", { class: "lvd-actions" }, form).appendChild(panelCtl.close);
-    root.insertBefore(panelCtl.panel, null);
-
-    var wrap = el("div", { class: "lvd-mapwrap" }, root);
-    var stage = el("div", { class: "lvd-mapstage" }, wrap);
-    // Map buttons sit on the map. Dragging pans with a mouse or pen; a finger scrolls the page,
-    // so touch users pan and zoom with the buttons (S33 §4).
-    var actions = el("div", { class: "lvd-mapbtns", role: "group", "aria-label": "Ovládání mapy" },
-      stage);
-    function pan(dx, dy) {
-      return function () {
-        self.view.x += self.view.w * dx; self.view.y += self.view.h * dy; self.updateView();
-      };
-    }
-    [["+", "Přiblížit", function () { self.zoom(0.6); }],
-      ["−", "Oddálit", function () { self.zoom(1 / 0.6); }],
-      ["←", "Posunout mapu doleva", pan(-0.25, 0)],
-      ["→", "Posunout mapu doprava", pan(0.25, 0)],
-      ["↑", "Posunout mapu nahoru", pan(0, -0.25)],
-      ["↓", "Posunout mapu dolů", pan(0, 0.25)],
-      ["⤢", "Zobrazit celou obec", function () { self.reset(); }]].forEach(function (b) {
-      var btn = el("button", { type: "button", "aria-label": b[1], title: b[1] }, actions);
-      btn.textContent = b[0];
-      btn.addEventListener("click", b[2]);
-    });
-    this.svg = el("svg", { class: "lvd-mapsvg", tabindex: "0", role: "img",
-      "aria-label": "Mapa ploch územního plánu umožňujících bydlení. Plochu vyberte v seznamu " +
-        "Plocha nebo kliknutím; šipkami mapu posunete, klávesami plus a minus přiblížíte." },
-    stage, true);
-    var defs = el("defs", null, this.svg, true);
-    var pat = el("pattern", { id: "lvd-hatch", width: 24, height: 24,
-      patternUnits: "userSpaceOnUse", patternTransform: "rotate(45)" }, defs, true);
-    el("rect", { width: 24, height: 24, fill: "#f47230" }, pat, true);
-    el("line", { x1: 0, y1: 0, x2: 0, y2: 24, stroke: "#ffffff", "stroke-width": 8 }, pat, true);
-    this.layerNodes = {};
-    ["soil", "q100", "built"].forEach(function (k) {
-      var g = el("path", { d: d.layers[k].d, class: "lvd-layer layer-" + k }, self.svg, true);
-      g.setAttribute("visibility", k === "built" ? "visible" : "hidden");
-      self.layerNodes[k] = g;
-    });
-    var order = ["soil", "q100", "built"];
-    order.forEach(function (k) {
-      if (self.layerInputs && self.layerInputs[k]) {
-        self.layerNodes[k].setAttribute("visibility", self.layerInputs[k].checked ? "visible" :
-          "hidden");
-      }
-    });
-    this.areaNodes = {};
-    var gAreas = el("g", { class: "lvd-areas" }, this.svg, true);
-    d.areas.forEach(function (a) {
-      var p = el("path", { d: a.d, class: "lvd-area status-" + a.status, "data-id": a.id },
-        gAreas, true);
-      el("title", { text: a.id + " – " + a.settlement + ", " + TYPE_LABEL[a.type] + ", " +
-        STATUS_LABEL[a.status] }, p, true);
-      p.addEventListener("click", function () { self.select(a.id, true); });
-      self.areaNodes[a.id] = p;
-    });
-    var gLab = el("g", { class: "lvd-maplabels" }, this.svg, true);
-    d.labels.forEach(function (l) {
-      el("text", { x: l.x, y: l.y - 250, "text-anchor": "middle", text: l.name }, gLab, true);
-    });
-    this.scale = el("g", { class: "lvd-scale" }, this.svg, true);
-    this.panel = el("div", { class: "lvd-panel", "aria-live": "polite", tabindex: "-1" }, wrap);
-    this.panel.innerHTML = "<p>Vyberte plochu v mapě nebo v seznamu <strong>Plocha</strong>." +
-      " Podrobnosti se zobrazí zde.</p>";
-    this.bindPanZoom();
-    this.updateView();
-  };
-
-  AreaMap.prototype.visible = function (a) {
-    var f = this.filters;
-    return (!f.settlement || a.settlement === f.settlement) && (!f.type || a.type === f.type) &&
-      f.status[a.status];
-  };
-
-  AreaMap.prototype.applyFilters = function (fit) {
-    var self = this, shown = [];
-    this.data.areas.forEach(function (a) {
-      var on = self.visible(a);
-      self.areaNodes[a.id].setAttribute("visibility", on ? "visible" : "hidden");
-      if (on) shown.push(a);
-    });
-    this.areaSelect.innerHTML = "";
-    el("option", { value: "", text: shown.length ? "– vyberte plochu (" + shown.length + ") –" :
-      "žádná plocha neodpovídá výběru" }, this.areaSelect);
-    var groups = {};
-    shown.forEach(function (a) {
-      if (!groups[a.settlement]) {
-        groups[a.settlement] = el("optgroup", { label: a.settlement }, self.areaSelect);
-      }
-      el("option", { value: a.id, text: a.id + " (" + TYPE_LABEL[a.type] + ")" },
-        groups[a.settlement]);
-    });
-    if (fit && shown.length) this.fit(shown);
-    if (!shown.length) fit = false;
-  };
-
-  AreaMap.prototype.fit = function (areas) {
-    var xs = areas.map(function (a) { return a.x; }), ys = areas.map(function (a) { return a.y; });
-    var pad = 900;
-    var x0 = Math.min.apply(null, xs) - pad, x1 = Math.max.apply(null, xs) + pad;
-    var y0 = Math.min.apply(null, ys) - pad, y1 = Math.max.apply(null, ys) + pad;
-    var ratio = this.data.width / this.data.height;
-    var w = Math.max(x1 - x0, (y1 - y0) * ratio, 1500), h = w / ratio;
-    this.view = { x: (x0 + x1) / 2 - w / 2, y: (y0 + y1) / 2 - h / 2, w: w, h: h };
-    this.updateView();
-  };
-
-  AreaMap.prototype.select = function (id, focusPanel) {
-    var a = null;
-    this.data.areas.forEach(function (x) { if (x.id === id) a = x; });
-    if (!a) return;
-    Object.keys(this.areaNodes).forEach(function (k) {
-      this.areaNodes[k].classList.toggle("is-selected", k === id);
-    }, this);
-    this.areaSelect.value = this.visible(a) ? id : "";
-    var source = document.getElementById("plocha-" + id);
-    this.panel.innerHTML = "";
-    if (source) {
-      var body = source.querySelector(".area-body");
-      var h = el("h3", { text: source.querySelector("summary").textContent }, this.panel);
-      h.setAttribute("tabindex", "-1");
-      if (body) this.panel.appendChild(body.cloneNode(true));
-      var more = el("p", { class: "ids" }, this.panel);
-      el("a", { href: "#plocha-" + id, text: "Tytéž údaje v seznamu ploch pod mapou" }, more);
-    }
-    if (history.replaceState) history.replaceState(null, "", "#mapa-" + encodeURIComponent(id));
-    var w = Math.min(this.view.w, 4000), ratio = this.data.width / this.data.height;
-    this.view = { x: a.x - w / 2, y: a.y - w / ratio / 2, w: w, h: w / ratio };
-    this.updateView();
-    if (focusPanel) this.panel.focus();
-  };
-
-  AreaMap.prototype.zoom = function (factor, cx, cy) {
-    var v = this.view;
-    cx = cx === undefined ? v.x + v.w / 2 : cx;
-    cy = cy === undefined ? v.y + v.h / 2 : cy;
-    var w = Math.max(600, Math.min(this.data.width * 1.2, v.w * factor));
-    var h = w * (v.h / v.w);
-    this.view = { x: cx - ((cx - v.x) * w) / v.w, y: cy - ((cy - v.y) * h) / v.h, w: w, h: h };
-    this.updateView();
-  };
-
-  AreaMap.prototype.reset = function () {
-    this.view = { x: 0, y: 0, w: this.data.width, h: this.data.height };
-    this.updateView();
-  };
-
-  AreaMap.prototype.updateView = function () {
-    var v = this.view;
-    this.svg.setAttribute("viewBox", [v.x, v.y, v.w, v.h].map(function (n) {
-      return Math.round(n);
-    }).join(" "));
-    var s = this.scale;
-    while (s.firstChild) s.removeChild(s.firstChild);
-    var len = v.w > 8000 ? 2000 : v.w > 3000 ? 1000 : v.w > 1500 ? 500 : 200;
-    var x0 = v.x + v.w * 0.04, y0 = v.y + v.h * 0.95, k = v.w / 760;
-    el("line", { x1: x0, x2: x0 + len, y1: y0, y2: y0, "stroke-width": 3 * k }, s, true);
-    el("text", { x: x0 + len / 2, y: y0 - 6 * k, "text-anchor": "middle",
-      "font-size": 12 * k, text: len >= 1000 ? len / 1000 + " km" : len + " m" }, s, true);
-    this.svg.style.setProperty("--k", k);
-  };
-
-  AreaMap.prototype.bindPanZoom = function () {
-    var self = this, svg = this.svg, drag = null;
-    function toMap(evt) {
-      var box = svg.getBoundingClientRect(), v = self.view;
-      var scale = Math.max(v.w / box.width, v.h / box.height);
-      var offX = (box.width - v.w / scale) / 2, offY = (box.height - v.h / scale) / 2;
-      return { x: v.x + (evt.clientX - box.left - offX) * scale,
-        y: v.y + (evt.clientY - box.top - offY) * scale, scale: scale };
-    }
-    svg.addEventListener("pointerdown", function (e) {
-      if (e.pointerType === "touch") return;
-      if (e.target.classList && e.target.classList.contains("lvd-area")) return;
-      drag = { x: e.clientX, y: e.clientY, view: Object.assign({}, self.view),
-        scale: toMap(e).scale };
-      svg.setPointerCapture(e.pointerId);
-    });
-    svg.addEventListener("pointermove", function (e) {
-      if (!drag) return;
-      self.view = Object.assign({}, drag.view, {
-        x: drag.view.x - (e.clientX - drag.x) * drag.scale,
-        y: drag.view.y - (e.clientY - drag.y) * drag.scale });
-      self.updateView();
-    });
-    svg.addEventListener("pointerup", function () { drag = null; });
-    svg.addEventListener("pointercancel", function () { drag = null; });
-    svg.addEventListener("wheel", function (e) {
-      if (!e.ctrlKey && !e.metaKey) return;
-      e.preventDefault();
-      var p = toMap(e);
-      self.zoom(e.deltaY > 0 ? 1.25 : 0.8, p.x, p.y);
-    }, { passive: false });
-    svg.addEventListener("keydown", function (e) {
-      var v = self.view, step = v.w * 0.1;
-      if (e.key === "ArrowLeft") v.x -= step;
-      else if (e.key === "ArrowRight") v.x += step;
-      else if (e.key === "ArrowUp") v.y -= step;
-      else if (e.key === "ArrowDown") v.y += step;
-      else if (e.key === "+" || e.key === "=") { self.zoom(0.7); e.preventDefault(); return; }
-      else if (e.key === "-") { self.zoom(1 / 0.7); e.preventDefault(); return; }
-      else if (e.key === "0") { self.reset(); e.preventDefault(); return; }
-      else return;
-      e.preventDefault();
-      self.updateView();
-    });
-  };
 
   /* ------------------------------------------------------------ discoverability (S33 §3–4) */
 
   // Scrollable boxes get keyboard focus, a name and a visible hint while content is hidden in
   // the scroll direction. Native scrolling is untouched; the hint disappears at the end.
   function scrollHints() {
-    var boxes = document.querySelectorAll(".table-wrap, .lvd-panel");
+    var boxes = document.querySelectorAll(".table-wrap");
     Array.prototype.forEach.call(boxes, function (box) {
       if (box.getAttribute("data-hint")) return;
       box.setAttribute("data-hint", "1");
-      var vertical = box.classList.contains("lvd-panel");
       if (!box.hasAttribute("tabindex")) box.setAttribute("tabindex", "0");
-      if (!vertical) {
-        box.setAttribute("role", "region");
-        var cap = box.querySelector("caption");
-        box.setAttribute("aria-label", (cap ? cap.textContent + " – " : "") + "posuvná tabulka");
-      }
+      box.setAttribute("role", "region");
+      var cap = box.querySelector("caption");
+      box.setAttribute("aria-label", (cap ? cap.textContent + " – " : "") + "posuvná tabulka");
       var prev = box.previousElementSibling;
       var next = box.nextElementSibling;
       var hint = (prev && prev.classList && prev.classList.contains("table-hint")) ? prev :
@@ -1048,16 +796,14 @@
       var ownHint = !hint;
       if (!hint) {
         hint = el("p", { class: "lvd-scrollhint", "aria-hidden": "true",
-          text: vertical ? "Další údaje níže – posuňte ↓" : "Tabulka pokračuje vpravo – posuňte →" });
+          text: "Tabulka pokračuje vpravo – posuňte →" });
         box.parentNode.insertBefore(hint, box.nextSibling);
-      } else if (!vertical) {
+      } else {
         hint.textContent = "Tabulka pokračuje vpravo – posuňte → (na klávesnici šipkami).";
       }
       function update() {
-        var more = vertical
-          ? box.scrollHeight - box.clientHeight - box.scrollTop > 4
-          : box.scrollWidth - box.clientWidth - box.scrollLeft > 4;
-        var start = vertical ? box.scrollTop > 4 : box.scrollLeft > 4;
+        var more = box.scrollWidth - box.clientWidth - box.scrollLeft > 4;
+        var start = box.scrollLeft > 4;
         hint.hidden = !more;
         if (ownHint) hint.classList.toggle("lvd-scrollhint", true);
         box.classList.toggle("is-more", more);
@@ -1099,7 +845,7 @@
     if (!pattern) return "";
     var id = uid((prefix || "geo") + "-" + pattern);
     var node = el("pattern", { id: id, patternUnits: "userSpaceOnUse", width: "8", height: "8" }, defs, true);
-    var fill = style.fill || "#1b64be";
+    var fill = style.fill || COLORS[0];
     var stroke = style.stroke || fill;
     var opacity = typeof style.fill_opacity === "number" ? style.fill_opacity : 0.16;
     el("rect", {
@@ -1139,7 +885,7 @@
     }
     var defs = el("defs", null, svg, true);
     var patternId = addMapPatternDefs(defs, style, "geo-swatch");
-    var fill = style.fill || "#1b64be";
+    var fill = style.fill || COLORS[0];
     var attrs = {
       x: "1", y: "1", width: "34", height: "18", rx: "2",
       fill: patternId ? "url(#" + patternId + ")" : fill,
@@ -1161,16 +907,16 @@
       if (layer.class_styles.neuvedena) return layer.class_styles.neuvedena;
     }
     return layer.style || {
-      fill: layer.color || "#1b64be", fill_opacity: 0.12,
-      stroke: layer.color || "#1b64be", stroke_width: 1.6,
+      fill: layer.color || COLORS[0], fill_opacity: 0.12,
+      stroke: layer.color || COLORS[0], stroke_width: 1.6,
       stroke_dasharray: "", pattern: ""
     };
   }
 
   function mapLegendEntries(layer) {
     if (layer.legend && layer.legend.length) return layer.legend;
-    var style = layer.style || { fill: layer.color || "#1b64be", fill_opacity: 0.12,
-      stroke: layer.color || "#1b64be", stroke_width: 1.6, stroke_dasharray: "", pattern: "" };
+    var style = layer.style || { fill: layer.color || COLORS[0], fill_opacity: 0.12,
+      stroke: layer.color || COLORS[0], stroke_width: 1.6, stroke_dasharray: "", pattern: "" };
     return [{ key: "layer", label: layer.title || layer.id, style: style, pattern_label: "" }];
   }
 
@@ -1622,6 +1368,15 @@
   GeoMap.prototype.toggleLayers = function () {
     var open = this.app.classList.toggle("is-layers-open");
     this.layersToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    // On narrow screens the layer panel is a sheet over the bottom of the screen: bring the
+    // map to the top so that switching layers is visible, and move focus into the sheet.
+    if (open && window.matchMedia && window.matchMedia("(max-width: 959px)").matches) {
+      var header = document.querySelector("header.site");
+      var offset = header ? header.getBoundingClientRect().height + 8 : 8;
+      var top = this.stage.getBoundingClientRect().top + window.pageYOffset - offset;
+      window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+      this.layersClose.focus({ preventScroll: true });
+    }
   };
 
   GeoMap.prototype.closeLayers = function (restoreFocus) {
@@ -2403,9 +2158,6 @@
     });
     this.figure.replaceChildren();
     if (!rows.length) { this.message.textContent = "Pro vybraný ukazatel a scénář nejsou hodnoty."; return; }
-    var avail = Math.round((this.figure && this.figure.clientWidth) ||
-      (this.root && this.root.clientWidth) || 720);
-    var W = Math.max(320, Math.min(980, avail));
     var numbers = [];
     rows.forEach(function (r) {
       if (r.value.value !== undefined && r.value.value !== null) numbers.push(+r.value.value);
@@ -2415,76 +2167,29 @@
     if (!numbers.length) { this.message.textContent = "Vybraná hodnota není dostupná."; return; }
     var lo = Math.min.apply(null, numbers.concat([0])), hi = Math.max.apply(null, numbers.concat([0]));
     if (lo === hi) { hi = lo + 1; }
-    var maxLabelLen = 6, maxValueLen = 4;
+    // Same markup as chart_components.bar_chart.
+    var chart = el("div", { class: "bar-chart" }, this.figure);
+    el("p", { class: "bar-title", text: metric.label }, chart);
+    var list = el("ol", { class: "bar-rows" }, chart), longest = 4;
+    function percent(v) { return 100 * (v - lo) / (hi - lo); }
     rows.forEach(function (r) {
-      var label = (self.data.group_labels && self.data.group_labels[r.group]) || r.group;
-      maxLabelLen = Math.max(maxLabelLen, String(label).length);
-      var v = r.value;
-      if (v.value !== undefined && v.value !== null) maxValueLen = Math.max(maxValueLen, fmt(+v.value, metric.digits || 0).length);
-      if (v.lower !== undefined && v.lower !== null && v.upper !== undefined && v.upper !== null) {
-        maxValueLen = Math.max(maxValueLen, (fmt(+v.lower, metric.digits || 0) + "–" + fmt(+v.upper, metric.digits || 0)).length);
-      }
-    });
-    var leftNeeded = Math.round(maxLabelLen * 6.9 + 20);
-    var left = Math.max(72, Math.min(leftNeeded, Math.round(W * 0.56)));
-    var labelChars = Math.max(6, Math.floor((left - 14) / 6.9));
-    function fitLabel(text) {
-      text = String(text);
-      return text.length <= labelChars ? text : text.slice(0, labelChars - 1).trim() + "…";
-    }
-    var rightNeeded = Math.round(maxValueLen * 7.0 + 24);
-    var right = Math.max(48, Math.min(rightNeeded, Math.round(W * 0.40)));
-    var noteText = self.data.note || "Podmíněné hodnoty; meze nejsou přesné odhady.";
-    function wrapText(text, maxChars) {
-      var words = String(text).split(/\s+/), lines = [], cur = "";
-      words.forEach(function (w) {
-        var next = cur ? cur + " " + w : w;
-        if (next.length <= maxChars || !cur) cur = next;
-        else { lines.push(cur); cur = w; }
+      var v = r.value, exact = v.value !== undefined && v.value !== null;
+      var bounded = v.lower !== undefined && v.lower !== null && v.upper !== undefined && v.upper !== null;
+      if (!exact && !bounded) return;
+      var from = exact ? Math.min(0, +v.value) : Math.min(+v.lower, +v.upper);
+      var to = exact ? Math.max(0, +v.value) : Math.max(+v.lower, +v.upper);
+      var text = exact ? fmt(+v.value, metric.digits || 0) :
+        fmt(from, metric.digits || 0) + "–" + fmt(to, metric.digits || 0);
+      longest = Math.max(longest, text.length);
+      barRow(list, {
+        label: (self.data.group_labels && self.data.group_labels[r.group]) || r.group,
+        text: text, zero: percent(0), left: percent(from), width: percent(to) - percent(from),
+        kind: !exact ? "range" : from === to ? "" : +v.value < 0 ? "second" : "main"
       });
-      if (cur) lines.push(cur);
-      return lines.length ? lines : [""];
-    }
-    var noteLines = wrapText(noteText, Math.max(20, Math.floor((W - 16) / 6.4)));
-    var rowH = 32, top = 20;
-    var H = top + rows.length * rowH + 22 + noteLines.length * 14;
-    var span = hi - lo, plotW = Math.max(40, W - left - right);
-    function x(v) { return left + (v - lo) * plotW / span; }
-    function valueTextPos(xBase, text, insideBar) {
-      var tw = String(text).length * 6.8;
-      if (xBase + 4 + tw <= W - 2) return { x: xBase + 4, anchor: "start" };
-      var tx = Math.max(left + 2, xBase - 4);
-      if (tx - tw < 2) return { x: Math.min(W - 4, tw + 2), anchor: "start" };
-      return { x: tx, anchor: "end" };
-    }
-    var svg = el("svg", { viewBox: "0 0 " + W + " " + H, class: "lvd-chart", width: "100%",
-      role: "img", "aria-label": metric.label + "; přesné hodnoty jsou v tabulce pod grafem" }, this.figure, true);
-    el("line", { x1: x(0), x2: x(0), y1: top - 8, y2: H - 26, stroke: "#888" }, svg, true);
-    el("text", { x: 8, y: 14, "font-size": 13, "font-weight": 600, text: metric.label }, svg, true);
-    rows.forEach(function (r, i) {
-      var y = top + 6 + i * rowH;
-      var label = (self.data.group_labels && self.data.group_labels[r.group]) || r.group;
-      el("text", { x: left - 8, y: y + 16, "text-anchor": "end", "font-size": 12, text: fitLabel(label) }, svg, true);
-      var v = r.value;
-      if (v.value !== undefined && v.value !== null) {
-        var x1 = Math.min(x(0), x(+v.value)), x2 = Math.max(x(0), x(+v.value));
-        el("rect", { x: x1, y: y, width: Math.max(2, x2 - x1), height: 18, fill: "#1b64be", rx: 2 }, svg, true);
-        var vt = fmt(+v.value, metric.digits || 0);
-        var vp = valueTextPos(x2, vt, true);
-        el("text", { x: vp.x, y: y + 13, "font-size": 12, "text-anchor": vp.anchor, text: vt }, svg, true);
-      } else if (v.lower !== undefined && v.upper !== undefined && v.lower !== null && v.upper !== null) {
-        var a = Math.min(x(+v.lower), x(+v.upper)), b = Math.max(x(+v.lower), x(+v.upper));
-        el("rect", { x: a, y: y + 4, width: Math.max(3, b - a), height: 10, fill: "#1b64be",
-          "fill-opacity": "0.35", stroke: "#1b64be", "stroke-width": 1.5 }, svg, true);
-        var rt = fmt(+v.lower, metric.digits || 0) + "–" + fmt(+v.upper, metric.digits || 0);
-        var rp = valueTextPos(b, rt, false);
-        el("text", { x: rp.x, y: y + 13, "font-size": 12, "text-anchor": rp.anchor, text: rt }, svg, true);
-      }
     });
-    noteLines.forEach(function (line, i) {
-      el("text", { x: 8, y: H - 6 - (noteLines.length - 1 - i) * 14, "font-size": 12, fill: "#555",
-        text: line }, svg, true);
-    });
+    list.style.setProperty("--bar-value", Math.min(18, longest + 1) + "ch");
+    el("p", { class: "bar-note",
+      text: self.data.note || "Podmíněné hodnoty; meze nejsou přesné odhady." }, chart);
     this.live.textContent = metric.label + ": " + rows.map(function (r) {
       var v = r.value;
       var text = v.value !== undefined && v.value !== null ? fmt(+v.value, metric.digits || 0) :
@@ -2498,9 +2203,6 @@
     contents();
     Array.prototype.forEach.call(document.querySelectorAll(".lvd-explorer"), function (n) {
       try { new Explorer(n); } catch (err) { n.classList.add("has-error"); }
-    });
-    Array.prototype.forEach.call(document.querySelectorAll(".lvd-map"), function (n) {
-      try { new AreaMap(n); } catch (err) { n.classList.add("has-error"); }
     });
     Array.prototype.forEach.call(document.querySelectorAll(".geo-map"), function (n) {
       try { new GeoMap(n); } catch (err) { n.classList.add("has-error"); }

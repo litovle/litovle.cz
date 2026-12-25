@@ -38,25 +38,25 @@
   }
 
   function barGeometry(variant, scale) {
-    var left, width, signClass;
+    var left, width, kind;
     if (variant.bounded) {
       var lower = Number(variant.value_lower || 0);
       var upper = Number(variant.value_upper || 0);
       if (lower > upper) { var swap = lower; lower = upper; upper = swap; }
       left = 50 + (lower / scale) * 50;
       width = ((upper - lower) / scale) * 50;
-      signClass = "is-bounded" + (lower === upper ? " is-equal-bounds" : "");
+      kind = "range";
     } else {
       var value = Number(variant.value || 0);
       var leftValue = Math.min(0, value);
       var rightValue = Math.max(0, value);
       left = 50 + (leftValue / scale) * 50;
       width = ((rightValue - leftValue) / scale) * 50;
-      signClass = "is-exact " + (value > 0 ? "is-positive" : (value < 0 ? "is-negative" : "is-zero"));
+      kind = value > 0 ? "main" : (value < 0 ? "second" : "");
     }
     left = Math.max(0, Math.min(100, left));
     width = Math.max(0, Math.min(width, 100 - left));
-    return {left: left, width: width, cls: signClass};
+    return {left: left, width: width, kind: kind};
   }
 
   function statusText(entry) {
@@ -171,7 +171,7 @@
         });
       });
       var scale = maximum > 0 ? maximum : 1;
-      var chart = el("div", {"class": "fiscal-sensitivity-chart"}, interactiveChart);
+      var chart = el("div", {"class": "fiscal-sensitivity-chart bar-chart"}, interactiveChart);
       el("p", {
         "class": "fiscal-sensitivity-chart-title",
         text: "Citlivosti modelovaných sdílených daňových příjmů – " + scenario.label + ", " +
@@ -180,6 +180,9 @@
       }, chart);
       var currentGroup = null;
       var list = null;
+      var valueChars = Math.min(18, 1 + Math.max.apply(null, selected.map(function (item) {
+        return amount(item.variant).length;
+      })));
       selected.forEach(function (item) {
         var variant = item.variant;
         var group = item.group;
@@ -190,26 +193,20 @@
           var basis = el("p", {"class": "fiscal-sensitivity-basis"}, block);
           el("strong", {text: "Srovnávací varianta:"}, basis);
           basis.appendChild(document.createTextNode(" " + (group.comparison_basis || variant.comparison_basis || "—")));
-          list = el("ul", {"class": "fiscal-sensitivity-bars", role: "list"}, block);
+          list = el("ol", {"class": "bar-rows"}, block);
+          list.style.setProperty("--bar-value", valueChars + "ch");
         }
         var geometry = barGeometry(variant, scale);
-        var leftPct = geometry.left;
-        var widthPct = geometry.width;
-        var signClass = geometry.cls;
         var display = amount(variant);
         var aria = (variant.assumption_label || "") + ": " + display + "; srovnávací varianta: " + (variant.comparison_basis || "");
-        var li = el("li", {"class": "fiscal-sensitivity-bar-item", title: aria}, list);
-        el("span", {"class": "fiscal-sensitivity-bar-label", text: variant.assumption_label || ""}, li);
-        el("strong", {"class": "fiscal-sensitivity-bar-value", text: display}, li);
-        var track = el("span", {"class": "fiscal-sensitivity-bar-track", "aria-hidden": "true"}, li);
-        el("span", {"class": "fiscal-sensitivity-zero-axis"}, track);
-        var bar = el("span", {"class": "fiscal-sensitivity-bar " + signClass}, track);
-        bar.style.left = leftPct.toFixed(4) + "%";
-        bar.style.width = Math.max(0, widthPct).toFixed(4) + "%";
+        window.LVD.barRow(list, {
+          label: variant.assumption_label || "", text: display, title: aria, zero: 50,
+          left: geometry.left, width: geometry.width, kind: geometry.kind
+        });
       });
       el("p", {
         "class": "fiscal-sensitivity-chart-note",
-        text: "Sloupce ukazují rozdíl vůči základnímu fiskálnímu scénáři se stejným demografickým scénářem; nejde o součet s demografickým efektem proti konstantní populaci. Kladný rozdíl znamená vyšší modelované sdílené daňové příjmy než srovnávací varianta, záporný nižší. Plný pruh označuje přesnou podmíněnou hodnotu; šrafovaný nebo ohraničený pruh označuje podmíněné rozpětí mezi uvedenými mezemi, nikoli jediné číslo."
+        text: "Sloupce ukazují rozdíl vůči základnímu fiskálnímu scénáři se stejným demografickým scénářem; nejde o součet s demografickým efektem proti konstantní populaci. Kladný rozdíl znamená vyšší modelované sdílené daňové příjmy než srovnávací varianta, záporný nižší. Plný a šikmo šrafovaný pruh označuje přesnou podmíněnou hodnotu; ohraničený světlý pruh označuje podmíněné rozpětí mezi uvedenými mezemi, nikoli jediné číslo."
       }, chart);
     }
 
