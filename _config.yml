@@ -11,3 +11,5 @@ exclude:
   - tests
   - scripts
   - DESIGN.md
+  - GLOSSARY.md
+  - docs/

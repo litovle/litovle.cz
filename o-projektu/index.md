@@ -48,6 +48,12 @@ Projekt není oficiálním webem města Litovel. Nevydává stanoviska města, n
     <p><a href="{{ '/zastupitelstvo/' | relative_url }}">Zobrazit přehledy ze zastupitelstva</a></p>
 </div>
 
+<div class="item-card">
+    <h2>Litovel v datech</h2>
+    <p>Data o obyvatelích, bydlení, financích, službách a území města. Výhled do roku 2040 je vlastní výpočet projektu: ukazuje možné scénáře, ne předpověď. Postup a zdroje jsou uvedeny přímo u dat.</p>
+    <p><a href="{{ '/data/' | relative_url }}">Prohlédnout Litovel v datech</a></p>
+</div>
+
 ## Archiv občanských informačních projektů
 
 Některé části webu vznikají jako reakce na konkrétní veřejné dění. Po jeho skončení zůstávají dostupné jako dokumentace a připomínka toho, jaké informace byly v danou dobu veřejně k dispozici.
