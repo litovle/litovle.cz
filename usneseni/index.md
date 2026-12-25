@@ -210,7 +210,7 @@ Zjistěte, co město schválilo pro vaše téma, ulici nebo místní část.
       </div>
       <div class="usn-filter-group">
         <label class="usn-filter-label" for="usn-meeting">Schůze</label>
-        <select id="usn-meeting" aria-label="Filtrovat podle schůze" data-usn-boot disabled><option value="">Všechny schůze</option></select>
+        <select id="usn-meeting" aria-label="Filtrovat podle schůze nebo zasedání" data-usn-boot disabled><option value="">Všechny schůze a zasedání</option></select>
       </div>
       <div class="usn-filter-group usn-years-group">
         <div class="usn-filter-label">Roky</div>

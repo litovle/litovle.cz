@@ -43,9 +43,9 @@ Projekt není oficiálním webem města Litovel. Nevydává stanoviska města, n
 </div>
 
 <div class="item-card">
-    <h2>Přehledy ze zastupitelstva</h2>
-    <p>Stručné přehledy ze zasedání zastupitelstva s odkazy na podklady.</p>
-    <p><a href="{{ '/zastupitelstvo/' | relative_url }}">Zobrazit přehledy ze zastupitelstva</a></p>
+    <h2>Zasedání zastupitelstva</h2>
+    <p>Přehled zasedání podle volebních období s odkazy na usnesení a dostupné podklady ze záznamů.</p>
+    <p><a href="{{ '/zastupitelstvo/' | relative_url }}">Zobrazit zasedání zastupitelstva</a></p>
 </div>
 
 <div class="item-card">

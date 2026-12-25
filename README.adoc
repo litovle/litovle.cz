@@ -10,11 +10,17 @@ Vlastní výpočty, například výhled do roku 2040, jsou vždy označené a ma
 
 == Co web nabízí
 
-=== Shrnutí jednání zastupitelstva
+=== Zasedání zastupitelstva
 
-Veřejně dostupné záznamy z jednání zastupitelstva (často v délce několika hodin) jsou deterministicky zpracovány do stručných textových přehledů.
+Stránka `/zastupitelstvo/` je rozcestník zasedání podle volebních období. Obsah usnesení
+nekopíruje: seznam sestavuje Jekyll z front matter stránek zasedání, které exportuje
+`usneseni-mesta`, a na tyto stránky odkazuje.
 
-Zpracování je reprodukovatelné a auditovatelné; jazykové modely jsou použity pouze jako pomocný nástroj, nikoli jako autor obsahu.
+Odkazy na záznam, přepis a shrnutí jsou v `_data/podklady_zasedani/<období>-<číslo>.json`.
+Tyto soubory má vytvářet `meeting-summarizer`; dosavadní dva vznikly ručně.
+
+Průběh rozpravy web zatím dál nezpracovává; důvody a rozdělení odpovědnosti popisuje
+`docs/adr/0002-podklady-k-zasedani-vlastni-meeting-summarizer.md`.
 
 Více informací:
 https://github.com/honza-kasik/meeting-summarizer

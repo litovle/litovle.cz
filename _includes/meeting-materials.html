@@ -1,0 +1,10 @@
+{%- comment -%} Podklady k jednomu zasedání; parametry term_id a number. Bez podkladů nevypíše nic. {%- endcomment -%}
+{%- assign materials_key = include.term_id | append: '-' | append: include.number -%}
+{%- assign materials = site.data.podklady_zasedani[materials_key] -%}
+{%- if materials.recording_url or materials.transcript_url or materials.summary_url -%}
+<p class="usn-more">Podklady ze záznamu:
+{%- if materials.summary_url %} <a href="{{ materials.summary_url | relative_url }}">shrnutí zasedání</a>{% endif -%}
+{%- if materials.transcript_url %}{% if materials.summary_url %} ·{% endif %} <a href="{{ materials.transcript_url | relative_url }}">strojový přepis</a>{% endif -%}
+{%- if materials.recording_url %}{% if materials.summary_url or materials.transcript_url %} ·{% endif %} <a href="{{ materials.recording_url | escape }}">záznam na YouTube</a>{% endif -%}
+</p>
+{%- endif -%}

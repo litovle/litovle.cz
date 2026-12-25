@@ -2,9 +2,10 @@
 layout: default
 ---
 
+{% assign meeting_year = page.meeting_date | date: "%Y" %}
 <article class="meeting">
 
-<h1>{{ page.meeting_title }}</h1>
+<h1>{{ page.title }}</h1>
 
 <p class="meeting-meta">
     📅 {{ page.meeting_date | date: "%-d. %-m. %Y" }}
@@ -12,6 +13,8 @@ layout: default
         • 🏛️ {{ page.meeting_number }}. zasedání zastupitelstva
     {% endif %}
 </p>
+
+<p class="meeting-meta">Shrnutí vzniklo strojovým zpracováním záznamu a může být nepřesné. <a href="{{ '/usneseni/' | append: meeting_year | append: '/ZM-' | append: page.meeting_number | append: '/' | relative_url }}">Přijatá usnesení tohoto zasedání</a></p>
 
 {% if page.summary %}
 <div class="meeting-summary">
@@ -26,7 +29,7 @@ layout: default
     <a href="{{ page.raw_transcript | relative_url }}"
     target="_blank"
     rel="noopener noreferrer">
-           Plný přepis jednání (strojový výstup - bez označení mluvčích, neupraveno)
+           Plný přepis jednání (strojový výstup, neupraveno; mluvčí nejsou identifikováni)
     </a>
 </div>
 {% endif %}
