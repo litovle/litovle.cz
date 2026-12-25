@@ -281,10 +281,10 @@
     "maps_available": true
   },
   "effective_horizon": 2040,
-  "analysis_fingerprint": "0dc97fbcdb96342ebaccc1a2adc4f40bbc5e8f4261ba7fe36e788d48c8081bae",
-  "input_analytical_fingerprint": "0dc97fbcdb96342ebaccc1a2adc4f40bbc5e8f4261ba7fe36e788d48c8081bae",
+  "analysis_fingerprint": "0b0ab773db1b5dbd3a1a08810e6371ca8361c9b6c198bc02189553375182a5b7",
+  "input_analytical_fingerprint": "0b0ab773db1b5dbd3a1a08810e6371ca8361c9b6c198bc02189553375182a5b7",
   "input_analytical_fingerprints": {
-    "composition": "0dc97fbcdb96342ebaccc1a2adc4f40bbc5e8f4261ba7fe36e788d48c8081bae",
+    "composition": "0b0ab773db1b5dbd3a1a08810e6371ca8361c9b6c198bc02189553375182a5b7",
     "commuting": "719bbed034e4802a0e904c5c8f29cc5afd392cc18ff4476e3721a138026c7e63",
     "demography": "c4dbd3e1d8d43ead39c9a9b73275a88d4482796daecb8902e3ae5549427fe16d",
     "finance": "6d9a878197754838daea19a35dd47a0742acd2f94156641b31f6efcb43a2794a",
@@ -297,33 +297,33 @@
     "spatial": "d612562b5ec3a93864c87070b954d84bfa8f033a71d4a92206efd03953f0667c",
     "spatial-capacity": "22140e68b5c46ff33daab5f0ff6f823bda52e24d92abbe05b5cb3f6ab60533c0",
     "spatial-planning": "1e20bca4420c2e77b0d1f08c31614a751e652ecd7b36cbb04347b37798a55af3",
-    "transport": "db31980e3762dfc78273f7e5e28711f02c9fa6a107bb7034180143eb056ed7f1"
+    "transport": "e5496784ebf4a0b5955c57deef23bda33846baf9e67c042ea2aed29d5c463587"
   },
   "analysis_outputs": {
-    "cross_domain_consistency.csv": "ba063ab47ca54e9129cce45e38b95610dedbee080ae1132e6f3730d1b2f6bce8",
-    "domain_summary.csv": "419c1c1fc8c88dd4c44211ab95279efe94feac1da06144601db2e01005afdd94",
-    "evidence.json": "8e389e5ba16af8a0d782fd8ea7c4ec2d8606cb1c6ff0567b26dc9a078b87c95b",
+    "cross_domain_consistency.csv": "1a767debd36b08532078ae622bf170cec5d12725022a3ebe9b5cfcd650bf7f11",
+    "domain_summary.csv": "fce307717db97e5c544faffd207d0a92ee4cba5ec0b7492b3a297475b56f6019",
+    "evidence.json": "b6c5cc6155b2b2cf05194ee7b54ccdbf23e9c9bc477b14eb336df6c696449449",
     "integrated_indicators.csv": "8ebe39d514e8f0899614ee15f67fc50b1fd62efc9b84ae7f118ebf6d19d1d149",
-    "manifest.json": "10cc8c2c02a0ce525ec569929617a9befaf885c1755a02d9fa1e5fe088fd30fa",
-    "parameters.json": "3dcf10d87c4989a8926bdd1ea80910830b2a3dfb16d3cc2bfc5d9376a3559ac1",
-    "report.md": "88dbdb890fe50b65900a497422db94ded777628f24d57353af2d5a15aefbc9d3",
-    "run_identity.json": "9f252ab7e294197c352985077d364e5d9dd9c422d42983d2fc57528c2a69ff35",
+    "manifest.json": "0c5defc5eab475549b1ab57238bfc45333f0f22fbeeed16921560d26e79d62dd",
+    "parameters.json": "1aa1cbe4fd2c8abe75b19a4fecbda1a2c285945edd34889ee876d41efbc82a5c",
+    "report.md": "2cd0d1aaa3b5e57597709d389c8c2809a8a9066dc0c1c382a1d96f711e654eb1",
+    "run_identity.json": "4cf52a733681c41ac46f8a3b55637dd74c8b65aac6449bb78c48eb7927f63f45",
     "scenario_linkage.csv": "83f84194efd3acaa39aad42dfd5e2d5f040b19acecfb35a2deda1e1127a99e7e",
-    "sources.json": "fd6d370470d8806cfb0c26b40ee7ba123de486647f646319a501a664aa72eb7b",
-    "validation.json": "c5cd1e2848b68fc718fd552963b61f4b796287c176614acfcab267f2b5d6b124"
+    "sources.json": "d232c761fbb24cb715644f00904a1d7cbb75a05262883cb4d0a2b107ca6291ed",
+    "validation.json": "6ac0aca8b8f1529cefb74762428d5f088a7eb5b8d6f99928a45faeb6a6bfbd6a"
   },
   "input_analytical_files": {
-    "cross_domain_consistency.csv": "ba063ab47ca54e9129cce45e38b95610dedbee080ae1132e6f3730d1b2f6bce8",
-    "domain_summary.csv": "419c1c1fc8c88dd4c44211ab95279efe94feac1da06144601db2e01005afdd94",
-    "evidence.json": "8e389e5ba16af8a0d782fd8ea7c4ec2d8606cb1c6ff0567b26dc9a078b87c95b",
+    "cross_domain_consistency.csv": "1a767debd36b08532078ae622bf170cec5d12725022a3ebe9b5cfcd650bf7f11",
+    "domain_summary.csv": "fce307717db97e5c544faffd207d0a92ee4cba5ec0b7492b3a297475b56f6019",
+    "evidence.json": "b6c5cc6155b2b2cf05194ee7b54ccdbf23e9c9bc477b14eb336df6c696449449",
     "integrated_indicators.csv": "8ebe39d514e8f0899614ee15f67fc50b1fd62efc9b84ae7f118ebf6d19d1d149",
-    "manifest.json": "10cc8c2c02a0ce525ec569929617a9befaf885c1755a02d9fa1e5fe088fd30fa",
-    "parameters.json": "3dcf10d87c4989a8926bdd1ea80910830b2a3dfb16d3cc2bfc5d9376a3559ac1",
-    "report.md": "88dbdb890fe50b65900a497422db94ded777628f24d57353af2d5a15aefbc9d3",
-    "run_identity.json": "9f252ab7e294197c352985077d364e5d9dd9c422d42983d2fc57528c2a69ff35",
+    "manifest.json": "0c5defc5eab475549b1ab57238bfc45333f0f22fbeeed16921560d26e79d62dd",
+    "parameters.json": "1aa1cbe4fd2c8abe75b19a4fecbda1a2c285945edd34889ee876d41efbc82a5c",
+    "report.md": "2cd0d1aaa3b5e57597709d389c8c2809a8a9066dc0c1c382a1d96f711e654eb1",
+    "run_identity.json": "4cf52a733681c41ac46f8a3b55637dd74c8b65aac6449bb78c48eb7927f63f45",
     "scenario_linkage.csv": "83f84194efd3acaa39aad42dfd5e2d5f040b19acecfb35a2deda1e1127a99e7e",
-    "sources.json": "fd6d370470d8806cfb0c26b40ee7ba123de486647f646319a501a664aa72eb7b",
-    "validation.json": "c5cd1e2848b68fc718fd552963b61f4b796287c176614acfcab267f2b5d6b124"
+    "sources.json": "d232c761fbb24cb715644f00904a1d7cbb75a05262883cb4d0a2b107ca6291ed",
+    "validation.json": "6ac0aca8b8f1529cefb74762428d5f088a7eb5b8d6f99928a45faeb6a6bfbd6a"
   },
   "domain_fingerprints": {
     "commuting": "719bbed034e4802a0e904c5c8f29cc5afd392cc18ff4476e3721a138026c7e63",
@@ -338,7 +338,7 @@
     "spatial": "d612562b5ec3a93864c87070b954d84bfa8f033a71d4a92206efd03953f0667c",
     "spatial-capacity": "22140e68b5c46ff33daab5f0ff6f823bda52e24d92abbe05b5cb3f6ab60533c0",
     "spatial-planning": "1e20bca4420c2e77b0d1f08c31614a751e652ecd7b36cbb04347b37798a55af3",
-    "transport": "db31980e3762dfc78273f7e5e28711f02c9fa6a107bb7034180143eb056ed7f1"
+    "transport": "e5496784ebf4a0b5955c57deef23bda33846baf9e67c042ea2aed29d5c463587"
   },
   "upstream_analytical_fingerprints": {
     "commuting": "719bbed034e4802a0e904c5c8f29cc5afd392cc18ff4476e3721a138026c7e63",
@@ -353,7 +353,7 @@
     "spatial": "d612562b5ec3a93864c87070b954d84bfa8f033a71d4a92206efd03953f0667c",
     "spatial-capacity": "22140e68b5c46ff33daab5f0ff6f823bda52e24d92abbe05b5cb3f6ab60533c0",
     "spatial-planning": "1e20bca4420c2e77b0d1f08c31614a751e652ecd7b36cbb04347b37798a55af3",
-    "transport": "db31980e3762dfc78273f7e5e28711f02c9fa6a107bb7034180143eb056ed7f1"
+    "transport": "e5496784ebf4a0b5955c57deef23bda33846baf9e67c042ea2aed29d5c463587"
   },
   "upstream_dependency_identities": {
     "demography": {
@@ -413,8 +413,8 @@
     },
     "transport": {
       "verified": true,
-      "analytical_fingerprint": "db31980e3762dfc78273f7e5e28711f02c9fa6a107bb7034180143eb056ed7f1",
-      "contract_version": "1.0.0"
+      "analytical_fingerprint": "e5496784ebf4a0b5955c57deef23bda33846baf9e67c042ea2aed29d5c463587",
+      "contract_version": "1.1.0"
     },
     "population-peers": {
       "verified": true,
@@ -439,16 +439,16 @@
   ],
   "excluded_domains": [],
   "not_requested_domains": [],
-  "included_findings": 26434,
+  "included_findings": 26986,
   "excluded_findings": 8226,
   "finding_dispositions": {
     "excluded": 8226,
-    "published": 7058,
-    "structured_evidence_download": 19376
+    "published": 7358,
+    "structured_evidence_download": 19628
   },
   "finding_register": "finding-register.csv",
   "claim_register": "claim-register.csv",
-  "claim_count": 6817,
+  "claim_count": 7120,
   "interpretation_sha256": null,
   "interpretation_hash": null,
   "interpretation_included": false,
@@ -456,7 +456,7 @@
   "ai_disclosure": {
     "deterministic_calculation": true,
     "separate_optional_interpretation": false,
-    "human_approval": "approved:2026-12-23"
+    "human_approval": "approved:2026-12-25"
   },
   "rights": {
     "status": "component_inventory_approved_by_owner",
@@ -478,7 +478,7 @@
   "validation": {
     "status": "passed",
     "report": "publication-validation.json",
-    "sha256": "dc5db9afacc69dab62a62a3ab3b710e9bc922c3f7cbd25232c55ec23ac057532",
+    "sha256": "49b951c0a967361ac96b4156a54da9477bb279a468f7c1b4ccde33f205981a97",
     "checks": [
       "composition_input_verified",
       "upstream_dependency_verification",
@@ -497,7 +497,7 @@
   },
   "validation_status": "passed",
   "distribution_inventory": "distribution-inventory.json",
-  "distribution_inventory_sha256": "43f6164f69a0f1b8ed1be1694a7a31e622ac58adb88d2ada1a3be2b0ead8ede9",
+  "distribution_inventory_sha256": "497f67ac8fa3ddd076d3fb6fe934971c567e55223a2979c49e42a30248b2ea87",
   "validation_report": "publication-validation.json",
   "geospatial_contracts": {
     "spatial": {
@@ -903,17 +903,17 @@
     "skipped_layers": []
   },
   "release_state": "approved_public_edition",
-  "build_digest": "5dec061a8fd5cef1a57182cac452972c2c6447e26b859f06e8c0757a23b6bba5",
+  "build_digest": "26e4fe36691b2388123b7808cf45464332cc251b5ca408f920e656d1fac7a9ca",
   "release": {
     "release_state": "approved_public_edition",
-    "build_digest": "5dec061a8fd5cef1a57182cac452972c2c6447e26b859f06e8c0757a23b6bba5",
+    "build_digest": "26e4fe36691b2388123b7808cf45464332cc251b5ca408f920e656d1fac7a9ca",
     "publisher": "Honza Kašík",
     "publisher_url": null,
     "publisher_is_municipality": false,
     "correction_contact": "https://github.com/honza-kasik/litovle.cz/issues",
     "source_repository": "https://github.com/honza-kasik/municipal-development-framework",
     "approved_by": "Honza Kašík",
-    "approved_on": "2026-12-23",
+    "approved_on": "2026-12-25",
     "decisions": {
       "ai_disclosure": "approved",
       "principal_findings": "approved",
@@ -958,11 +958,11 @@
     "zdroje-metodika-a-omezeni.html"
   ],
   "outputs_sha256": {
-    "ATTRIBUTION.md": "1269d6fa09c4bd820400816bc1503d529a5bcf757e05d923fb8d522b94d4f5b8",
+    "ATTRIBUTION.md": "8cc03a14cc8d9e50cc283b22f3c3a7cf19517ce02b925318c917886246a37564",
     "LICENSES/AGPL-3.0-only.txt": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee",
     "LICENSES/CC-BY-SA-4.0.txt": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
     "THIRD-PARTY-NOTICES.md": "c5e8516b8059c8cb590561024aec62ac1cc23811f5a61d9198aba1ac66de20c9",
-    "assets/age-composition.js": "93e1d83bf70d9b645d4b55849daa1ff12a3454a6c7e1881f086b7def39782a9a",
+    "assets/age-composition.js": "7b2e255173ea39e7bbba98a19e79eead8542e0d4a6e71c2dab984871cdac7f6f",
     "assets/capacity-areas.js": "c428593571f694f9996dadf4cff92eb85c5a0a0c238b84d81e8fa78b401343ef",
     "assets/data/bydleni.js": "ead2d5202cbc335a6c20293fd775c66bcb87a1743a0e03ac3b7551c2873168ae",
     "assets/data/bydleni.json": "dfe7bc9d3fe70ccda4438ca0e3c4b44f24e28bcbe3c499acd087f3093f83df8a",
@@ -984,12 +984,12 @@
     "assets/data/srovnani_obci.json": "6b0de3fcaa10777fcc0c12d9a54c5c2d6fcd72d60f67a6af81a26b16ffa93612",
     "assets/data/vekove_slozeni.js": "4a9c9d3c2672c1e8b5d9ec1e2a9623dd9859f9d2431043a34c5026904880f5ed",
     "assets/data/vekove_slozeni.json": "043a33ff4b953e6641cf57bb9c860078f4da05b689096a0afc90312d6f06fc90",
-    "assets/fiscal-sensitivity.js": "1a86d9141fa1ca9562cc9e0ae48014ac07083bb5662a9eb3184a6584ccc86b04",
+    "assets/fiscal-sensitivity.js": "25c4b3dee98fcf9e63ecce8a914bae7583733ca8603d3ee65e200164f0bb8840",
     "assets/functional-expenditure.js": "5c4dc3e4570441cc0ced5c4acc203a3ff74bb8d8c197eb90e53d841e2b380571",
     "assets/housing-profiles.js": "7ead76b7c03b38f06c672b6fac403df801473f400a6df6b474f7c7d30f46e467",
-    "assets/lvd.js": "0a27df87dedead78174dddebff435e44015b5018780a726baacce5ad2f46ea10",
-    "bydleni.html": "9979f4328c1ad1351bdc8e6aaa5611a08dc2d76b5814e776874a1dba942f355d",
-    "claim-register.csv": "51bb7e2d5cf6a2adf3816790e945b326df5c64496eec40d519f49becbfb357c7",
+    "assets/lvd.js": "893f9227e1e29bb2e4f17d16b51f4144738ba52518d671a3495394c62112ad0b",
+    "bydleni.html": "f8aef015545a5780ab33a60bbe50904f1a0c4e9e2082a38ec8bf06ea85a1e609",
+    "claim-register.csv": "d8541c07873167da208038345d226197ab70a456c11c89cc49226979808c1285",
     "data/budovy-a-byty-podle-casti-obce.csv": "fc37420b143d609ef0100947dc041ab2bdb171838266bf2f73d57a5b5a670927",
     "data/capacity-comparison.csv": "d5d1a552d1f112c9f6c8a52d2133892268e65303f73e3d6c3f2586293f9ae9c9",
     "data/capacity-scenarios.csv": "7d9d6aff18a29c57635fae7cb01f0fb9d61b70d0ccf0f76df1ba7ef4953972d5",
@@ -1006,39 +1006,39 @@
     "data/scenario-linkage.csv": "83f84194efd3acaa39aad42dfd5e2d5f040b19acecfb35a2deda1e1127a99e7e",
     "data/scenario-series.csv": "86299fed33c54c5d672d31e0d9d3fc62839f6bf5cdfa7da25af07f6b3ea53933",
     "data/skoly-lekari-lekarny-podle-casti-obce.csv": "796d797a72d229d08df35b8085f6bd157aba43f31681cfe318b8e942a537f188",
-    "data/sources-public.json": "d7f8510bb60bb94b3219b5a3df8e5a8bd668dc1ac2d82ae258683dd5938f909f",
-    "data/spojeni-verejnou-dopravou.csv": "5733d003fb2c2f8133c31eef1501580ef04bfdf1bd3f42dfd92ee31e65a85274",
+    "data/sources-public.json": "081b401a2ae3b9ce73c4bee8fbad057bc7d7dccc66d72dda02ae4dea99b29b9c",
+    "data/spojeni-verejnou-dopravou.csv": "e988662b9eaf70b32806fb3ae701e5e9858cf7b935ea5ba7cdae4e9e7441956b",
     "data/srovnani-s-podobne-velkymi-obcemi.csv": "78e2b91361841cf6a65a14f13fb048dd811173813f5c804a6e47c96f149ebfda",
     "data/vekove-slozeni.csv": "de6e559f4b36497757b93217e3d24ffd088c21e86ddd52b2fef4ad4d79832a1e",
     "data/vydaje-podle-oblasti.csv": "00262a651cd57a6a2a54b6fcaa5fd54963e4366b6da02b91746e232d4b714276",
-    "distribution-inventory.json": "43f6164f69a0f1b8ed1be1694a7a31e622ac58adb88d2ada1a3be2b0ead8ede9",
-    "dojizdka.html": "1962525fb6c08930c4388695d9a865d726ef3d2dcfecb33f0ab097d9a3d25362",
-    "evidence-public.json": "14fffb44f4f00f175e00c1d061d9f30472fca4882464af6a2e9d5947d2296aed",
-    "finance.html": "8eb1b60da1a367ee138cf638d1c791fb0cc80dd101d5ac1479a0a4c42cf65374",
-    "finding-register.csv": "f7a2dbd45e7bf39f5deccd065975e58b1a76226ad22edcbb70c28dc34b3f3c23",
-    "fiskalni-scenare.html": "e0dbdec38f3a00b9eb8cd7a7dbbdfc86390ca0ee4d11b7d3bf6676045de21055",
-    "index.html": "7135189980cdc1288f71642966b5ac74d82cca15476ffc62225fa8d1d50d4f2c",
-    "kapacita.html": "f059bac0b0e3df8444674ce2bd57c74acaa782bdc17119f0c75a73c6400d9904",
-    "mapy.html": "93101e894abff854b94e61db10b7056c6eaedfb143ddfae1a7c9fe9c708b4eb5",
-    "obyvatelstvo.html": "0c8dbea3a04be5e7f682de66a5c803d03fe421fbfee9007dee0947533023f94a",
-    "potreba-bydleni.html": "9006050a954c9861005be804b8eb8d2819d40d87dd54fd947f0696d7ed3f0cbf",
-    "publication-validation.json": "dc5db9afacc69dab62a62a3ab3b710e9bc922c3f7cbd25232c55ec23ac057532",
-    "rud.html": "007aa6791ccd73ea4b218181e77d27f01253448b58ac4f9246d5e016662e6745",
-    "sluzby.html": "57972259f5fe484d0ef6e8e22856343d9d2b46c2e5bd85dd6aacd11b2deb4b48",
+    "distribution-inventory.json": "497f67ac8fa3ddd076d3fb6fe934971c567e55223a2979c49e42a30248b2ea87",
+    "dojizdka.html": "f2b246bc7f716a137f281c94cb76287af15275f00bbbde73bbac7ff670faebb5",
+    "evidence-public.json": "d2c161fbe393ce7136df67a3231f9139bb2c823d64f73ec855cc3e3c422d1d05",
+    "finance.html": "9e141df2f432c0a76c7adec1a3d2226bd976f3dc75a548d72fe1a282402d4d0d",
+    "finding-register.csv": "6b47f34ac8fe74b9b5e9dba09f856706d35c872e6b82d3ff829dfd02af5ee4ea",
+    "fiskalni-scenare.html": "22a3148608eb6e512898c5b053f8739799efd01f7024993aab7e40dc8a60e336",
+    "index.html": "2bb1daee47ed1ef891a082436cf757de6d3557a03765e05999e9120a02e2a06e",
+    "kapacita.html": "4788aba3e56796ef1569b3126a904bb61c76926a956bf42bb9bcb8ba11d7d8ad",
+    "mapy.html": "0ebdb51cf47ed056eacba6e8a61e3ba4aab6f2b507623e69d11e93aecee2c5d7",
+    "obyvatelstvo.html": "dedf4be775c4e8e66216652283d4c1591a16839c3a217d47bd091e1b275c771c",
+    "potreba-bydleni.html": "502c49a23c2c161277581693367aedc4ff9f3708bf857485c77f2df02422c933",
+    "publication-validation.json": "49b951c0a967361ac96b4156a54da9477bb279a468f7c1b4ccde33f205981a97",
+    "rud.html": "bd94f8cc8f4c52f58fc5c9916fd9f6c6dc6d660e2c8eb7208aaf2a63ae5fe8f3",
+    "sluzby.html": "19882301e6c4eb2c8f6e9c8c08ab07250add44151d3171efaf9c52e72e61ccae",
     "software-source/README.md": "2c373636e09e488d6532c68e2b1371cec5f41725bf88be2d7d46eba9b8c01ee9",
-    "software-source/age-composition.js": "93e1d83bf70d9b645d4b55849daa1ff12a3454a6c7e1881f086b7def39782a9a",
+    "software-source/age-composition.js": "7b2e255173ea39e7bbba98a19e79eead8542e0d4a6e71c2dab984871cdac7f6f",
     "software-source/capacity-areas.js": "c428593571f694f9996dadf4cff92eb85c5a0a0c238b84d81e8fa78b401343ef",
-    "software-source/fiscal-sensitivity.js": "1a86d9141fa1ca9562cc9e0ae48014ac07083bb5662a9eb3184a6584ccc86b04",
+    "software-source/fiscal-sensitivity.js": "25c4b3dee98fcf9e63ecce8a914bae7583733ca8603d3ee65e200164f0bb8840",
     "software-source/functional-expenditure.js": "5c4dc3e4570441cc0ced5c4acc203a3ff74bb8d8c197eb90e53d841e2b380571",
     "software-source/housing-profiles.js": "7ead76b7c03b38f06c672b6fac403df801473f400a6df6b474f7c7d30f46e467",
-    "software-source/lvd.js": "0a27df87dedead78174dddebff435e44015b5018780a726baacce5ad2f46ea10",
-    "software-source/styles.css": "741d2d1daf3f309114f50fdfddcf13363a330a55eb45a1fb9ba523381baa88c4",
-    "souvislosti.html": "12e1050ddbd4965a517114eaf358f486c0ab9a496c40d936598501d068cce663",
-    "spojeni.html": "70642ffcb459a0b37fa9892913c1734a7d220eb943142c06d86f6eaab3bf26dd",
-    "styles.css": "741d2d1daf3f309114f50fdfddcf13363a330a55eb45a1fb9ba523381baa88c4",
-    "uzemi.html": "42228123edef3f2562af15f0061b3bc87aa7512be1692a6fd788b375f8695fb4",
-    "uzemni-plany.html": "aa9ea3f2b64d0c3315edd16b1ea98cc8e651d0723d578671efa22bd876d6a66e",
-    "zdroje-metodika-a-omezeni.html": "7ca73475d3a027e709ce6b73c12008464c664b01cdd28df1e596ca4a3f264cc4"
+    "software-source/lvd.js": "893f9227e1e29bb2e4f17d16b51f4144738ba52518d671a3495394c62112ad0b",
+    "software-source/styles.css": "e17738294da2c0cc19fcdd562ef616269bdf0659b5c3106709a123421be905bc",
+    "souvislosti.html": "4bc8a4910910c59ab2f7ee05a8a527b3c7d7f84d503309d2e738b6de15b6c326",
+    "spojeni.html": "46a5c5c3c07ba1acbbdbce3bdadde8995f415d647e6b15b60c96d66d2913cbe7",
+    "styles.css": "e17738294da2c0cc19fcdd562ef616269bdf0659b5c3106709a123421be905bc",
+    "uzemi.html": "977faee9e16784ea163ca2cd9febf84d2a32b11816aaaafb6f1c19d39e0dc0b1",
+    "uzemni-plany.html": "04321974bda4c23b048618a96bd62f2c4f777ee6a5a1c4f02fddc6729858f8fe",
+    "zdroje-metodika-a-omezeni.html": "cd40c1efc1edaf1600cd5b6f519f2700cf13fefcb09c7e1aa729240a17222678"
   },
   "web_publication": "owner_approved_public_edition",
   "external_publication": false,
@@ -1265,7 +1265,7 @@
   "publisher_authorized": true,
   "files": {
     "ATTRIBUTION.md": {
-      "sha256": "1269d6fa09c4bd820400816bc1503d529a5bcf757e05d923fb8d522b94d4f5b8",
+      "sha256": "8cc03a14cc8d9e50cc283b22f3c3a7cf19517ce02b925318c917886246a37564",
       "bytes": 3956
     },
     "LICENSES/AGPL-3.0-only.txt": {
@@ -1281,8 +1281,8 @@
       "bytes": 1285
     },
     "assets/age-composition.js": {
-      "sha256": "93e1d83bf70d9b645d4b55849daa1ff12a3454a6c7e1881f086b7def39782a9a",
-      "bytes": 17414
+      "sha256": "7b2e255173ea39e7bbba98a19e79eead8542e0d4a6e71c2dab984871cdac7f6f",
+      "bytes": 12832
     },
     "assets/capacity-areas.js": {
       "sha256": "c428593571f694f9996dadf4cff92eb85c5a0a0c238b84d81e8fa78b401343ef",
@@ -1369,8 +1369,8 @@
       "bytes": 85382
     },
     "assets/fiscal-sensitivity.js": {
-      "sha256": "1a86d9141fa1ca9562cc9e0ae48014ac07083bb5662a9eb3184a6584ccc86b04",
-      "bytes": 16421
+      "sha256": "25c4b3dee98fcf9e63ecce8a914bae7583733ca8603d3ee65e200164f0bb8840",
+      "bytes": 15966
     },
     "assets/functional-expenditure.js": {
       "sha256": "5c4dc3e4570441cc0ced5c4acc203a3ff74bb8d8c197eb90e53d841e2b380571",
@@ -1381,16 +1381,16 @@
       "bytes": 1315
     },
     "assets/lvd.js": {
-      "sha256": "0a27df87dedead78174dddebff435e44015b5018780a726baacce5ad2f46ea10",
-      "bytes": 120272
+      "sha256": "893f9227e1e29bb2e4f17d16b51f4144738ba52518d671a3495394c62112ad0b",
+      "bytes": 105737
     },
     "bydleni.html": {
-      "sha256": "9979f4328c1ad1351bdc8e6aaa5611a08dc2d76b5814e776874a1dba942f355d",
-      "bytes": 99824
+      "sha256": "f8aef015545a5780ab33a60bbe50904f1a0c4e9e2082a38ec8bf06ea85a1e609",
+      "bytes": 103370
     },
     "claim-register.csv": {
-      "sha256": "51bb7e2d5cf6a2adf3816790e945b326df5c64496eec40d519f49becbfb357c7",
-      "bytes": 1868596
+      "sha256": "d8541c07873167da208038345d226197ab70a456c11c89cc49226979808c1285",
+      "bytes": 1930922
     },
     "data/budovy-a-byty-podle-casti-obce.csv": {
       "sha256": "fc37420b143d609ef0100947dc041ab2bdb171838266bf2f73d57a5b5a670927",
@@ -1457,12 +1457,12 @@
       "bytes": 15990
     },
     "data/sources-public.json": {
-      "sha256": "d7f8510bb60bb94b3219b5a3df8e5a8bd668dc1ac2d82ae258683dd5938f909f",
-      "bytes": 149497
+      "sha256": "081b401a2ae3b9ce73c4bee8fbad057bc7d7dccc66d72dda02ae4dea99b29b9c",
+      "bytes": 150059
     },
     "data/spojeni-verejnou-dopravou.csv": {
-      "sha256": "5733d003fb2c2f8133c31eef1501580ef04bfdf1bd3f42dfd92ee31e65a85274",
-      "bytes": 43032
+      "sha256": "e988662b9eaf70b32806fb3ae701e5e9858cf7b935ea5ba7cdae4e9e7441956b",
+      "bytes": 45451
     },
     "data/srovnani-s-podobne-velkymi-obcemi.csv": {
       "sha256": "78e2b91361841cf6a65a14f13fb048dd811173813f5c804a6e47c96f149ebfda",
@@ -1477,76 +1477,76 @@
       "bytes": 119263
     },
     "distribution-inventory.json": {
-      "sha256": "43f6164f69a0f1b8ed1be1694a7a31e622ac58adb88d2ada1a3be2b0ead8ede9",
-      "bytes": 29898
+      "sha256": "497f67ac8fa3ddd076d3fb6fe934971c567e55223a2979c49e42a30248b2ea87",
+      "bytes": 29897
     },
     "dojizdka.html": {
-      "sha256": "1962525fb6c08930c4388695d9a865d726ef3d2dcfecb33f0ab097d9a3d25362",
-      "bytes": 17549
+      "sha256": "f2b246bc7f716a137f281c94cb76287af15275f00bbbde73bbac7ff670faebb5",
+      "bytes": 19241
     },
     "evidence-public.json": {
-      "sha256": "14fffb44f4f00f175e00c1d061d9f30472fca4882464af6a2e9d5947d2296aed",
-      "bytes": 66926430
+      "sha256": "d2c161fbe393ce7136df67a3231f9139bb2c823d64f73ec855cc3e3c422d1d05",
+      "bytes": 68147457
     },
     "finance.html": {
-      "sha256": "8eb1b60da1a367ee138cf638d1c791fb0cc80dd101d5ac1479a0a4c42cf65374",
-      "bytes": 347953
+      "sha256": "9e141df2f432c0a76c7adec1a3d2226bd976f3dc75a548d72fe1a282402d4d0d",
+      "bytes": 370499
     },
     "finding-register.csv": {
-      "sha256": "f7a2dbd45e7bf39f5deccd065975e58b1a76226ad22edcbb70c28dc34b3f3c23",
-      "bytes": 11513137
+      "sha256": "6b47f34ac8fe74b9b5e9dba09f856706d35c872e6b82d3ff829dfd02af5ee4ea",
+      "bytes": 11734301
     },
     "fiskalni-scenare.html": {
-      "sha256": "e0dbdec38f3a00b9eb8cd7a7dbbdfc86390ca0ee4d11b7d3bf6676045de21055",
-      "bytes": 71252
+      "sha256": "22a3148608eb6e512898c5b053f8739799efd01f7024993aab7e40dc8a60e336",
+      "bytes": 71282
     },
     "index.html": {
-      "sha256": "7135189980cdc1288f71642966b5ac74d82cca15476ffc62225fa8d1d50d4f2c",
-      "bytes": 50474
+      "sha256": "2bb1daee47ed1ef891a082436cf757de6d3557a03765e05999e9120a02e2a06e",
+      "bytes": 51160
     },
     "kapacita.html": {
-      "sha256": "f059bac0b0e3df8444674ce2bd57c74acaa782bdc17119f0c75a73c6400d9904",
-      "bytes": 150591
+      "sha256": "4788aba3e56796ef1569b3126a904bb61c76926a956bf42bb9bcb8ba11d7d8ad",
+      "bytes": 150817
     },
     "mapy.html": {
-      "sha256": "93101e894abff854b94e61db10b7056c6eaedfb143ddfae1a7c9fe9c708b4eb5",
+      "sha256": "0ebdb51cf47ed056eacba6e8a61e3ba4aab6f2b507623e69d11e93aecee2c5d7",
       "bytes": 493847
     },
     "obyvatelstvo.html": {
-      "sha256": "0c8dbea3a04be5e7f682de66a5c803d03fe421fbfee9007dee0947533023f94a",
-      "bytes": 352759
+      "sha256": "dedf4be775c4e8e66216652283d4c1591a16839c3a217d47bd091e1b275c771c",
+      "bytes": 346916
     },
     "potreba-bydleni.html": {
-      "sha256": "9006050a954c9861005be804b8eb8d2819d40d87dd54fd947f0696d7ed3f0cbf",
-      "bytes": 118143
+      "sha256": "502c49a23c2c161277581693367aedc4ff9f3708bf857485c77f2df02422c933",
+      "bytes": 122551
     },
     "publication-validation.json": {
-      "sha256": "dc5db9afacc69dab62a62a3ab3b710e9bc922c3f7cbd25232c55ec23ac057532",
+      "sha256": "49b951c0a967361ac96b4156a54da9477bb279a468f7c1b4ccde33f205981a97",
       "bytes": 4781
     },
     "rud.html": {
-      "sha256": "007aa6791ccd73ea4b218181e77d27f01253448b58ac4f9246d5e016662e6745",
+      "sha256": "bd94f8cc8f4c52f58fc5c9916fd9f6c6dc6d660e2c8eb7208aaf2a63ae5fe8f3",
       "bytes": 14513
     },
     "sluzby.html": {
-      "sha256": "57972259f5fe484d0ef6e8e22856343d9d2b46c2e5bd85dd6aacd11b2deb4b48",
-      "bytes": 18935
+      "sha256": "19882301e6c4eb2c8f6e9c8c08ab07250add44151d3171efaf9c52e72e61ccae",
+      "bytes": 19863
     },
     "software-source/README.md": {
       "sha256": "2c373636e09e488d6532c68e2b1371cec5f41725bf88be2d7d46eba9b8c01ee9",
       "bytes": 162
     },
     "software-source/age-composition.js": {
-      "sha256": "93e1d83bf70d9b645d4b55849daa1ff12a3454a6c7e1881f086b7def39782a9a",
-      "bytes": 17414
+      "sha256": "7b2e255173ea39e7bbba98a19e79eead8542e0d4a6e71c2dab984871cdac7f6f",
+      "bytes": 12832
     },
     "software-source/capacity-areas.js": {
       "sha256": "c428593571f694f9996dadf4cff92eb85c5a0a0c238b84d81e8fa78b401343ef",
       "bytes": 5355
     },
     "software-source/fiscal-sensitivity.js": {
-      "sha256": "1a86d9141fa1ca9562cc9e0ae48014ac07083bb5662a9eb3184a6584ccc86b04",
-      "bytes": 16421
+      "sha256": "25c4b3dee98fcf9e63ecce8a914bae7583733ca8603d3ee65e200164f0bb8840",
+      "bytes": 15966
     },
     "software-source/functional-expenditure.js": {
       "sha256": "5c4dc3e4570441cc0ced5c4acc203a3ff74bb8d8c197eb90e53d841e2b380571",
@@ -1557,35 +1557,35 @@
       "bytes": 1315
     },
     "software-source/lvd.js": {
-      "sha256": "0a27df87dedead78174dddebff435e44015b5018780a726baacce5ad2f46ea10",
-      "bytes": 120272
+      "sha256": "893f9227e1e29bb2e4f17d16b51f4144738ba52518d671a3495394c62112ad0b",
+      "bytes": 105737
     },
     "software-source/styles.css": {
-      "sha256": "741d2d1daf3f309114f50fdfddcf13363a330a55eb45a1fb9ba523381baa88c4",
-      "bytes": 105742
+      "sha256": "e17738294da2c0cc19fcdd562ef616269bdf0659b5c3106709a123421be905bc",
+      "bytes": 94130
     },
     "souvislosti.html": {
-      "sha256": "12e1050ddbd4965a517114eaf358f486c0ab9a496c40d936598501d068cce663",
+      "sha256": "4bc8a4910910c59ab2f7ee05a8a527b3c7d7f84d503309d2e738b6de15b6c326",
       "bytes": 56530
     },
     "spojeni.html": {
-      "sha256": "70642ffcb459a0b37fa9892913c1734a7d220eb943142c06d86f6eaab3bf26dd",
-      "bytes": 46159
+      "sha256": "46a5c5c3c07ba1acbbdbce3bdadde8995f415d647e6b15b60c96d66d2913cbe7",
+      "bytes": 72872
     },
     "styles.css": {
-      "sha256": "741d2d1daf3f309114f50fdfddcf13363a330a55eb45a1fb9ba523381baa88c4",
-      "bytes": 105742
+      "sha256": "e17738294da2c0cc19fcdd562ef616269bdf0659b5c3106709a123421be905bc",
+      "bytes": 94130
     },
     "uzemi.html": {
-      "sha256": "42228123edef3f2562af15f0061b3bc87aa7512be1692a6fd788b375f8695fb4",
-      "bytes": 36704
+      "sha256": "977faee9e16784ea163ca2cd9febf84d2a32b11816aaaafb6f1c19d39e0dc0b1",
+      "bytes": 37877
     },
     "uzemni-plany.html": {
-      "sha256": "aa9ea3f2b64d0c3315edd16b1ea98cc8e651d0723d578671efa22bd876d6a66e",
+      "sha256": "04321974bda4c23b048618a96bd62f2c4f777ee6a5a1c4f02fddc6729858f8fe",
       "bytes": 17946
     },
     "zdroje-metodika-a-omezeni.html": {
-      "sha256": "7ca73475d3a027e709ce6b73c12008464c664b01cdd28df1e596ca4a3f264cc4",
+      "sha256": "cd40c1efc1edaf1600cd5b6f519f2700cf13fefcb09c7e1aa729240a17222678",
       "bytes": 149485
     }
   }

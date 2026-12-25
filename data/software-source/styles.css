@@ -46,7 +46,6 @@ summary{cursor:pointer;font-weight:600;padding:4px 0}
 .table-hint:has(+ .wide-wrap){display:block}
 .table-hint[hidden]{display:none!important}
 .lvd-scrollhint{font-size:.85rem;color:var(--muted);margin:2px 0 8px;text-align:right}
-.lvd-panel+.lvd-scrollhint{text-align:left}
 table{border-collapse:collapse;width:max-content;min-width:100%;margin:0;font-size:.92rem;table-layout:auto}
 caption{text-align:left;font-weight:600;padding:4px 0;caption-side:top}
 th,td{border-bottom:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left;overflow-wrap:break-word}
@@ -62,14 +61,11 @@ dl.glossary dt{font-weight:700;margin-top:.9em}dl.glossary dd{margin:0}
 .profile{border:1px solid var(--line);border-radius:4px;padding:10px 12px}
 .profile h3{margin:0 0 .3em}.profile dl{margin:0;font-size:.9rem}
 .profile dt{color:var(--muted)}.profile dd{margin:0 0 .35em}.profile p{margin:.3em 0 0}
-.area-body dl{display:grid;grid-template-columns:minmax(8rem,13rem) 1fr;gap:3px 12px;margin:6px 0;font-size:.92rem}
-.area-body dt{color:var(--muted)}.area-body dd{margin:0}.area-body ul{margin:0;padding-left:1.1em}
-@media(max-width:600px){.area-body dl{grid-template-columns:1fr}.area-body dd{margin-bottom:6px}}
 .state-unknown{color:#8a4b00}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;padding:14px 20px;margin-top:30px}
 /* interactive explorers and map (assets/lvd.js) */
-.lvd-explorer,.lvd-map{border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin:20px 0}
-.lvd-explorer>h3,.lvd-map>h3{margin-top:0}
+.lvd-explorer{border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin:20px 0}
+.lvd-explorer>h3{margin-top:0}
 .lvd-nojs{color:var(--muted);font-size:.92rem}
 .lvd-controls{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:flex-end;margin:0;font-size:.92rem}
 .lvd-toolbar{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:flex-end;margin:6px 0 4px;font-size:.92rem}
@@ -117,48 +113,18 @@ svg.lvd-chart{width:100%;height:auto;display:block;font-family:inherit}
 .lvd-chart text{font-size:12px;fill:#444}
 .lvd-axes .grid{stroke:#ececec}.lvd-axes .zero{stroke:#888;stroke-width:1.2}
 .lvd-axes text{font-size:12px;fill:#555}
-.lvd-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
-.lvd-line.main{stroke-width:3.5}.lvd-line.dash{stroke-dasharray:6 4}
-.lvd-band{fill:#d4d4d4;opacity:.6;stroke:none}
-.lvd-median{fill:none;stroke:#666;stroke-width:1.5;stroke-dasharray:4 3}
-.lvd-label{font-size:12px}.lvd-leader{stroke-width:1;opacity:.6}
+.lvd-line{fill:none;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}.lvd-line.main{stroke-width:3.5}
+.lvd-band{fill:var(--chart-band);opacity:.6;stroke:none}
+.lvd-median{fill:none;stroke:var(--chart-context);stroke-width:1.5;stroke-dasharray:4 3}
+.lvd-leader{stroke-width:1;opacity:.6}
 .lvd-crosshair{stroke:#999;stroke-width:1}.lvd-dot{stroke:#fff;stroke-width:2}
 .lvd-tooltip{position:absolute;background:#fff;border:1px solid #999;border-radius:4px;padding:6px 8px;
 font-size:.85rem;box-shadow:0 2px 6px rgba(0,0,0,.15);pointer-events:none;max-width:230px;z-index:2}
 .lvd-tooltip ul{list-style:none;margin:2px 0 0;padding:0}
 .lvd-legend{list-style:none;display:flex;flex-wrap:wrap;gap:4px 16px;padding:0;margin:6px 0;font-size:.88rem}
-.lvd-swatch{display:inline-block;width:20px;border-top:3px solid;margin-right:6px;vertical-align:middle}
-.lvd-swatch.dash{border-top-style:dashed}.lvd-swatch.band{border:0;height:10px;background:#d4d4d4}
 .lvd-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .lvd-note{font-size:.85rem;color:var(--muted);margin:4px 0}
-.lvd-key{display:inline-block;width:16px;height:12px;border:1px solid #555;vertical-align:middle;margin-right:4px}
-.lvd-mapwrap{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:12px}
-.lvd-mapstage{position:relative}
-.lvd-mapbtns{position:absolute;top:8px;right:8px;display:grid;grid-template-columns:repeat(2,44px);gap:4px}
-.lvd-mapbtns button{font:inherit;font-size:1.1rem;width:44px;height:44px;border:1px solid #888;border-radius:4px;background:#fff;cursor:pointer;padding:0}
-@media(max-width:760px){.lvd-mapwrap{grid-template-columns:1fr}svg.lvd-mapsvg{height:min(58vh,440px)}.lvd-panel{max-height:none!important;overflow:visible!important}
-.lvd-mapbtns{grid-template-columns:repeat(7,40px);top:auto;bottom:8px;right:8px}.lvd-mapbtns button{width:40px;height:40px}}
-svg.lvd-mapsvg{width:100%;height:min(70vh,560px);border:1px solid var(--line);background:#fbfbfb;
-touch-action:manipulation;cursor:grab;display:block}
-.layer-built{fill:#e2e2e2;stroke:none}.layer-q100{fill:#7fb2ee;opacity:.55;stroke:none}
-.layer-soil{fill:#f3c29b;opacity:.7;stroke:none}
-.lvd-key.layer-built{background:#e2e2e2}.lvd-key.layer-q100{background:#7fb2ee}.lvd-key.layer-soil{background:#f3c29b}
-.lvd-area{stroke:#191919;stroke-width:1.2px;vector-effect:non-scaling-stroke;cursor:pointer}
-.lvd-area.status-conditional{fill:#257de0;fill-opacity:.85}
-.lvd-area.status-unresolved{fill:url(#lvd-hatch)}
-.lvd-area.status-not_assessed{fill:#fff;stroke-dasharray:4 3}
-.lvd-area:hover{stroke-width:2.5px}
-.lvd-area.is-selected{stroke:#000;stroke-width:4px}
-.lvd-area.is-hidden{display:none}
-.lvd-key.status-conditional{background:#257de0}
-.lvd-key.status-unresolved{background:repeating-linear-gradient(45deg,#f47230 0 3px,#fff 3px 6px)}
-.lvd-key.status-not_assessed{background:#fff;border-style:dashed}
-.lvd-maplabels text{font-weight:600;fill:#333;paint-order:stroke;stroke:#fff;stroke-linejoin:round}
-.lvd-scale line{stroke:#191919;stroke-width:2px;vector-effect:non-scaling-stroke}
-.lvd-panel{border:1px solid var(--line);border-radius:4px;padding:8px 12px;max-height:min(70vh,560px);
-overflow:auto;font-size:.92rem}
-.lvd-panel h3{margin-top:0}.lvd-panel .area-body dl{grid-template-columns:1fr}
-@media print{nav.sections,.skip,header.site .links,.lvd-explorer,.lvd-map,.lvd-nojs{display:none!important}
+@media print{nav.sections,.skip,header.site .links,.lvd-explorer,.lvd-nojs{display:none!important}
 details{border:0;padding:0}a{color:inherit;text-decoration:none}html{font-size:10.5pt}
 main{max-width:none;padding:0}h2{break-after:avoid}figure,.verdict,.caveat,.profile{break-inside:avoid}
 thead{display:table-header-group}tr{break-inside:avoid}table{width:100%;table-layout:auto}
@@ -256,7 +222,6 @@ thead{display:table-header-group}tr{break-inside:avoid}table{width:100%;table-la
 .composition-publication .geo-panel dt { color: var(--muted); }
 .composition-publication .geo-panel dd { margin: 0; }
 .composition-publication .map-legend { list-style: none; padding: 0; margin: 6px 0; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: .88rem; }
-.composition-publication .map-legend .lvd-key { margin-right: 5px; }
 .composition-publication .lvd-profile { border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; margin: 18px 0; }
 .composition-publication .lvd-profile>h3 { margin-top: 0; }
 .composition-publication .lvd-profile .lvd-figure { margin: 6px 0; }
@@ -327,57 +292,6 @@ thead{display:table-header-group}tr{break-inside:avoid}table{width:100%;table-la
 @media print {
   .composition-publication .site-navigation, .composition-publication .page-contents { display: none; }
 }
-.composition-publication .outlook-plot { background: var(--soft); padding: 12px 16px; }
-.composition-publication .outlook-plot p { margin: 0 0 8px; font-weight: 700; }
-.composition-publication .outlook-plot ul { margin: 0; padding: 0; list-style: none; }
-.composition-publication .outlook-plot li {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) fit-content(14rem);
-  gap: 3px 12px;
-  margin-block: 8px;
-  align-items: end;
-}
-.composition-publication .outlook-plot strong { text-align: end; font-variant-numeric: tabular-nums; }
-.composition-publication .outlook-track {
-  grid-column: 1 / -1;
-  background: var(--line);
-  height: .55rem;
-  position: relative;
-}
-.composition-publication .outlook-track > span {
-  position: absolute;
-  height: 100%;
-  background: var(--accent);
-}
-@media print {
-  .composition-publication .outlook-plot { print-color-adjust: exact; break-inside: avoid; }
-}
-
-.composition-publication .population-outlook { max-width: 39rem; }
-.composition-publication .population-outlook svg { display: block; width: 100%; height: auto; }
-.composition-publication .population-outlook text { fill: currentColor; font: 13px system-ui, sans-serif; }
-.composition-publication .population-outlook figcaption { font-weight: 700; }
-.composition-publication .outlook-grid-line { stroke: var(--line); stroke-width: 1; }
-.composition-publication .outlook-series-1 { color: #155eb0; }
-.composition-publication .outlook-series-2 { color: #28643c; }
-.composition-publication .outlook-series-3 { color: #974324; }
-.composition-publication .outlook-series-2 .outlook-curve { stroke-dasharray: 8 4; }
-.composition-publication .outlook-series-3 .outlook-curve { stroke-dasharray: 2 4; }
-.composition-publication .outlook-curve { fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; }
-.composition-publication .population-outlook circle { fill: currentColor; }
-.composition-publication .outlook-legend {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 16px;
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  font-size: .9rem;
-}
-.composition-publication .outlook-legend li { display: flex; align-items: center; gap: .5rem; }
-.composition-publication .outlook-legend span { flex: 0 0 1.6rem; border-top: 3px solid currentColor; }
-.composition-publication .outlook-legend .outlook-series-2 { border-top-style: dashed; }
-.composition-publication .outlook-legend .outlook-series-3 { border-top-style: dotted; }
 
 .composition-publication .compact-contents ol {
   display: flex;
@@ -420,6 +334,24 @@ thead{display:table-header-group}tr{break-inside:avoid}table{width:100%;table-la
   --warn-line: #b86e00;
   --focus: #0f5b92;
   --radius: 16px;
+  /* Chart palette (issue #66), the only place with chart colours. 1 is the municipality or
+     the first series; the order is checked for colour-blind readers, do not reorder. */
+  --chart-1: #1b64be;
+  --chart-2: #c2571a;
+  --chart-3: #0b8a72;
+  --chart-4: #8a4fa3;
+  --chart-5: #b58b00;
+  --chart-6: #b8325f;
+  --chart-7: #4f7f1c;
+  --chart-observed: #17324e;
+  --chart-context: #6b7788;
+  --chart-band: #d5dde7;
+  --chart-near: #0b8a72;
+  --chart-slower: #e0a526;
+  --chart-much: #a8432f;
+  --chart-grid: #e2e9f1;
+  --chart-axis: #8595a8;
+  --chart-text: #4c5e72;
 }
 body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Inter", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--text); line-height: 1.62; -webkit-font-smoothing: antialiased; }
 a { color: var(--brand); text-decoration-color: color-mix(in srgb, var(--brand) 38%, transparent); text-underline-offset: 3px; }
@@ -550,24 +482,6 @@ details > .table-wrap { margin: 11px 13px; }
 .static-figure figcaption { color: #3b4e64; font-size: .88rem; font-weight: 600; margin: 0 0 6px; }
 .static-chart { border: 0 !important; background: transparent !important; border-radius: 8px; }
 .outlook-figure { max-width: 58rem; }
-.outlook-plot { border: 1px solid #d9e6f3; border-radius: 16px; background: linear-gradient(180deg, #f4f9ff, #fff); padding: 15px 18px; margin: 14px 0; }
-.outlook-plot p { color: #26425f; font-size: .88rem; margin-bottom: 10px; }
-.outlook-plot li { margin-block: 9px; }
-.outlook-plot strong { color: var(--brand-dark); font-size: .9rem; }
-.outlook-track { height: .58rem; border-radius: 999px; background: #e3ebf4; overflow: hidden; }
-.outlook-track > span { border-radius: 999px; background: linear-gradient(90deg, var(--brand), #17a3a0); }
-.population-outlook { max-width: 52rem; background: #fbfdff; border: 1px solid var(--line); border-radius: 16px; padding: 15px 17px 12px; box-shadow: 0 5px 18px rgba(16,36,62,.04); }
-.population-outlook figcaption { color: #243f5b; font-size: .93rem; margin-bottom: 4px; }
-.population-outlook svg { margin: 4px 0 2px; }
-.population-outlook text { fill: #4c5e72; font: 13px ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-.outlook-grid-line { stroke: #dfe9f3; stroke-width: 1; stroke-dasharray: 3 4; }
-.outlook-series-1 { color: #0f5f9c; }
-.outlook-series-2 { color: #0b7a66; }
-.outlook-series-3 { color: #c05a1b; }
-.outlook-curve { stroke-width: 3; }
-.outlook-legend { gap: 7px 9px; margin-top: 8px; }
-.outlook-legend li { background: #f0f6fc; border: 1px solid #dce8f4; border-radius: 999px; padding: 5px 10px; font-size: .8rem; color: #253e58; gap: .45rem; }
-.outlook-legend span { flex: 0 0 1.15rem; border-top-width: 3px; }
 .outlook-totals { max-width: 52rem; gap: 12px; margin: 14px 0; }
 .outlook-totals div { background: linear-gradient(180deg, #f4f9fe, #fff); border: 1px solid #d6e5f3; border-left: 4px solid var(--brand); border-radius: 13px; padding: 12px 14px; }
 .outlook-totals dt { color: #4d6077; font-size: .82rem; }
@@ -597,9 +511,9 @@ svg.geo-svg { border: 0; background: #fbfdff; }
 .geo-panel dl { grid-template-columns: minmax(7rem, 11rem) 1fr; }
 .lvd-profile { background: #fbfdff; }
 .lvd-scrollhint { color: var(--muted); }
-.lvd-chart text { fill: #4c5e72; }
-.lvd-axes .grid { stroke: #e5edf5; }
-.lvd-axes .zero { stroke: #9fb0c3; }
+.lvd-chart text { fill: var(--chart-text); }
+.lvd-axes .grid { stroke: var(--chart-grid); }
+.lvd-axes .zero { stroke: var(--chart-axis); }
 .lvd-legend { font-size: .84rem; }
 .lvd-tooltip { border-radius: 10px; box-shadow: 0 10px 26px rgba(16,36,62,.16); border-color: #cbd8e6; }
 .map-legend { font-size: .84rem; }
@@ -625,8 +539,6 @@ svg.geo-svg { border: 0; background: #fbfdff; }
   table { font-size: .86rem; }
   caption { padding: 9px 11px; font-size: .82rem; }
   th, td { padding: 7px 9px; }
-  .outlook-plot { padding: 12px 13px; }
-  .population-outlook { padding: 11px 11px 8px; }
   .geo-map, .lvd-explorer, .lvd-profile { padding: 13px 12px; border-radius: 15px; }
 }
 
@@ -642,22 +554,15 @@ svg.geo-svg { border: 0; background: #fbfdff; }
   .composition-publication .hero .lead, .composition-publication .hero .lead strong, .composition-publication .eyebrow { color: #000 !important; }
   .composition-publication .hero .page-contents { display: none !important; }
   .composition-publication .reader-guide, .composition-publication .plain-intro, .composition-publication .scope-note { background: #fff !important; border: 1px solid #bbb; box-shadow: none; }
-  .composition-publication .reader-guide li, .composition-publication .scenario-card, .composition-publication .kpi, .composition-publication .overview-card, .composition-publication .outlook-plot, .composition-publication .population-outlook, .composition-publication .static-figure:has(> svg.static-chart), .composition-publication .geo-map, .composition-publication .lvd-explorer, .composition-publication .lvd-profile { background: #fff !important; box-shadow: none; border-color: #bbb; }
+  .composition-publication .reader-guide li, .composition-publication .scenario-card, .composition-publication .kpi, .composition-publication .overview-card, .composition-publication .line-chart, .composition-publication .static-figure:has(> svg.static-chart), .composition-publication .geo-map, .composition-publication .lvd-explorer, .composition-publication .lvd-profile { background: #fff !important; box-shadow: none; border-color: #bbb; }
   .table-wrap { box-shadow: none; border-color: #bbb; }
   caption, thead th { background: #fff !important; color: #000 !important; }
-  .composition-publication .hero .page-contents, .composition-publication .reader-guide, .composition-publication .outlook-legend li { background: #fff !important; color: #000 !important; border-color: #bbb; }
-  .composition-publication .outlook-legend li { border: 1px solid #bbb; }
+  .composition-publication .hero .page-contents, .composition-publication .reader-guide { background: #fff !important; color: #000 !important; border-color: #bbb; }
 }
 .composition-publication .plain-intro .plain-intro-more { margin-top: 7px; font-size: .8rem; }
 .composition-publication .plain-intro .plain-intro-more a { font-weight: 650; }
 
 /* Overview population chart: observed history and scenarios are visually separated. */
-.composition-publication .population-outlook .outlook-observed-band { fill: #edf4fb; }
-.composition-publication .population-outlook .outlook-divider { stroke: #9fb2c7; stroke-width: 1; stroke-dasharray: 4 4; }
-.composition-publication .population-outlook .outlook-phase-label { font-size: 10.5px; font-weight: 700; fill: #536b84; letter-spacing: .02em; }
-.composition-publication .outlook-series-observed { color: #17324e; }
-.composition-publication .outlook-observed-curve { stroke-width: 3.2; }
-.composition-publication .outlook-legend .outlook-series-observed { border-top-style: solid; }
 .composition-publication .outlook-table-title { margin: 12px 0 2px; font-size: .82rem; font-weight: 750; color: var(--brand-dark); }
 .composition-publication .outlook-annual-values .table-wrap { margin-top: 6px; }
 .composition-publication .outlook-annual-values .table-wrap:first-of-type { margin-top: 0; }
@@ -668,11 +573,7 @@ svg.geo-svg { border: 0; background: #fbfdff; }
 .composition-publication .geo-hint { margin: 0 0 9px; font-size: .8rem; line-height: 1.45; color: var(--muted); }
 .composition-publication .geo-panel dl { grid-template-columns: minmax(6.5rem, 10rem) minmax(0, 1fr); gap: 4px 12px; }
 .composition-publication .geo-panel dt,
-.composition-publication .geo-panel dd,
-.composition-publication .area-body dt,
-.composition-publication .area-body dd,
-.composition-publication .lvd-panel dt,
-.composition-publication .lvd-panel dd { min-width: 0; overflow-wrap: anywhere; word-break: break-word; }
+.composition-publication .geo-panel dd { min-width: 0; overflow-wrap: anywhere; word-break: break-word; }
 .composition-publication .geo-panel dd { color: #33475c; }
 @media (max-width: 540px) {
   .composition-publication .geo-panel dl { grid-template-columns: minmax(0, 1fr); gap: 1px; }
@@ -680,12 +581,6 @@ svg.geo-svg { border: 0; background: #fbfdff; }
 }
 
 /* Overview migration charts: observed arrivals/departures use solid lines. */
-.composition-publication .outlook-migration-arrivals { color: #0f5f9c; }
-.composition-publication .outlook-migration-departures { color: #c05a1b; }
-.composition-publication .outlook-migration-arrivals .outlook-curve,
-.composition-publication .outlook-migration-departures .outlook-curve { stroke-dasharray: none; }
-.composition-publication .outlook-legend .outlook-migration-arrivals,
-.composition-publication .outlook-legend .outlook-migration-departures { border-top-style: solid; }
 
 /* Peer comparison transparency: definition beside results and full peer list in details. */
 .composition-publication .peer-context { max-width: 58rem; font-size: .93rem; line-height: 1.6; color: #34485f; }
@@ -900,6 +795,9 @@ svg.geo-svg { border: 0; background: #fbfdff; }
   .composition-publication .geo-app:not(.is-layers-open) .geo-layers-panel { display: none; }
   .composition-publication .geo-app:not(.has-selection) .geo-detail-panel { display: none; }
   .composition-publication .geo-close-layers { display: inline-flex; align-items: center; }
+  /* The layer panel opens as a sheet over the bottom of the screen, so the map stays in view. */
+  .composition-publication .geo-app.is-layers-open .geo-layers-panel { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; max-height: 46vh; overflow: auto; overscroll-behavior: contain; border-radius: 16px 16px 0 0; box-shadow: 0 -10px 28px rgba(16, 42, 67, .2); padding: 12px 14px calc(14px + env(safe-area-inset-bottom, 0px)); }
+  .composition-publication .geo-app.is-layers-open .geo-layers-panel .geo-side-head { position: sticky; top: -12px; z-index: 1; background: #fbfdff; padding: 4px 0; }
   .composition-publication .geo-legend-list { gap: 5px 10px; }
   .composition-publication .geo-layer-label { min-height: 40px; }
 }
@@ -914,26 +812,8 @@ svg.geo-svg { border: 0; background: #fbfdff; }
 
 /* Demography migration chart */
 :is(.demography-publication,.composition-publication) .migration-chart{max-width:100%}
-:is(.demography-publication,.composition-publication) .migration-bar-chart{border:1px solid #d9e6f3;border-radius:16px;background:linear-gradient(180deg,#f4f9ff,#fff);padding:15px 18px;margin:14px 0}
 :is(.demography-publication,.composition-publication) .migration-chart-meta{margin:0 0 6px;font-size:.9rem;color:#26425f}
-:is(.demography-publication,.composition-publication) .migration-legend{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;padding:0;margin:6px 0 10px;font-size:.88rem}
-:is(.demography-publication,.composition-publication) .migration-legend li{display:flex;align-items:center;gap:6px}
-:is(.demography-publication,.composition-publication) .migration-swatch{display:inline-block;width:1.5rem;height:.8rem;border:1px solid #7a4b00;border-radius:2px;flex:0 0 auto}
-:is(.demography-publication,.composition-publication) .migration-swatch-arrivals,
-:is(.demography-publication,.composition-publication) .migration-bar-arrivals{background:#1b64be;border:1px solid #14508f}
-:is(.demography-publication,.composition-publication) .migration-swatch-departures,
-:is(.demography-publication,.composition-publication) .migration-bar-departures{background:repeating-linear-gradient(45deg,#7a4b00 0 3px,#fff 3px 6px);border:1px solid #7a4b00}
-:is(.demography-publication,.composition-publication) .migration-bars{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:12px}
-:is(.demography-publication,.composition-publication) .migration-bars>li{display:block;border-top:1px solid var(--line);padding-top:8px;min-width:0}
-:is(.demography-publication,.composition-publication) .migration-peer{display:block;font-size:.92rem;margin-bottom:4px;overflow-wrap:anywhere;text-align:left}
-:is(.demography-publication,.composition-publication) .migration-bar-row{display:grid;grid-template-columns:5.4rem minmax(0,1fr) 3.4rem;gap:6px 8px;align-items:center;font-size:.9rem;margin:3px 0;min-width:0}
-:is(.demography-publication,.composition-publication) .migration-series-label{color:#333}
-:is(.demography-publication,.composition-publication) .migration-track{display:block;height:1rem;border-radius:3px;background:#e3ebf4;overflow:hidden;border:1px solid #cfdae7}
-:is(.demography-publication,.composition-publication) .migration-bar{display:block;height:100%;box-sizing:border-box}
-:is(.demography-publication,.composition-publication) .migration-value{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 :is(.demography-publication,.composition-publication) .migration-chart-source{font-size:.85rem;color:var(--muted);margin:8px 0 0;overflow-wrap:anywhere}
-@media(max-width:520px){:is(.demography-publication,.composition-publication) .migration-bar-row{grid-template-columns:4.4rem minmax(0,1fr) 2.8rem;gap:4px 6px;font-size:.84rem}}
-@media print{:is(.demography-publication,.composition-publication) .migration-bar-chart{break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 
 /* Age composition section – progressive enhancement with static no-JS fallback */
 .composition-publication .age-composition [hidden] { display: none !important; }
@@ -959,7 +839,6 @@ svg.geo-svg { border: 0; background: #fbfdff; }
 @media (min-width: 1100px) {
   .composition-publication .age-chart-layout { grid-template-columns: minmax(0, 1.25fr) minmax(260px, .75fr); }
   .composition-publication .age-composition.is-ready .age-chart-layout { grid-template-columns: minmax(0, 760px) minmax(260px, 1fr); }
-  .composition-publication .age-chart-layout .age-static-figure { max-width: 760px; }
   .composition-publication .age-interactive-chart { min-width: 0; }
   .composition-publication .age-exact { grid-column: 1 / -1; }
 }
@@ -968,7 +847,6 @@ svg.geo-svg { border: 0; background: #fbfdff; }
 .composition-publication .age-all-values { border: 1px solid #d9e6f3; border-radius: 12px; padding: 8px 12px; margin: 12px 0; background: #fbfdff; }
 .composition-publication .age-table-note { font-size: .88rem; color: #3b4e64; margin: 6px 0 8px; }
 .composition-publication .age-downloads a { font-weight: 600; }
-.composition-publication .age-static-figure .static-chart { max-width: 760px; }
 .composition-publication .age-explanation { border-left: 4px solid #1b64be; padding: 4px 0 4px 12px; margin: 14px 0; }
 .composition-publication .age-explanation h3 { margin: 0 0 6px; font-size: 1.05rem; }
 .composition-publication .age-explanation p { margin: 6px 0; max-width: 88ch; }
@@ -986,10 +864,6 @@ svg.geo-svg { border: 0; background: #fbfdff; }
 }
 
 /* Wrapping HTML legend for selected age-composition groups */
-.composition-publication .age-legend { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 0; margin: 8px 0 0; }
-.composition-publication .age-legend-item { display: inline-flex; align-items: center; gap: 6px; min-width: 0; max-width: 100%; font-size: .86rem; line-height: 1.3; }
-.composition-publication .age-legend-swatch { width: 2.25rem; height: .7rem; flex: 0 0 auto; display: block; }
-.composition-publication .age-legend-label { overflow-wrap: anywhere; }
 
 /* Fiscal sensitivity section – conditional assumptions and horizon-safe variants */
 .composition-publication .fiscal-sensitivity [hidden] { display: none !important; }
@@ -1015,16 +889,6 @@ svg.geo-svg { border: 0; background: #fbfdff; }
 .composition-publication .fiscal-sensitivity-group:first-of-type { border-top: 0; padding-top: 0; margin-top: 0; }
 .composition-publication .fiscal-sensitivity-group h4 { margin: 0 0 4px; font-size: .98rem; color: #21354d; }
 .composition-publication .fiscal-sensitivity-basis { margin: 0 0 8px; font-size: .86rem; color: #40536b; max-width: 95ch; }
-.composition-publication .fiscal-sensitivity-bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.composition-publication .fiscal-sensitivity-bar-item { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(7.5rem, auto) minmax(170px, 1fr); gap: 6px 12px; align-items: center; }
-.composition-publication .fiscal-sensitivity-bar-label { color: #21354d; overflow-wrap: anywhere; line-height: 1.35; }
-.composition-publication .fiscal-sensitivity-bar-value { text-align: end; white-space: nowrap; font-variant-numeric: tabular-nums; color: #191919; }
-.composition-publication .fiscal-sensitivity-bar-track { position: relative; display: block; height: 1.15rem; border: 1px solid #cfdae7; border-radius: 4px; background: linear-gradient(90deg, #f0f5fa 0 49.6%, #7f93a8 49.6% 50.4%, #f0f5fa 50.4% 100%); overflow: hidden; }
-.composition-publication .fiscal-sensitivity-bar { position: absolute; top: 0; bottom: 0; display: block; box-sizing: border-box; min-width: 0; }
-.composition-publication .fiscal-sensitivity-bar.is-positive { background: #1b64be; }
-.composition-publication .fiscal-sensitivity-bar.is-negative { background: repeating-linear-gradient(45deg, #c05a1b 0 3px, #f7d9c5 3px 6px); border: 1px solid #9a4613; }
-.composition-publication .fiscal-sensitivity-bar.is-bounded { background: #e7edf4; border: 1px dashed #40536b; }
-.composition-publication .fiscal-sensitivity-bar.is-zero { background: #40536b; min-width: 2px; }
 .composition-publication .fiscal-sensitivity-chart-note { font-size: .86rem; color: #40536b; margin: 10px 0 0; max-width: 92ch; }
 .composition-publication .fiscal-sensitivity-exact, .composition-publication .fiscal-sensitivity-all-values { border: 1px solid #d9e6f3; border-radius: 12px; padding: 8px 12px; margin: 12px 0; background: #fff; }
 .composition-publication .fiscal-sensitivity-all-values { background: #fbfdff; }
@@ -1039,8 +903,6 @@ svg.geo-svg { border: 0; background: #fbfdff; }
   .composition-publication .fiscal-sensitivity-controls-main { align-items: stretch; }
   .composition-publication .fiscal-sensitivity-field { min-width: 100%; }
   .composition-publication .fiscal-sensitivity-variants-button { width: 100%; }
-  .composition-publication .fiscal-sensitivity-bar-item { grid-template-columns: minmax(0, 1fr) auto; }
-  .composition-publication .fiscal-sensitivity-bar-track { grid-column: 1 / -1; }
   .composition-publication .fiscal-sensitivity-chart-layout { display: block; }
   .composition-publication .fiscal-sensitivity-interactive-chart { overflow-x: auto; }
 }
@@ -1050,8 +912,6 @@ svg.geo-svg { border: 0; background: #fbfdff; }
 }
 
 /* Explicit zero axis and equal-bounds marker for fiscal sensitivity interval bars */
-.composition-publication .fiscal-sensitivity-zero-axis { position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: #52677e; transform: translateX(-0.5px); pointer-events: none; }
-.composition-publication .fiscal-sensitivity-bar.is-bounded.is-equal-bounds { border-left: 2px solid #40536b; min-width: 0; }
 /* Quiet evidence layer (#38): one source line per block, factual notes without alarm styling. */
 .composition-publication .source-line { font-size: .84rem; color: var(--muted); margin: 6px 0 16px; }
 .composition-publication .source-line a { color: inherit; }
@@ -1090,22 +950,7 @@ nav.subnav a[aria-current=page] { color: var(--brand-dark); box-shadow: inset 0 
 .composition-publication .fx-controls { margin: 10px 0 12px; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
 .composition-publication .fx-controls select { font: inherit; padding: 4px 8px; border-radius: 8px; border: 1px solid var(--line); }
 .composition-publication .fx-status { color: var(--muted); font-size: .9rem; }
-.composition-publication .fx-chart { margin: 12px 0; padding: 14px 16px; border: 1px solid #d9e6f3; border-radius: 16px; background: linear-gradient(180deg,#f4f9ff,#fff); }
-.composition-publication .fx-chart figcaption { font-weight: 650; font-size: .92rem; margin-bottom: 8px; }
-.composition-publication .fx-legend { display: inline-flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-weight: 400; color: var(--muted); margin-left: 6px; }
-.composition-publication .fx-key { display: inline-block; width: 14px; height: 10px; vertical-align: middle; }
-.composition-publication .fx-bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
-.composition-publication .fx-bars > li { display: grid; gap: 2px; min-width: 0; }
-.composition-publication .fx-label { font-size: .9rem; overflow-wrap: anywhere; }
-.composition-publication .fx-bar-row { display: grid; grid-template-columns: minmax(0,1fr) 5.6rem; gap: 8px; align-items: center; }
-.composition-publication .fx-track { display: flex; height: 14px; min-width: 0; }
-.composition-publication .fx-seg { display: block; height: 100%; box-sizing: border-box; }
-.composition-publication .fx-current { background: #1b64be; border: 1px solid #14508f; }
-.composition-publication .fx-capital { background: repeating-linear-gradient(45deg,#0f7a6c 0 3px,#fff 3px 6px); border: 1px solid #0f7a6c; }
-.composition-publication .fx-value { font-variant-numeric: tabular-nums; font-weight: 650; font-size: .88rem; text-align: right; white-space: nowrap; }
-.composition-publication .fx-split { font-size: .78rem; color: var(--muted); }
-@media print { .composition-publication .fx-chart { break-inside: avoid; print-color-adjust: exact; -webkit-print-color-adjust: exact; } .composition-publication .fx-controls { display: none !important; } }
-.composition-publication .fx-chart { max-width: 60rem; }
+@media print { .composition-publication .fx-controls { display: none !important; } }
 /* Household profiles and housing sensitivities (issues #39, #31) */
 .composition-publication .hp-controls { margin: 12px 0; padding: 12px 14px; border: 1px solid #d9e6f3; border-radius: 14px; background: #f7fbff; max-width: 60rem; }
 .composition-publication .hp-controls label { display: block; font-weight: 650; margin-bottom: 6px; }
@@ -1118,40 +963,10 @@ nav.subnav a[aria-current=page] { color: var(--brand-dark); box-shadow: inset 0 
 .composition-publication .hp-status { margin: 8px 0 0; font-size: .9rem; }
 .composition-publication .hp-key { font-size: 1.05rem; }
 .composition-publication .hp-key strong { font-size: 1.6rem; font-variant-numeric: tabular-nums; margin-right: 4px; }
-.composition-publication .sb-chart { margin: 12px 0; padding: 14px 16px; border: 1px solid #d9e6f3; border-radius: 16px; background: linear-gradient(180deg,#f4f9ff,#fff); max-width: 60rem; }
-.composition-publication .sb-chart figcaption { font-weight: 650; font-size: .92rem; margin-bottom: 8px; }
-.composition-publication .sb-bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.composition-publication .sb-bars > li { display: grid; gap: 2px; min-width: 0; }
-.composition-publication .sb-label { font-size: .9rem; overflow-wrap: anywhere; }
-.composition-publication .sb-row { display: grid; grid-template-columns: minmax(0,1fr) 4.6rem; gap: 8px; align-items: center; }
-.composition-publication .sb-track { position: relative; height: 14px; min-width: 0; background: linear-gradient(to right, transparent calc(50% - 1px), #5b6675 calc(50% - 1px), #5b6675 calc(50% + 1px), transparent calc(50% + 1px)); }
-.composition-publication .sb-bar { position: absolute; top: 0; height: 100%; box-sizing: border-box; }
-.composition-publication .sb-pos { left: 50%; background: #1b64be; border: 1px solid #14508f; }
-.composition-publication .sb-neg { right: 50%; background: repeating-linear-gradient(45deg,#7a4b00 0 3px,#fff 3px 6px); border: 1px solid #7a4b00; }
-.composition-publication .sb-value { font-variant-numeric: tabular-nums; font-weight: 650; font-size: .88rem; text-align: right; white-space: nowrap; }
-@media print { .composition-publication .sb-chart { break-inside: avoid; print-color-adjust: exact; -webkit-print-color-adjust: exact; } .composition-publication .hp-controls { display: none !important; } }
+@media print { .composition-publication .hp-controls { display: none !important; } }
 /* Tables size to their content; a nominal numeric heading width lets long headings wrap instead
    of widening the table, while cell values keep their natural width. */
 @media (min-width: 48rem) { .composition-publication thead th.num-head { width: 6.5rem; } }
-/* Census category shares (issue #32): one complete partition per chart, values as text. */
-.composition-publication .cb-chart { margin: 12px 0; padding: 14px 16px; border: 1px solid #d9e6f3; border-radius: 16px; background: linear-gradient(180deg,#f4f9ff,#fff); max-width: 60rem; }
-.composition-publication .cb-chart figcaption { font-weight: 650; font-size: .92rem; margin-bottom: 8px; }
-.composition-publication .cb-bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.composition-publication .cb-bars > li { display: grid; grid-template-columns: minmax(0,1fr); gap: 2px; min-width: 0; }
-.composition-publication .cb-label { font-size: .9rem; overflow-wrap: anywhere; }
-.composition-publication .cb-row { display: grid; grid-template-columns: minmax(0,1fr) 4.2rem; gap: 8px; align-items: center; }
-.composition-publication .cb-track { display: block; height: 14px; min-width: 0; }
-.composition-publication .cb-bar { display: block; height: 100%; background: #1b64be; border: 1px solid #14508f; box-sizing: border-box; }
-.composition-publication .cb-value { font-variant-numeric: tabular-nums; font-weight: 650; font-size: .88rem; text-align: right; white-space: nowrap; }
-.composition-publication .cb-count { font-size: .78rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.composition-publication .cb-unknown .cb-bar { background: repeating-linear-gradient(45deg,#6b7280 0 3px,#fff 3px 6px); border-color: #6b7280; }
-.composition-publication .cb-unknown .cb-label { color: var(--muted); }
-@media print { .composition-publication .cb-chart { break-inside: avoid; print-color-adjust: exact; -webkit-print-color-adjust: exact; } }
-@media (min-width: 48rem) {
-  .composition-publication .cb-bars { gap: 6px; }
-  .composition-publication .cb-bars > li { grid-template-columns: 15rem minmax(0,1fr); column-gap: 14px; align-items: center; }
-  .composition-publication .cb-label { grid-row: span 2; }
-}
 
 /* Capacity areas (#33): filter, sortable headers and area conditions. */
 .ca-filter { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; margin: .75rem 0 .5rem; }
@@ -1166,3 +981,83 @@ th[aria-sort="descending"] .ca-sort::after { content: " ▼"; }
 .ca-conditions li ul { margin: .25rem 0 0; padding-left: 1.1rem; }
 .ca-conditions li li { margin: .2rem 0; font-size: .92rem; }
 .ca-conditions > li:target { background: #fff8e1; outline: 2px solid #e0b000; outline-offset: 2px; }
+
+/* Public-transport journeys by how much longer they take than the fastest one. */
+
+/* One horizontal bar chart for every page and script (chart_components.py, issue #66). */
+.bar-chart { margin: 14px 0; padding: 15px 18px; border: 1px solid #d9e6f3; border-radius: 16px; background: #fbfdff; max-width: 60rem; box-sizing: border-box; }
+:is(.static-figure, .lvd-profile, .migration-chart) .bar-chart { max-width: none; }
+.fiscal-sensitivity-static-figure .bar-chart { max-width: 60rem; }
+.bar-chart > figcaption, .bar-title { margin: 0 0 10px; font-size: .92rem; font-weight: 650; color: #243f5b; }
+.bar-legend { display: flex; flex-wrap: wrap; gap: 4px 18px; list-style: none; margin: 0 0 12px; padding: 0; font-size: .86rem; color: var(--chart-text); }
+.bar-legend li { display: flex; align-items: center; gap: 7px; margin: 0; }
+.bar-key { flex: 0 0 auto; width: 16px; height: 12px; border-radius: 3px; }
+.bar-rows { display: grid; gap: 11px; list-style: none; margin: 0; padding: 0; }
+.bar-rows > li { display: grid; grid-template-columns: minmax(0, 1fr); gap: 3px 16px; margin: 0; min-width: 0; }
+.bar-label { font-size: .9rem; line-height: 1.35; overflow-wrap: anywhere; }
+.bar-body { display: grid; gap: 3px; min-width: 0; }
+.bar-line { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, var(--bar-value, 7ch)); gap: 10px; align-items: center; font-size: .88rem; }
+.bar-line.has-series { grid-template-columns: 4.6rem minmax(0, 1fr) minmax(0, var(--bar-value, 7ch)); }
+.bar-series { font-size: .8rem; color: var(--chart-text); }
+.bar-track { position: relative; display: block; height: 14px; }
+.bar-track::before { content: ""; position: absolute; left: var(--bar-zero, 0%); top: -3px; bottom: -3px; width: 1px; background: var(--chart-axis); }
+.bar-mark { position: absolute; top: 0; bottom: 0; min-width: 2px; box-sizing: border-box; border-radius: 0 4px 4px 0; }
+.bar-mark + .bar-mark { min-width: 5px; border-left: 2px solid #fbfdff; }
+.bar-mark:has(+ .bar-mark) { border-radius: 0; }
+.bar-value { font-weight: 650; text-align: right; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.bar-note { font-size: .8rem; line-height: 1.4; color: var(--chart-text); }
+p.bar-note { margin: 12px 0 0; }
+.is-muted > .bar-label { color: var(--muted); }
+.bar-main { background: var(--chart-1); }
+.bar-second { background: repeating-linear-gradient(45deg, var(--chart-2) 0 4px, color-mix(in srgb, var(--chart-2) 55%, #fff) 4px 7px); }
+.bar-second.bar-mark:not([style^="left:0.00%"]) { border-radius: 4px 0 0 4px; }
+.bar-third { background: repeating-linear-gradient(45deg, var(--chart-3) 0 4px, color-mix(in srgb, var(--chart-3) 50%, #fff) 4px 7px); }
+.bar-context { background: var(--chart-context); }
+.bar-unknown { background: repeating-linear-gradient(45deg, var(--chart-context) 0 3px, #fff 3px 6px); }
+.bar-range.bar-mark, .bar-range.bar-key { background: color-mix(in srgb, var(--chart-1) 22%, #fff); border: 1.5px solid var(--chart-1); border-radius: 4px; }
+.bar-near { background: var(--chart-near); }
+.bar-slower { background: var(--chart-slower); }
+.bar-much { background: var(--chart-much); }
+@media (min-width: 48rem) {
+  .bar-rows > li { grid-template-columns: 15rem minmax(0, 1fr); align-items: start; }
+}
+@media print { .bar-chart { break-inside: avoid; } .bar-mark, .bar-key { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }
+@media (forced-colors: active) { .bar-mark, .bar-key { forced-color-adjust: none; } }
+/* Parts shared by the line charts and the age pyramid. */
+.chart-grid { stroke: var(--chart-grid); stroke-width: 1; }
+.static-chart text { fill: var(--chart-text); }
+.static-chart text[font-weight] { fill: var(--text); }
+.static-figure > svg.static-chart.age-pyramid { max-width: 44rem; }
+.chart-fill-1 { fill: var(--chart-1); }
+.chart-fill-2 { fill: var(--chart-2); }
+.chart-hover { fill: transparent; }
+.age-chart-title { font-weight: 650; font-size: .95rem; margin: 0 0 8px; }
+
+/* Line charts: static ones from chart_components.line_chart, interactive ones from drawLines. */
+.line-chart, .age-interactive-chart:not([hidden]) { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px; box-shadow: 0 6px 20px rgba(16,36,62,.045); }
+.line-chart { max-width: 36rem; }
+.line-chart figcaption { color: #243f5b; font-size: .93rem; font-weight: 700; margin-bottom: 4px; }
+.line-chart svg { display: block; width: 100%; height: auto; margin: 4px 0 2px; }
+.line-chart text { fill: var(--chart-text); font-size: 13px; }
+.line-chart circle { fill: currentColor; }
+.line-curve { fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.line-chart .line-observed-band { fill: #edf4fb; }
+.line-chart .line-divider { stroke: #9fb2c7; stroke-width: 1; stroke-dasharray: 4 4; }
+.line-chart .line-phase-label { font-size: 10.5px; font-weight: 700; fill: #536b84; letter-spacing: .02em; }
+.line-chart .chart-end { stroke: #fff; stroke-width: 2; }
+:is(.line-chart, .lvd-chart) text.chart-end-value { font-weight: 650; fill: var(--text); }
+.line-series-1 { color: var(--chart-1); }
+.line-series-2 { color: var(--chart-2); }
+.line-series-3 { color: var(--chart-3); }
+.line-series-4 { color: var(--chart-4); }
+.line-series-observed { color: var(--chart-observed); }
+.line-series-2 .line-curve { stroke-dasharray: 8 4; }
+.line-series-3 .line-curve { stroke-dasharray: 2 4; }
+.line-legend, .lvd-legend { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 0; margin: 8px 0 0; font-size: .84rem; }
+.line-legend li, .lvd-legend li { display: flex; align-items: center; gap: .45rem; }
+.line-legend span { flex: 0 0 1.4rem; border-top: 3px solid currentColor; }
+.line-legend .line-series-2 { border-top-style: dashed; }
+.line-legend .line-series-3 { border-top-style: dotted; }
+.lvd-swatch { flex: 0 0 24px; width: 24px; height: 6px; }
+.lvd-tooltip .lvd-swatch { margin-right: 5px; vertical-align: middle; }
+.lvd-band-swatch { flex: 0 0 20px; height: 10px; background: var(--chart-band); }

@@ -36,4 +36,4 @@ Tento soubor shrnuje zdroje, licence a podmínky užití komponent publikace. Ú
 
 ## Schválení vydání
 
-Vydání schválil(a) Honza Kašík dne 2026-12-23; odpovědný vydavatel: Honza Kašík; opravy a připomínky: https://github.com/honza-kasik/litovle.cz/issues; zdrojový kód: https://github.com/honza-kasik/municipal-development-framework.
+Vydání schválil(a) Honza Kašík dne 2026-12-25; odpovědný vydavatel: Honza Kašík; opravy a připomínky: https://github.com/honza-kasik/litovle.cz/issues; zdrojový kód: https://github.com/honza-kasik/municipal-development-framework.
