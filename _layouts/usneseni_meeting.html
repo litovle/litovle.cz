@@ -18,4 +18,8 @@ layout: default
 </nav>
 
 {{ content }}
+
+{% if page.meeting_organ == 'ZM' %}
+{% include meeting-materials.html term_id=page.term_id number=page.meeting_number %}
+{% endif %}
 </div>

@@ -35,10 +35,10 @@ description: "Nezávislá občanská iniciativa propojující město, lidi a tec
 </div>
 
 <div class="item-card landing-card">
-    <h2>🗣️ Report ze zastupitelstva</h2>
-    <p>Stručné shrnutí z jednání zastupitelstva s odkazy na podklady.</p>
+    <h2>🏛️ Zastupitelstvo</h2>
+    <p>Jednotlivá zasedání s odkazy na usnesení, přepisy a shrnutí.</p>
     <a href="{{ '/zastupitelstvo/' | relative_url }}" class="button">
-        Zobrazit reporty
+        Zobrazit zasedání
     </a>
 </div>
 

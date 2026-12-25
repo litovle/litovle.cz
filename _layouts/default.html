@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-    {% if page.url contains '/usneseni/' or page.url contains '/rozpoctova-opatreni/' %}
+    {% if page.url == '/zastupitelstvo/' or page.url contains '/usneseni/' or page.url contains '/rozpoctova-opatreni/' %}
     <link rel="stylesheet" href="{{ '/assets/css/usneseni.css' | relative_url }}">
     {% endif %}
     <link rel="icon" type="image/png" sizes="512x512" href="{{ '/assets/img/favicon.png' | relative_url }}">

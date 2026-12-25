@@ -852,7 +852,7 @@
       options.set(key, `${key.slice(0, 4)} · ${organ} · schůze/zasedání ${key.slice(7)}`);
     }
     MEETING_OPTIONS = [...options.keys()].sort().reverse();
-    meetingSel.innerHTML = `<option value="">Všechny schůze</option>${MEETING_OPTIONS.map(key => `<option value="${escapeHtml(key)}">${escapeHtml(options.get(key))}</option>`).join("")}`;
+    meetingSel.innerHTML = `<option value="">Všechny schůze a zasedání</option>${MEETING_OPTIONS.map(key => `<option value="${escapeHtml(key)}">${escapeHtml(options.get(key))}</option>`).join("")}`;
     if (MEETING_OPTIONS.includes(previous || PENDING_MEETING)) { meetingSel.value = previous || PENDING_MEETING; PENDING_MEETING = ""; }
   }
 
