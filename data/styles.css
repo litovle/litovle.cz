@@ -1051,6 +1051,10 @@ p.bar-note { margin: 12px 0 0; }
 .line-series-3 { color: var(--chart-3); }
 .line-series-4 { color: var(--chart-4); }
 .line-series-observed { color: var(--chart-observed); }
+.line-series-context { color: var(--chart-context); }
+.line-series-context .line-curve { stroke-dasharray: 8 4; }
+.line-legend .line-series-context { border-top-style: dashed; }
+.line-chart-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 0 18px; }
 .line-series-2 .line-curve { stroke-dasharray: 8 4; }
 .line-series-3 .line-curve { stroke-dasharray: 2 4; }
 .line-legend, .lvd-legend { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 0; margin: 8px 0 0; font-size: .84rem; }

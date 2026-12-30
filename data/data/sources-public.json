@@ -1622,7 +1622,8 @@
     },
     "monitor_finm_2021": {
       "direct_domains": [
-        "finance"
+        "finance",
+        "waste"
       ],
       "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
       "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
@@ -1631,15 +1632,18 @@
         2021
       ],
       "sha256": "2eff86e28d0fd67363f8dadf3ed6147ecfefdcd09d84cfb007f7b1a00f47ac6e",
+      "status": "available",
       "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2021_12_Data_CSUIS_FINM.zip",
       "used_by": [
         "finance",
-        "fiscal"
+        "fiscal",
+        "waste"
       ]
     },
     "monitor_finm_2022": {
       "direct_domains": [
-        "finance"
+        "finance",
+        "waste"
       ],
       "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
       "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
@@ -1648,15 +1652,18 @@
         2022
       ],
       "sha256": "d8b966328c7e7862ef8c2a815214a73f75e3a3aaca6467c48ee9d68f3e2c7d40",
+      "status": "available",
       "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2022_12_Data_CSUIS_FINM.zip",
       "used_by": [
         "finance",
-        "fiscal"
+        "fiscal",
+        "waste"
       ]
     },
     "monitor_finm_2023": {
       "direct_domains": [
-        "finance"
+        "finance",
+        "waste"
       ],
       "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
       "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
@@ -1665,16 +1672,19 @@
         2023
       ],
       "sha256": "546ff3ec9e3f4d417df6267c6c49f04b9b0810dbef3b637045e0c2282859b389",
+      "status": "available",
       "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2023_12_Data_CSUIS_FINM.zip",
       "used_by": [
         "finance",
-        "fiscal"
+        "fiscal",
+        "waste"
       ]
     },
     "monitor_finm_2024": {
       "direct_domains": [
         "finance",
-        "rud"
+        "rud",
+        "waste"
       ],
       "limitations": "Annual FIN 2-12 M extract for accounting units. The parser uses the complete December period and keeps approved, amended and actual columns separate.",
       "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
@@ -1683,11 +1693,13 @@
         2024
       ],
       "sha256": "634be377587abb45e61d2b2a7e2a12fad4a80cf531a5effa2815fe18c06a3ae6",
+      "status": "available",
       "url": "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/FinM/2024_12_Data_CSUIS_FINM.zip",
       "used_by": [
         "finance",
         "fiscal",
-        "rud"
+        "rud",
+        "waste"
       ]
     },
     "monitor_finm_2025": {
@@ -1981,17 +1993,20 @@
     "monitor_ucjed": {
       "direct_domains": [
         "finance",
-        "rud"
+        "rud",
+        "waste"
       ],
       "limitations": "Accounting-unit codelist. Municipality records use druhuj_id=4 and zuj_id equal to the six-digit municipality code. Population in the pocob field is recorded in the registry and used as the exposure denominator.",
       "provider": "Ministry of Finance of the Czech Republic - MONITOR Státní pokladny",
       "reference_period": "provider coverage",
       "sha256": "3d18d0f8323393cddeada8235b525187d13aaa344fc3af155f3144a233391bc3",
+      "status": "available",
       "url": "https://monitor.statnipokladna.gov.cz/data/xml/ucjed.xml",
       "used_by": [
         "finance",
         "fiscal",
-        "rud"
+        "rud",
+        "waste"
       ]
     },
     "mos_2000": {
@@ -2480,7 +2495,8 @@
     "mos_2021": {
       "direct_domains": [
         "demography",
-        "population-peers"
+        "population-peers",
+        "waste"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2497,13 +2513,15 @@
         "housing",
         "housing-demand",
         "population-peers",
-        "spatial-capacity"
+        "spatial-capacity",
+        "waste"
       ]
     },
     "mos_2022": {
       "direct_domains": [
         "demography",
-        "population-peers"
+        "population-peers",
+        "waste"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2520,13 +2538,15 @@
         "housing",
         "housing-demand",
         "population-peers",
-        "spatial-capacity"
+        "spatial-capacity",
+        "waste"
       ]
     },
     "mos_2023": {
       "direct_domains": [
         "demography",
-        "population-peers"
+        "population-peers",
+        "waste"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2543,13 +2563,15 @@
         "housing",
         "housing-demand",
         "population-peers",
-        "spatial-capacity"
+        "spatial-capacity",
+        "waste"
       ]
     },
     "mos_2024": {
       "direct_domains": [
         "demography",
-        "population-peers"
+        "population-peers",
+        "waste"
       ],
       "limitations": "Calendar-year stocks and gross flows; geography as published.",
       "provider": "Czech Statistical Office",
@@ -2566,7 +2588,8 @@
         "housing",
         "housing-demand",
         "population-peers",
-        "spatial-capacity"
+        "spatial-capacity",
+        "waste"
       ]
     },
     "mos_2025": {
@@ -2595,7 +2618,8 @@
     "mos_indicators": {
       "direct_domains": [
         "demography",
-        "population-peers"
+        "population-peers",
+        "waste"
       ],
       "limitations": "Verify units, validity and official labels.",
       "provider": "Czech Statistical Office",
@@ -2609,7 +2633,8 @@
         "housing",
         "housing-demand",
         "population-peers",
-        "spatial-capacity"
+        "spatial-capacity",
+        "waste"
       ]
     },
     "mos_territories": {
@@ -2620,7 +2645,8 @@
         "population-peers",
         "rud",
         "spatial",
-        "transport"
+        "transport",
+        "waste"
       ],
       "family": "reference",
       "license": "Czech Statistical Office open data; public administrative register",
@@ -2645,7 +2671,8 @@
         "spatial",
         "spatial-capacity",
         "spatial-planning",
-        "transport"
+        "transport",
+        "waste"
       ]
     },
     "msmt_school_register": {
@@ -3047,7 +3074,8 @@
     },
     "ruian_state_basic_20261130": {
       "direct_domains": [
-        "population-peers"
+        "population-peers",
+        "waste"
       ],
       "license": "CC BY 4.0, Český úřad zeměměřický a katastrální",
       "provider": "Český úřad zeměměřický a katastrální",
@@ -3056,7 +3084,8 @@
       "status": "available",
       "url": "https://vdp.cuzk.gov.cz/vymenny_format/soucasna/20261130_ST_UZSZ.xml.zip",
       "used_by": [
-        "population-peers"
+        "population-peers",
+        "waste"
       ]
     },
     "sldb21_byty_energie": {
@@ -3623,6 +3652,34 @@
         "spatial-planning"
       ],
       "version": "VFR codelists 3.1 Platne/Plna/ST_UCIS"
+    },
+    "waste_corrections": {
+      "direct_domains": [
+        "waste"
+      ],
+      "license": "CC BY 4.0, Odpady v datech (INCIEN)",
+      "provider": "Odpady v datech (INCIEN); original data: Ministry of the Environment, VISOH2",
+      "reference_period": "2021-2024",
+      "sha256": "c111de16056b3c8718eb5360b76b0a027eee2b7078cc1f014b800f916f9efc1c",
+      "status": "available",
+      "url": "https://odpadyvdatech.cz/data-ke-stazeni/vydani-2024/2026-11-21/korekce_2024.csv",
+      "used_by": [
+        "waste"
+      ]
+    },
+    "waste_panel": {
+      "direct_domains": [
+        "waste"
+      ],
+      "license": "CC BY 4.0, Odpady v datech (INCIEN)",
+      "provider": "Odpady v datech (INCIEN); original data: Ministry of the Environment, VISOH2",
+      "reference_period": "2021-2024",
+      "sha256": "d89875249e12083ad9d3ad6df7b1db56a882f22928720e8d344d521d904fa5af",
+      "status": "available",
+      "url": "https://odpadyvdatech.cz/data-ke-stazeni/vydani-2024/2026-11-21/panel.zip",
+      "used_by": [
+        "waste"
+      ]
     },
     "water_chopav": {
       "direct_domains": [
