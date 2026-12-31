@@ -11,6 +11,7 @@ The browser JavaScript and stylesheet in the package are corresponding project s
 | Polars | MIT | Data normalization and aggregation |
 | PyMuPDF | AGPL-3.0 or upstream commercial licence | Optional PDF extraction; this package uses the AGPL release |
 | GeoPandas, Shapely, xlrd | BSD family | Optional geospatial and legacy tabular processing |
+| Jinja2, MarkupSafe | BSD-3-Clause | HTML templates of the website |
 | pyproj, Pyogrio | MIT | Optional CRS and spatial I/O |
 | PyArrow | Apache-2.0 | Optional Arrow and geospatial exchange |
 | pytest, Ruff | MIT | Development tooling |
