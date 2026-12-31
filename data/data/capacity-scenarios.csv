@@ -38,4 +38,4 @@ high,signed_net_stock_change_upper_bound,1251.0,bounded,bounded,spatial-capacity
 high,unreplaced_stock_loss_lower_bound,18.0,bounded,bounded,
 high,existing_dwelling_count_lower_bound,85.0,bounded,bounded,spatial-capacity:CAP-SUMMARY-HIGH-EXISTING-COUNT-LOWER-BOUND
 high,existing_dwelling_count_upper_bound,,unavailable,unavailable,spatial-capacity:CAP-SUMMARY-HIGH-EXISTING-COUNT-UPPER-BOUND
-central,static_gross_capacity_minus_model_requirement_dwellings,538.0,conditional,conditional,spatial-capacity:DEMAND-COMPARISON-0602-GROSS-DIFFERENCE
+central,static_gross_capacity_minus_model_requirement_dwellings,537.9350698906736,conditional,conditional,spatial-capacity:DEMAND-COMPARISON-0233-GROSS-DIFFERENCE

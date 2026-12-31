@@ -29,6 +29,7 @@
     return node;
   }
 
+  function czDay(iso) { return String(iso).replace(/^(\d{4})-0?(\d+)-0?(\d+)$/, "$3. $2. $1"); }
   function fmt(v, digits) {
     if (v === null || v === undefined) return "údaj chybí";
     // Czech format without relying on the browser's locale data: 12 345,6 and − for minus.
@@ -199,16 +200,15 @@
         text: lab.text }, svg, true);
     });
     labels.sort(function (a, b) { return a.y - b.y; });
-    var previousY = null;
+    labels.forEach(function (lab, i) { lab.textY = i ? Math.max(lab.y, labels[i - 1].textY + 14) : lab.y; });
+    labels.reduceRight(function (limit, lab) { return (lab.textY = Math.min(lab.textY, limit)) - 14; }, H - m.b);
     labels.forEach(function (lab) {
       endMark(lab);
-      var textY = previousY === null ? lab.y : Math.max(lab.y, previousY + 14);
-      previousY = textY;
-      if (textY - lab.y > 3 && labels.length <= 10) {
-        el("line", { x1: lab.x + 5, x2: lab.x + 11, y1: lab.y, y2: textY, stroke: lab.color,
+      if (Math.abs(lab.textY - lab.y) > 3 && labels.length <= 10) {
+        el("line", { x1: lab.x + 5, x2: lab.x + 11, y1: lab.y, y2: lab.textY, stroke: lab.color,
           class: "lvd-leader" }, svg, true);
       }
-      if (labels.length <= 10) el("text", { x: lab.x + 13, y: textY + 4, class: "chart-end-value", text: lab.text }, svg,
+      if (labels.length <= 10) el("text", { x: lab.x + 13, y: lab.textY + 4, class: "chart-end-value", text: lab.text }, svg,
         true);
     });
     legend.innerHTML = "";
@@ -1702,14 +1702,13 @@
     var sourceRows = [["Zdroj a licence", mapSourceText(layer)]];
     var validity = layer.validity_note || "";
     if (props.bpej_valid_from || props.bpej_valid_to) {
-      var range = props.bpej_valid_from && props.bpej_valid_to
-        ? "od " + props.bpej_valid_from + " do " + props.bpej_valid_to
-        : (props.bpej_valid_from ? "od " + props.bpej_valid_from : "do " + props.bpej_valid_to);
+      var range = [["od ", props.bpej_valid_from], ["do ", props.bpej_valid_to]]
+        .filter(function (end) { return end[1]; }).map(function (end) { return end[0] + czDay(end[1]); }).join(" ");
       validity = "Platnost BPEJ prvku podle zdrojových atributů: " + range + ". " + validity;
     }
-    if (props.effective_date) validity = "Datum účinnosti plochy: " + props.effective_date + ". " + validity;
-    if (props.source_reference_date) validity = "Referenční datum prvku: " + props.source_reference_date + ". " + validity;
-    if (props.reference_date) validity = "Referenční datum: " + props.reference_date + ". " + validity;
+    if (props.effective_date) validity = "Datum účinnosti plochy: " + czDay(props.effective_date) + ". " + validity;
+    if (props.source_reference_date) validity = "Referenční datum prvku: " + czDay(props.source_reference_date) + ". " + validity;
+    if (props.reference_date) validity = "Referenční datum: " + czDay(props.reference_date) + ". " + validity;
     sourceRows.push(["Datum a platnost", validity || "V ověřených datech není uvedeno datum platnosti; datum sestavení webu ani datum územního plánu nejsou datem platnosti vrstvy."]);
     this.addDlRows(box, sourceRows);
 
