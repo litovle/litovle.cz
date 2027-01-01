@@ -492,13 +492,13 @@
     Array.prototype.forEach.call(
       document.querySelectorAll('[data-enhanced-by="' + root.id + '"]'),
       function (n) { n.classList.add("is-replaced"); });
-    var timer = null, lastWidth = fig.clientWidth;
-    window.addEventListener("resize", function () {
-      clearTimeout(timer);
-      timer = setTimeout(function () {
-        if (Math.abs(fig.clientWidth - lastWidth) > 20) { lastWidth = fig.clientWidth; self.render(); }
-      }, 150);
-    });
+    var timer = null, lastWidth = fig.clientWidth, folded = root.closest("details");
+    function redraw() {
+      if (Math.abs(fig.clientWidth - lastWidth) > 20) { lastWidth = fig.clientWidth; self.render(); }
+    }
+    window.addEventListener("resize", function () { clearTimeout(timer); timer = setTimeout(redraw, 150); });
+    // A chart in a collapsed part has its real width only after the reader opens it.
+    if (folded) folded.addEventListener("toggle", function () { if (folded.open) self.render(); });
   };
 
   Explorer.prototype.toggle = function (code, on) {
