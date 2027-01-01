@@ -1,5 +1,5 @@
 {
-  "analytical_fingerprint": "44879051b41fea68e31169ba3bf4c4f771be37d4f326912f86b372a0887d75ce",
+  "analytical_fingerprint": "9c8b68f34a2f3f38e83908201f0436fbc47c5460b6041b9fc5d9877252d38b38",
   "checks": [
     {
       "check_id": "composition_input_verified",
@@ -17,7 +17,7 @@
     },
     {
       "check_id": "numerical_claims_consistent",
-      "detail": "7515 claims checked against validated findings and registers",
+      "detail": "7362 claims checked against validated findings and registers",
       "problem_count": 0,
       "problems": [],
       "status": "passed"
@@ -93,9 +93,9 @@
       "status": "passed"
     }
   ],
-  "claim_count": 7515,
+  "claim_count": 7362,
   "composition_contract_version": "2.1.0",
-  "excluded_unusable_findings": 5742,
+  "excluded_unusable_findings": 5784,
   "geospatial_presentation": {
     "available": true,
     "layers": 33,
@@ -114,6 +114,6 @@
   "publisher_authorized": true,
   "release_state": "approved_public_edition",
   "status": "passed",
-  "total_composition_findings": 32016,
-  "usable_evidence_count": 26274
+  "total_composition_findings": 32068,
+  "usable_evidence_count": 26284
 }

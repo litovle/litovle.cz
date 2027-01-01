@@ -21,6 +21,7 @@ Tento soubor shrnuje zdroje, licence a podmínky užití komponent publikace. Ú
 - **Municipal Development Framework; ČSÚ – API Mobilita for migration chart data** – generated-demography-migration-chart
 - **Odvozené datové řady z ověřených analytických běhů; zdroje v ATTRIBUTION.md a zdroji** – chart-data-extracts
 - **Český statistický úřad – API Mobilita (DojizdkovyProud, matice migrace, ukazatel POCET)** – demography-migration-extracts
+- **Český statistický úřad – API Mobilita, otevřená data MOS a datová sada OBY06; výpočet Municipal Development Framework** – demography-international-migration-extract
 - **ČÚZK (RÚIAN/VFR/katastr), VÚV TGM, AOPK ČR, místní úřední plánovací dokumenty podle zdrojů vrstev** – geospatial-presentation-extracts
 
 ## Vyloučené komponenty
@@ -36,4 +37,4 @@ Tento soubor shrnuje zdroje, licence a podmínky užití komponent publikace. Ú
 
 ## Schválení vydání
 
-Vydání schválil(a) Honza Kašík dne 2026-12-31; odpovědný vydavatel: Honza Kašík; opravy a připomínky: https://github.com/honza-kasik/litovle.cz/issues; zdrojový kód: https://github.com/honza-kasik/municipal-development-framework.
+Vydání schválil(a) Honza Kašík dne 2027-01-01; odpovědný vydavatel: Honza Kašík; opravy a připomínky: https://github.com/honza-kasik/litovle.cz/issues; zdrojový kód: https://github.com/honza-kasik/municipal-development-framework.

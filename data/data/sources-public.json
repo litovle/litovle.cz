@@ -7,13 +7,13 @@
       "id": "demography:23cfb00b52028b7c59d77e675188c4e756031808eeeec9f51a850a884412738f",
       "object_type": "dependency_reference",
       "resolution": "reconciled_by_same_date_population_overlap_not_identical_run",
-      "resolved_to": "demography:c4dbd3e1d8d43ead39c9a9b73275a88d4482796daecb8902e3ae5549427fe16d"
+      "resolved_to": "demography:cd0ec27612df3e67b0e03502d88d5df3a71772c3b3c587f8e20d3482b536ce4a"
     },
-    "demography:c4dbd3e1d8d43ead39c9a9b73275a88d4482796daecb8902e3ae5549427fe16d": {
-      "analytical_files_sha256": "1b1d2c1169ab87d3d368ed020ec58c5a95a1f5563987b363a39c6869375a4e81",
-      "analytical_fingerprint": "c4dbd3e1d8d43ead39c9a9b73275a88d4482796daecb8902e3ae5549427fe16d",
+    "demography:cd0ec27612df3e67b0e03502d88d5df3a71772c3b3c587f8e20d3482b536ce4a": {
+      "analytical_files_sha256": "f627f6c87781374d98bccb36ef1b703c44cdccd17388466ff295507dfe338c59",
+      "analytical_fingerprint": "cd0ec27612df3e67b0e03502d88d5df3a71772c3b3c587f8e20d3482b536ce4a",
       "domain": "demography",
-      "id": "demography:c4dbd3e1d8d43ead39c9a9b73275a88d4482796daecb8902e3ae5549427fe16d",
+      "id": "demography:cd0ec27612df3e67b0e03502d88d5df3a71772c3b3c587f8e20d3482b536ce4a",
       "object_type": "dependency_reference",
       "referenced_by": [
         "housing",
@@ -33,11 +33,11 @@
       ],
       "resolution": "selected_dependency_analytical_run"
     },
-    "housing-demand:e14b5fa225ec1c53542e871b6586744490f79eea0975cd8c3a8007916998c743": {
-      "analytical_files_sha256": "40c1d2ba079db8d6ff9d1356cf54593a851763d5a4bfac622db810a02f2d57bc",
-      "analytical_fingerprint": "e14b5fa225ec1c53542e871b6586744490f79eea0975cd8c3a8007916998c743",
+    "housing-demand:a9b57222b403b0b36c268a529f6ddcb2def929775c198594acaa7ec6c5be585c": {
+      "analytical_files_sha256": "2c4276e13c0587535b5eb35ad3051603ff0cd99b37ddc1634fe8f45f1a67cf58",
+      "analytical_fingerprint": "a9b57222b403b0b36c268a529f6ddcb2def929775c198594acaa7ec6c5be585c",
       "domain": "housing-demand",
-      "id": "housing-demand:e14b5fa225ec1c53542e871b6586744490f79eea0975cd8c3a8007916998c743",
+      "id": "housing-demand:a9b57222b403b0b36c268a529f6ddcb2def929775c198594acaa7ec6c5be585c",
       "object_type": "dependency_reference",
       "referenced_by": [
         "spatial-capacity"
@@ -192,6 +192,23 @@
       "reference_period": "provider coverage",
       "sha256": "e1e0c03c4fe0511c5464581c05e699ae3448bf2b2b737d53f42489c15aa7eb31",
       "url": "https://data.csu.gov.cz/opendata/sady/OBY04BOR/distribuce/csv",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "OBY06": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Moves from and to abroad for districts of municipalities with extended powers and larger areas; no municipal detail.",
+      "provider": "Czech Statistical Office",
+      "reference_period": "provider coverage",
+      "sha256": "6193a4f15ff961f8d625ea67d5a39b7497aab2bf19a35fbb62c10eb7a9ba56a4",
+      "url": "https://data.csu.gov.cz/opendata/sady/OBY06/distribuce/csv",
       "used_by": [
         "demography",
         "fiscal",
@@ -1333,6 +1350,306 @@
       ],
       "version": "local-adapter:.json"
     },
+    "mobility_500623_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "22143fd346caa8c82dfaad75c3c9d6e8f517cfc8ad71f405bc593f6a104fc655",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=500623&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_500623_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "221362ec7ccbfdf1d9d9f2bed94f592a54dea2444652741dcbae54b286da9a8b",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=500623&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_500623_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "3170543789c6791f6bd2795fb162401002c7c259898ebfb32bf9eee2545682e4",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=500623&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_500623_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "17c8a7243f811e7da5a8c1cdfd5a0c9548bb439601ca4e1945d665b3be26a2e3",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=500623&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_500623_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "e2b660ef9e3570445f3f48269c2da979def8ab78ca8f2b9f5dbdf74530bf530b",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=500623&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_500861_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "f4653b72302d946b3ecb19729037cece4d59502def805b6b5c8851994a0d0b5f",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=500861&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_500861_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "600869d767a879323063dce20af57bf6e15bbbdacb8373914cf365211219dcfa",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=500861&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_500861_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "95fa8857c48c1afef62d6b91daa9745d54e9003686a54079701e76a39343354b",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=500861&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_500861_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "24ad228dbf4ab5c82a658b2d06fe64437f36bdbcbf944fff17a28baa415b65c2",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=500861&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_500861_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "0bba9d14bc18ce065e90ef77f90197ab8cb4211554543cb91c0cb4bc6cbfe140",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=500861&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_502839_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "04884c08327500ba31bdd40039f0ad73e3efd3b4c12e523906c6fa1c806dc488",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=502839&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_502839_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "d4f899d8711e784c07a54183884d77009c6bc7916a0f50ba91926a70ba51d08c",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=502839&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_502839_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "53e1b62861ba5978ae229a09bf3e696efb371afd4191c0e5479014de93b62d2c",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=502839&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_502839_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "ac7453398d80871ca7f49a65ab91bc13ba8f65f2c0aa2966c392de77e06ce990",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=502839&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_502839_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "9598cb5a3b456e88af474ce1de39f350ad151f7182bf75575cffe9f41ad4af8e",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=502839&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
     "mobility_503444_2021": {
       "direct_domains": [
         "demography"
@@ -1425,6 +1742,1606 @@
       ],
       "sha256": "0c3ea4490722a8c1a144af5c920ef23e8326a1df3424b0f8489b8fc18c4c8121",
       "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=503444&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_503622_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "65f9d78041e7ad4c5e80854414032990237143faeb874b75330cde4b5ee9b82f",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=503622&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_503622_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "c275c1df053db2de73d4e5f81e2cc37acd527a0ecd4d1b66bb1f310ae3c2c714",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=503622&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_503622_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "820cfb9e8067d6fe5117f656b98366ffcb49da4f70bd0bf44ff5ba56957ae77f",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=503622&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_503622_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "8c579c53ec0427c5d3ca31c6141121c964a7fa22c1a01cf4e62184c27261be13",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=503622&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_503622_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "7ac7403dcbc9ac1e434f9df50f5c7d057e3ef7413ac4be1483004235d24c33fd",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=503622&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_504246_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "0cbd66f391766a23e7a8d949723e9e6e07019cc290fc66e1bc5c0dcb97329cb2",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=504246&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_504246_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "ef8b190c88b3c4b298030bfa7d249ce5a3cbda85c296352dcbf38cd2d89c7946",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=504246&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_504246_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "07afa8744709284413a7aa122944ac22dd0d54acf69761e94fd6e205dc7f794e",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=504246&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_504246_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "3668f950ff47cff1da5c43067c3adfd4e6a70444674205b8ea18e68f0d47dfc6",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=504246&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_504246_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "1d6d60620a71d25bf8517cc299003a70e43381b68709054cfdd78e3bf7edf954",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=504246&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_504441_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "7dd9554e53a727facd675dc7f6531105c1e0da227b6528d9ca7c27b4d0f0beba",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=504441&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_504441_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "973eae0298e7af2aa57a9b7d294d6dc3dcc4b5bd49fcebe26f627144b84f109c",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=504441&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_504441_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "38e65d229b5af2efd2fc2d7f74a80e42a01239ba34177733d4eced6d3bde30cb",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=504441&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_504441_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "02d834a6ed472e43c42c44ab1e7be68ba01c7c5981f1ecef9a68ebabea9d9a37",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=504441&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_504441_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "d9779770ed1885cd0a1ae9e6dffcdd34e3e6a7c3359d64df068fdc975cf563dd",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=504441&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_505081_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "9cbe7efea2be77eae7be2c988e565cce21bfca0c647882eee72e6f09e4c58838",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=505081&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_505081_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "ac5ff21238f56336421077f2f98ce10cc8224da59079deaa7f33efcbab0ae6b1",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=505081&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_505081_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "0b72a9c8ed365c86348c22e5b4db5932b3bf2afd38ada51cd1fff787749ac21f",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=505081&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_505081_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "ee8b35646730689f04e4421c1d9146acf7e1e6ce6e6a9e993aff426f6ae04624",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=505081&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_505081_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "9eb492b6c96799012a763830242faa5eaa17215b68997d5f92dd8f4ef0e667c9",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=505081&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_547018_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "e4129fbe96584ae1332561f8e5b57db31f8e05d54504d0cadf2ad1a4c3a1243d",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=547018&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_547018_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "63b2b56f50d34360f5e6f66b8e1238c6abfe3b1efe47b8239e5e3144751f4523",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=547018&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_547018_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "f8aa53b47509c4bb47a378ba795d88995374d73f1a648f6cb538112041453b6c",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=547018&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_547018_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "efcdd5525f09e8af9df24953d5484e2703bd8bffdcaa8479585a646d3fc8eebb",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=547018&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_547018_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "a4838bf6abaa9e1c12331bd3337aa13293a5b49e258c64b09b748d89d1b75447",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=547018&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552038_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "15ed9bad6082e14bbf575e1d7261169742f8934979736ed9493a677cd95fb2e2",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552038&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552038_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "402b73d6134114872dcea4f15f670e708b282e907f81f7ebb8e359a197b6ffc7",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552038&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552038_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "5591aa64260487f1c0542b20c3b69747a2c6102b5eefddad91c1bfdad099664b",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552038&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552038_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "983df06d416a02c79d66d2500113ab49f94b8f79bc730900d73e50f5256b8304",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552038&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552038_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "ee56ffcc457608ef01de2c97dd8d8f98cfab304beb585ed5d613a3e9feba7b57",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552038&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552062_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "d1d7b6772030702f250305801b8e8a2f0e81ac27f3a39e999b86ea147b9b62e4",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552062&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552062_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "0b9ce1d0de58223f1a5dfa4b1e107fea1df7f7b90dde57426fe0fadbbba2a277",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552062&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552062_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "87333be7fd0b9907618c71b9eb9da595131ca4afba587d463d94a5563efd4c61",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552062&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552062_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "d6864d6f02196e42157a05b1cd39254de0c19dc0cf7e147c78116a39bc0accd8",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552062&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552062_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "fd240dc4f367794e46fa88e861ad72f22a423072e39fa52833828489f6555477",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552062&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552071_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "b93d16dac4ed903499ff93ba389995300674c600371cba98f1d1cc24f9d311d0",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552071&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552071_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "b64a34b63007641551755b7d89f4e1c6c9da2ca50584c1cb17b4246f9fc8033c",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552071&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552071_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "9504230aab6b2536c1eb6b63e0083511c8a80df6bf01a7230a2014cf0261ae65",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552071&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552071_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "1dfd092f813727eaed2d495c89a1c0ccf7aa75d7ae9ed7dee42403b7cfc4dd27",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552071&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552071_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "13c7d2da68c050e5c56b9ad356e51f5b4accecc698cf2d018015a3150f102d1d",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552071&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552160_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "8a124763c07341c9a6b065ddc346d68cd10944edf881b245b39cf83c6b0ed4f6",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552160&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552160_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "fdad33a5c60561a398c51045c73b1f4d1ec2a5cfadfb4c1202edfc918b1f9a2d",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552160&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552160_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "a5ac298c95c0224f07de3130852118f8a145a7bcf240c1de7ad3ab9f856145b4",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552160&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552160_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "4be662574607b89e67419a9711834f714b7f6805781dee771c20bc9bbdb28a38",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552160&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552160_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "b77a18a7b940fa65201dfe50c2d87046704476c80ddfb99628332d15359b095e",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552160&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552178_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "f8ed103c99b3330ba11cc387cef2db2b499d27806ca2473e865b3764d942f3f3",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552178&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552178_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "c0d2948580d459c006830ff27378d3cba59e4c3042108f45da741b242fc42149",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552178&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552178_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "8a176bbc7fe573c981726fec25042b683065ef1f4f62ea0279aca16ab7724975",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552178&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552178_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "45b9108144458b39357a0b14700f948f5b958d04efd4f9958e2db834c2b11b15",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552178&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552178_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "fa428099a97ee8b60363b12fb6890ab9fdea6511281764081d3d79b43bc41d7e",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552178&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552186_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "0f6599d671fd950aee0e31e57f9ebd2db4532165af88f7ca7781cb6b2d897357",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552186&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552186_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "684630c0c54b7c8dac4ad478ba69dcc8e9985ce0d5f763887fa69549bf021fb2",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552186&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552186_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "c4c5d58fb321ab8e38da5b059ba63aac8a551f77c0195c8c2a55e428bfa4d8a9",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552186&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552186_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "1498f5dccbf25e79dc95afa14154e15bcaf4053f68dfddfe2d9807e6bd20fec2",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552186&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552186_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "96fde69bd9ef8e755523d7635472c8870fd0224411da3c48ce97afbde23a7742",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552186&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552194_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "5533c967c7accd01a2ababf8c321dbf7072b59c2004ef922a51119342ae238cf",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552194&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552194_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "6b4a8c0b0c8e24e2de04ed437fd77e016e3afba0d9be31e13a8919f616213b32",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552194&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552194_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "fbab8ea006330a04cc7c47e1e71f2a96311237c6f414f0adb5502db0989f7802",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552194&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552194_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "fd7798ce4fd9a387a9a70db075c27d8df740b807cdf5baa856487a5dc105339a",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552194&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552194_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "a3081a7c4cf1a3d17fed17bebd565f89067329a27ab33c2a5c717c8870662db5",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552194&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552259_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "f3405c6f482dc9fc5a81c84574c29f275a4510f70f81777ad16042457a8b78d9",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552259&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552259_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "e7e83fb714063dcdc523223b49b324f4cc75e626987f62b4c039015e98b1c9cd",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552259&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552259_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "a0de51721de820f0a3ece81ca5dbb2c45f48f4b4e6bfc81c36616607d870e289",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552259&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552259_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "11601e628d98c41a2107ca1d6c0d35b690deb726716c66d09dc702f6a41919e1",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552259&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552259_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "be165708a9061802cadb403437c036111f028a767b2447e7e26374d5fd58a097",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552259&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552267_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "c8596bf77ad831fcc62bd0c6cb175fbf4cbc25a44d5d095f84f578c4a1f9daa4",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552267&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552267_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "dd875a1112f9bf20678d332e6e3a1ab023fee541880200449ecb1cf3756a884e",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552267&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552267_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "eecc5f64c5cd3749d1a14ced54bc81faf4626a9f0553fcaf18ff2481c718447f",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552267&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552267_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "a08aea8770b5677c44691ef2a358e95d91458f57cd22891f05b4d54175db7ba6",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552267&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_552267_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "27ebf8101c859b896dff4587bb7f6039283a0edf0bff004d802eace1ca1ded9f",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=552267&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_568911_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "3ac77e9286fa7fe7488ff90c35a350a916e11fa5e6ae3ff75d35d93e4184ce1c",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=568911&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_568911_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "47cb39cdc1d0556a5fd0051071881875baf2071dbf2fe7b8fdec8bee22cfd1cd",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=568911&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_568911_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "1a641f29d7ab54a2c6a63296aac33ce757846fe2dac9c9712ab75cfb63d9c9a8",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=568911&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_568911_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "4dbcc4aaed8f17a7daaf4477bb4a1518a5f9b0c3646a1aa30773dc72dec4ba05",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=568911&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_568911_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "bc4f73d0ee22a3358242d6181360f169cf6a2c44df56b1c54ffc85ec42a1f64c",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=568911&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_568961_2021": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2021,
+        2021
+      ],
+      "sha256": "8198c559bb439f01b365c2089d69e74bf96073e7f35f37664119069464fe0586",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=568961&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2021",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_568961_2022": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2022,
+        2022
+      ],
+      "sha256": "63d34f2352a36fb0f1498b60d8acabd3cbd5d39c19cc9fdf4f1ddcdf12cd1152",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=568961&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2022",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_568961_2023": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2023,
+        2023
+      ],
+      "sha256": "e7f9e3141d48a35bc3c72c21b890d0c3a11b5da3ae400c0d271eb02618608bab",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=568961&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2023",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_568961_2024": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2024,
+        2024
+      ],
+      "sha256": "35405900674aac85ac6f353f7f3747c20b19fb3a058fcd7a2084484609e8d676",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=568961&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2024",
+      "used_by": [
+        "demography",
+        "fiscal",
+        "housing",
+        "housing-demand",
+        "spatial-capacity"
+      ]
+    },
+    "mobility_568961_2025": {
+      "direct_domains": [
+        "demography"
+      ],
+      "limitations": "Annual registered internal migration between Czech municipalities from the CSU Mobilita API (DojizdkovyProud, matrix migrace, indicator POCET). Counts are registered moving events; one person can be counted more than once. Only pairs explicitly returned by the API are exported; an omitted pair is never filled as zero. The payload carries no separate year field, so the year is verified by the pinned TimeExtent request and the /TimeInfo coverage list.",
+      "provider": "Czech Statistical Office",
+      "reference_period": [
+        2025,
+        2025
+      ],
+      "sha256": "133d64c0d3396d535b48d178a7b124e922b9d93452443b570a6cda1c91a3d22a",
+      "url": "https://geodata.csu.gov.cz/as/gpdojizdkaapi/api/DojizdkovyProud?KodCisUzemi=43&KodUzemi=568961&NazevTabulkyMatice=migrace&UkazatelNazev=POCET&TimeExtent=2025",
       "used_by": [
         "demography",
         "fiscal",

@@ -64,6 +64,7 @@
     var scenarioLabels = {};
     data.scenarios.forEach(function (item) { scenarioLabels[item.id] = item.label; });
     var previousCsvUrl = null;
+    var firstSelection = null;
     var state = {
       scenario: scenarioLabels[data.reference_scenario] ? data.reference_scenario : data.scenarios[0].id,
       from: data.years[0],
@@ -112,9 +113,9 @@
         }, interactiveChart);
         return;
       }
-      var title = "Podmíněný vývoj věkových skupin – " +
+      var title = "Počet obyvatel podle věku – " +
         (scenarioLabels[state.scenario] || state.scenario) + ", " + years[0] + "–" +
-        years[years.length - 1] + " (osoby, stav k 31. 12.)";
+        years[years.length - 1] + " (stav k 31. 12.)";
       el("p", { "class": "age-chart-title", text: title }, interactiveChart);
       var frame = el("div", null, interactiveChart);
       var svg = el("svg", { "class": "lvd-chart", role: "img",
@@ -210,6 +211,12 @@
       csvWrap.hidden = false;
     }
 
+    function selection() {
+      return [state.scenario, state.from, state.to].concat(
+        selectedGroups().map(function (group) { return group.id; })
+      ).join("|");
+    }
+
     function render() {
       var groups = selectedGroups();
       var years = yearsInRange();
@@ -252,6 +259,9 @@
       } else {
         summary.textContent = "Není vybrána žádná dostupná věková skupina.";
       }
+      // The cards above the chart already say this about the first selection.
+      if (firstSelection === null) firstSelection = selection();
+      summary.hidden = selection() === firstSelection;
       renderChart(groups, years);
       renderTable(groups, years);
       renderCsv(groups, years);
