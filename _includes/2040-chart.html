@@ -1,0 +1,42 @@
+{%- assign chart_min = 0.0 -%}
+{%- assign chart_max = 0.0 -%}
+{%- for row in page.chart.rows -%}
+  {%- for number in row.numbers -%}
+    {%- if number < chart_min -%}{%- assign chart_min = number -%}{%- endif -%}
+    {%- if number > chart_max -%}{%- assign chart_max = number -%}{%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- assign chart_range = chart_max | minus: chart_min -%}
+{%- if chart_range == 0 -%}{%- assign chart_range = 1.0 -%}{%- endif -%}
+{%- assign chart_zero = 0 | minus: chart_min | times: 100.0 | divided_by: chart_range -%}
+<figure class="series2040-figure" aria-labelledby="series2040-chart-title">
+  <figcaption id="series2040-chart-title">
+    <strong>{{ page.chart.title | default: page.title | escape }}</strong>
+    <span>{{ page.chart.period | escape }} · {{ page.chart.unit | escape }}</span>
+  </figcaption>
+  <ul class="series2040-legend" aria-label="Datové řady">
+    {% for label in page.chart.series %}<li><span class="series2040-key series2040-color-{{ forloop.index0 }}" aria-hidden="true"></span>{{ label | escape }}</li>{% endfor %}
+  </ul>
+  <ol class="series2040-chart">
+    {% for row in page.chart.rows %}
+    <li class="series2040-chart-row">
+      <div class="series2040-chart-label"><strong>{{ row.label | escape }}</strong>{% if row.note %}<span>{{ row.note | escape }}</span>{% endif %}</div>
+      <div class="series2040-chart-values">
+        {% for number in row.numbers %}
+          {%- assign series_index = forloop.index0 -%}
+          {%- assign bar_width = number | abs | times: 100.0 | divided_by: chart_range -%}
+          {%- assign bar_left = chart_zero -%}
+          {%- if number < 0 -%}{%- assign bar_left = number | minus: chart_min | times: 100.0 | divided_by: chart_range -%}{%- endif -%}
+        <div class="series2040-chart-line">
+          <span class="series2040-sr-only">{{ page.chart.series[series_index] | escape }}:</span>
+          <span class="series2040-track" aria-hidden="true" style="--zero:{{ chart_zero }}%"><span class="series2040-bar series2040-color-{{ series_index }}" style="left:{{ bar_left }}%;width:{{ bar_width }}%"></span></span>
+          <span class="series2040-chart-number">{{ row.display[series_index] | escape }}</span>
+        </div>
+        {% endfor %}
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+  {% if page.chart.highlight %}<p class="series2040-highlight"><strong>{{ page.chart.highlight.value | escape }}</strong> {{ page.chart.highlight.label | escape }}</p>{% endif %}
+  <p class="series2040-chart-summary">{{ page.summary | escape }}</p>
+</figure>

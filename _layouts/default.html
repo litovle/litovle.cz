@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    {% if page.series2040 or page.layout == 'data_story' or page.layout == 'article' %}
+    <link rel="stylesheet" href="{{ '/assets/css/2040.css' | relative_url }}">
+    {% endif %}
     {% if page.url == '/zastupitelstvo/' or page.url contains '/usneseni/' or page.url contains '/rozpoctova-opatreni/' %}
     <link rel="stylesheet" href="{{ '/assets/css/usneseni.css' | relative_url }}">
     {% endif %}
@@ -24,8 +27,9 @@
         <a href="{{ '/' | relative_url }}">Úvod</a>
         <a href="{{ '/zastupitelstvo/' | relative_url }}">Zastupitelstvo</a>
         <a href="{{ '/usneseni/' | relative_url }}">Usnesení</a>
-        <a href="{{ '/data/' | relative_url }}">Litovel v datech</a>
-        <a href="https://svoz.litovle.cz">Svoz odpadu</a>
+        <a href="{{ '/clanky/' | relative_url }}">Články</a>
+        <a href="{{ '/data/' | relative_url }}" target="_blank" rel="noopener" aria-label="Litovel v datech (otevře se na nové kartě)">Litovel v datech</a>
+        <a href="https://svoz.litovle.cz" target="_blank" rel="noopener" aria-label="Svoz odpadu (otevře se na nové kartě)">Svoz odpadu</a>
         <a href="{{ '/o-projektu/' | relative_url }}">O projektu</a>
     </nav>
 </header>

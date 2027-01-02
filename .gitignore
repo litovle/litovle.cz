@@ -10,3 +10,8 @@ vendor/
 .serena/
 __pycache__/
 .indexnow-snapshots/
+_preview2040/
+assets/2040/*/facebook.txt
+.venv2040/
+_site2040-preview/
+editorial/

@@ -156,3 +156,24 @@ Přijetí oznámení samo o sobě nezaručuje zařazení stránky do výsledků 
 
 Výběr URL, první spuštění, opakování po chybě, lokální testy a změnu klíče popisuje
 link:scripts/README-indexnow.adoc[provozní dokumentace IndexNow].
+
+== Articles
+
+Articles are standard Jekyll Markdown files in `_posts/` (or `_drafts/`).
+Use `layout: article` and `categories: [clanky]`; Litovel 2040 episodes use
+`layout: data_story`, `categories: [clanky, litovel-2040]` and an `episode` number.
+The indexes are `/clanky/` and `/2040/`. Edit posts directly; no preprocessing
+is needed. Chart values and methodology are in each post's front matter,
+with source links to the Litovel v datech publication in `/data/`.
+PNG files for social previews are in `assets/2040/<slug>/`.
+
+Preview drafts and scheduled posts locally:
+
+[source,shell]
+----
+jekyll serve --config _config.yml,_config.2040-preview.yml
+----
+
+Use a future `date` with its time zone to schedule a post. The scheduled workflow
+requests a Pages rebuild daily at 08:05 in `Europe/Prague`; GitHub may delay the
+run. Facebook sharing remains manual; local `facebook.txt` files are ignored.

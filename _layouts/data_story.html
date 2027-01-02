@@ -1,0 +1,22 @@
+---
+layout: article
+---
+  {% include 2040-chart.html %}
+  {% unless page.show_data_table == false %}
+  <details>
+    <summary>Přesné hodnoty v tabulce</summary>
+  <table class="series2040-table">
+    <caption>{{ page.chart.period | escape }} · {{ page.chart.unit | escape }}</caption>
+    <thead><tr><th scope="col">Ukazatel / vazba</th>{% for label in page.chart.series %}<th scope="col">{{ label | escape }}</th>{% endfor %}{% if page.chart.rows.first.note %}<th scope="col">Rozdíl</th>{% endif %}</tr></thead>
+    <tbody>{% for row in page.chart.rows %}<tr><th scope="row">{{ row.label | escape }}</th>{% for value in row.display %}<td>{{ value | escape }}</td>{% endfor %}{% if row.note %}<td>{{ row.note | remove: 'rozdíl ' | remove: 'saldo ' | escape }}</td>{% endif %}</tr>{% endfor %}</tbody>
+  </table>
+  </details>
+  {% endunless %}
+  {{ content }}
+  <h2>Zdroje a podoba použitých dat</h2>
+  {% if page.methodology %}<details>
+    <summary>Jak jsme s daty pracovali</summary>
+    <p>{{ page.methodology | escape }}</p>
+  </details>{% endif %}
+  <p>Data čerpáme z <a href="{{ '/data/' | relative_url }}">publikace Litovel v datech</a>, která obsahuje veřejné statistiky, srovnání obcí a podmíněné scénáře vývoje. Vzniká pomocí nástroje <a href="https://github.com/honza-kasik/municipal-development-framework/blob/main/docs/README.cs.md"><strong>Municipal Development Framework (MDF)</strong></a>, který data zpracovává a připravuje grafy a tabulky. Seriál Litovel 2040 nad těmito podklady přidává redakční vysvětlení souvislostí a omezení. Původní zdroje dat a postup výpočtů uvádíme v odkazech níže.</p>
+  <ul>{% for source in page.sources %}<li><a href="{{ source.url | relative_url }}">{{ source.label | escape }}</a></li>{% endfor %}</ul>

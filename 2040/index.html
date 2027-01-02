@@ -1,0 +1,24 @@
+---
+layout: default
+title: Litovel 2040
+description: Datové příběhy o obyvatelích, bydlení a budoucnosti Litovle. Pozorovaná data, souvislosti a otázky k diskusi.
+series2040: true
+---
+<section class="series2040">
+  <p class="series2040-kicker"><a href="{{ '/clanky/' | relative_url }}">Články</a> · Seriál Litovel 2040</p>
+  <h1>Litovel 2040</h1>
+  <p class="series2040-intro">Co říkají data o životě v Litovli a jaké otázky otevírají pro její budoucnost? Každý díl se věnuje jednomu tématu a vysvětluje čísla, jejich souvislosti i omezení.</p>
+  <p>Seriál občanské iniciativy Litovle.cz vychází z <a href="{{ '/data/' | relative_url }}">analytické publikace Litovel v datech</a>. Ta vzniká pomocí nástroje <a href="https://github.com/honza-kasik/municipal-development-framework/blob/main/docs/README.cs.md">Municipal Development Framework (MDF)</a>, který zpracovává veřejná data o městě a připravuje srovnání a scénáře. Články nad těmito podklady přidávají redakční vysvětlení; samotná datová publikace zůstává samostatná. Modelované scénáře jsou podmíněné možnosti vývoje, nikoli předpovědi.</p>
+  {% if site.categories['litovel-2040'] %}
+  {% assign episodes = site.categories['litovel-2040'] | sort: 'episode' %}
+  {% for entry in episodes %}
+      <article class="series2040-card">
+        <p class="series2040-kicker">Seriál Litovel 2040 · Díl {{ entry.episode }}</p>
+        <h2><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h2>
+        <p>{{ entry.intro | escape }}</p>
+      </article>
+  {% endfor %}
+  {% else %}
+  <p>První díly připravujeme. Do té doby můžete procházet <a href="{{ '/data/' | relative_url }}">publikaci Litovel v datech a její metodiku</a>.</p>
+  {% endif %}
+</section>
