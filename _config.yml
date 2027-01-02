@@ -6,6 +6,8 @@ baseurl: ""
 markdown: kramdown
 theme: null
 permalink: pretty
+timezone: Europe/Prague
+future: false
 
 exclude:
   - tests
@@ -13,3 +15,5 @@ exclude:
   - DESIGN.md
   - GLOSSARY.md
   - docs/
+  - editorial/
+  - _config.2040-preview.yml

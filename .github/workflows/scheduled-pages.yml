@@ -1,0 +1,22 @@
+name: Rebuild scheduled articles
+
+on:
+  schedule:
+    - cron: '5 8 * * *'
+      timezone: Europe/Prague
+  workflow_dispatch:
+
+permissions:
+  pages: write
+
+jobs:
+  rebuild:
+    if: github.repository == 'litovle/litovle.cz' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Request the existing GitHub Pages build
+        uses: actions/github-script@v9
+        with:
+          script: |
+            await github.rest.repos.requestPagesBuild(context.repo);

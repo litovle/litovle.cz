@@ -1,0 +1,21 @@
+---
+layout: default
+title: Články
+description: Články o dění v Litovli, místních projektech a životě ve městě.
+series2040: true
+---
+<section class="series2040">
+  <h1>Články</h1>
+  <p class="series2040-intro">Články o dění v Litovli, místních projektech a životě ve městě.</p>
+  <p>Součástí přehledu je i seriál <a href="{{ '/2040/' | relative_url }}">Litovel 2040</a>, který se věnuje datům o městě a jeho budoucnosti.</p>
+  {% assign articles = site.categories.clanky %}
+  {% for entry in articles %}
+      <article class="series2040-card">
+        <p class="series2040-kicker">{% if entry.categories contains 'litovel-2040' %}Seriál <a href="{{ '/2040/' | relative_url }}">Litovel 2040</a>{% if entry.episode %} · Díl {{ entry.episode }}{% endif %}{% else %}Článek{% endif %}</p>
+        <h2><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h2>
+        <p class="series2040-dates"><time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%-d. %-m. %Y' }}</time></p>
+        <p>{{ entry.intro | default: entry.description | escape }}</p>
+      </article>
+  {% endfor %}
+  {% if articles == nil or articles.size == 0 %}<p>První články připravujeme. Mezitím můžete procházet <a href="{{ '/data/' | relative_url }}">publikaci Litovel v datech</a>.</p>{% endif %}
+</section>

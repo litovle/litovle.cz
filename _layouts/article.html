@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<article class="series2040">
+  <p class="series2040-kicker"><a href="{{ '/clanky/' | relative_url }}">Články</a>{% if page.categories contains 'litovel-2040' %} · Seriál <a href="{{ '/2040/' | relative_url }}">Litovel 2040</a>{% if page.episode %} · Díl {{ page.episode }}{% endif %}{% endif %}</p>
+  <h1>{{ page.title | escape }}</h1>
+  <p class="series2040-dates">
+    <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%-d. %-m. %Y' }}</time>
+    {% if page.updated_on %} · Aktualizováno <time datetime="{{ page.updated_on }}">{{ page.updated_on | date: '%-d. %-m. %Y' }}</time>{% endif %}
+    {% if page.reading_minutes %} · {{ page.reading_minutes }} min čtení{% endif %}
+  </p>
+  {% if page.intro %}<p class="series2040-intro">{{ page.intro | escape }}</p>{% endif %}
+  {{ content }}
+  {% if page.categories contains 'litovel-2040' %}
+  <nav class="series2040-episodes" aria-label="Další díly seriálu">
+    <h2>Další díly seriálu Litovel 2040</h2>
+    {% assign episodes = site.categories['litovel-2040'] | sort: 'episode' %}
+    <ul>{% for entry in episodes %}{% if entry.url != page.url %}<li><a href="{{ entry.url | relative_url }}">{{ entry.episode }}. {{ entry.title | escape }}</a></li>{% endif %}{% endfor %}</ul>
+    <a href="{{ '/2040/' | relative_url }}">Všechny díly seriálu Litovel 2040</a> · <a href="{{ '/clanky/' | relative_url }}">Všechny články</a>
+  </nav>
+  {% endif %}
+</article>

@@ -5,6 +5,7 @@ layout: null
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {%- assign static_pages = site.html_pages | sort: 'url' -%}
 {%- for entry in static_pages -%}
+  {%- if entry.draft -%}{%- continue -%}{%- endif -%}
   {%- if entry.layout == nil or entry.layout == 'none' -%}{%- continue -%}{%- endif -%}
   {%- if entry.url contains '/usneseni/' and entry.url != '/usneseni/' -%}{%- continue -%}{%- endif -%}
   {%- if entry.url contains '/rozpoctova-opatreni/' or entry.url contains '/uzemni-plan/pripominky/' or entry.redirect_to -%}{%- continue -%}{%- endif %}
@@ -15,6 +16,7 @@ layout: null
   </url>
 {%- endfor -%}
 {%- for entry in site.posts %}
+  {%- if entry.draft -%}{%- continue -%}{%- endif -%}
   {%- assign entry_url = entry.canonical_url | default: entry.url -%}
   {%- capture entry_canonical -%}{%- include canonical-url.html url=entry_url -%}{%- endcapture %}
   <url>
